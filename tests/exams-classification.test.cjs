@@ -6,14 +6,14 @@ const C = require('../assets/exams/core.js');
 const all = JSON.parse(fs.readFileSync(require('node:path').join(__dirname, '../exams/data/exam-index.json')));
 const gcse = all.filter(q => q.qualification === 'GCSE Maths' && q.tier === 'Higher');
 
-test('classification audit preserves every protected field and all non-GCSE records', () => {
-  const protectedRecords = all.filter(q => q.tier !== 'Foundation').map(q => q.qualification === 'GCSE Maths'
-    ? Object.fromEntries(Object.entries(q).filter(([k]) => !['topic', 'topics', 'subtopic', 'subtopics', 'workingQuestionFile', 'answerFile'].includes(k)))
-    : q);
-  // Recorded from the pre-audit 1,069-record index, including its ordering.
-  // Subsequent workingQuestionFile and answerFile fields are validated by their feature tests.
+test('Higher classification audits preserve IDs, marks, source metadata and all PDF references', () => {
+  const protectedRecords = gcse.map(q => Object.fromEntries(
+    Object.entries(q).filter(([k]) => !['topic', 'topics', 'subtopic', 'subtopics'].includes(k))
+  ));
+  // Recorded before the approved 18 October 2026 Higher classification changes.
+  // Scope this guard to Higher so later imports into other banks do not invalidate it.
   const hash = crypto.createHash('sha256').update(JSON.stringify(protectedRecords)).digest('hex');
-  assert.equal(hash, '80bc2f74f9cc1042670fa9c37d438e3c460e0d4937dad5f2c316b805fb42b17f');
+  assert.equal(hash, '32505602a3b921844f977b1aa12536e0d1307abeffb7d436f2d45b3984387292');
 });
 
 test('reviewed mathematical distinctions remain findable under precise subtopics', () => {
