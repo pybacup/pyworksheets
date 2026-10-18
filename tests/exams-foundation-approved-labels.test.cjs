@@ -15,7 +15,11 @@ test('approved Foundation primary and secondary skills remain findable through c
   const id='edexcel-1ma1-'+suffix,q=all.find(q=>q.id===id);
   assert(q,id);assert.equal(q.topic,topic);assert.equal(q.subtopic,subtopic);
   assert.equal(q.subtopics[0],subtopic);assert.equal(new Set(q.subtopics).size,q.subtopics.length);
-  assert.deepEqual(plan.flatMap(p=>p.questions).find(p=>p.record.id===id).record,q);
+  const original=plan.flatMap(p=>p.questions).find(p=>p.record.id===id).record;
+  // Later approved audits may add searchable skills without changing the source record.
+  assert.deepEqual({...original,topics:q.topics,subtopics:q.subtopics},q);
+  assert(original.topics.every(t=>q.topics.includes(t)));
+  assert(original.subtopics.every(t=>q.subtopics.includes(t)));
   for(const [skillTopic,skillSubtopic] of [[topic,subtopic],...alternatives]){
    assert(q.topics.includes(skillTopic));assert(q.subtopics.includes(skillSubtopic));
    const filters={qualification:'GCSE Maths',tier:'Foundation',paper:q.paper,examYear:q.examYear,series:q.series,topic:skillTopic,subtopic:skillSubtopic};
