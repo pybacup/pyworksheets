@@ -153,7 +153,8 @@ test('every applied classification matches the approved audit and final teacher 
  assert(!q('1f-2024-june-q11').subtopics.includes('Laws of indices'));assert(q('1f-2024-june-q11').subtopics.includes('Powers and roots'));
 });
 test('all Foundation IDs, marks, source metadata and PDF references remain unchanged',()=>{
- const omitted=new Set(['topic','subtopic','subtopics','topics']);
+ // Newly added answer provenance is checked exactly by exams-provenance.test.cjs.
+ const omitted=new Set(['topic','subtopic','subtopics','topics','answerSourceFile','answerSourcePages']);
  assert.equal(hash(foundation.map(q=>Object.fromEntries(Object.entries(q).filter(([k])=>!omitted.has(k))))),'21c6d0bec6511ebe2d94c43a965a650bcc52f58643a0b688baa278be492a45e7');
 });
 test('all 3780 compact, working-space and official-answer PDF references still exist and are unique',()=>{

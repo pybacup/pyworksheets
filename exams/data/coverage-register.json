@@ -1,0 +1,4218 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "scope": "Current PY Exams banks plus the three configured empty Further Maths modules; not a catalogue of every examination board or optional module.",
+  "statusDefinitions": {
+    "imported": "Sitting is represented by indexed questions and stored source files.",
+    "missing": "Confirmed official resources are listed but not imported locally.",
+    "cancelled": "The scheduled summer examination sitting was cancelled; no import is expected.",
+    "unverified": "No local import; external source availability/release/access has not been established."
+  },
+  "sessionDefinitions": {
+    "summer": "May/June examinations",
+    "autumn": "October/November/Autumn examinations"
+  },
+  "notes": [
+    "Original index series labels and all public filters remain unchanged.",
+    "GCSE working space is in the question paper itself; a separate answer booklet is not expected.",
+    "Other boards and unconfigured optional modules are outside this register, not implicitly missing.",
+    "Missing means absent from PY Exams, not nonexistent externally.",
+    "Dates and availability are an explicit review snapshot, not a promise of automatic discovery."
+  ],
+  "sittings": [
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2018|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2018",
+      "questionCount": 10,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2018.pdf"
+      ],
+      "variantCounts": {
+        "compact": 10,
+        "working": 10,
+        "answers": 10
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2019|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2019",
+      "questionCount": 8,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2019.pdf"
+      ],
+      "variantCounts": {
+        "compact": 8,
+        "working": 8,
+        "answers": 8
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2020|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "October 2020",
+      "questionCount": 10,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2020.pdf"
+      ],
+      "variantCounts": {
+        "compact": 10,
+        "working": 10,
+        "answers": 10
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2020|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2021|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "October 2021",
+      "questionCount": 9,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2021.pdf"
+      ],
+      "variantCounts": {
+        "compact": 9,
+        "working": 9,
+        "answers": 9
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2021|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2022|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2022",
+      "questionCount": 8,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2022.pdf"
+      ],
+      "variantCounts": {
+        "compact": 8,
+        "working": 8,
+        "answers": 8
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2023|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2023",
+      "questionCount": 10,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2023.pdf"
+      ],
+      "variantCounts": {
+        "compact": 10,
+        "working": 10,
+        "answers": 10
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2024|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2024",
+      "questionCount": 9,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2024.pdf"
+      ],
+      "variantCounts": {
+        "compact": 9,
+        "working": 9,
+        "answers": 9
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2025|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "May 2025",
+      "questionCount": 8,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2025.pdf"
+      ],
+      "variantCounts": {
+        "compact": 8,
+        "working": 8,
+        "answers": 8
+      }
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2026|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Pure",
+      "paperCode": "Y410/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2018|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2019|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2020|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2020|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2021|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2021|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2022|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2023|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2024|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2025|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2026|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 1",
+      "module": "Numerical Methods",
+      "paperCode": "Y414/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2019|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2020|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2020|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2021|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2021|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2022|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2023|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2024|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2025|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2026|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Pure",
+      "paperCode": "Y420/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2019|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2020|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2020|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2021|autumn",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2021|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2022|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2023|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2024|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2025|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "missing",
+      "resourceAvailability": "officially-listed",
+      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
+      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2026|summer",
+      "qualification": "A-Level Further Maths",
+      "examBoard": "OCR",
+      "yearGroup": "Year 2",
+      "module": "Numerical Methods",
+      "paperCode": "Y434/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2018|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 11,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 11,
+        "working": 11,
+        "answers": 11
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2019|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 11,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 11,
+        "working": 11,
+        "answers": 11
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2020|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2020-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2020|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2021|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 11,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2021-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 11,
+        "working": 11,
+        "answers": 11
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2021|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2022|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2023|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2024|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2025|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 13,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 13,
+        "working": 13,
+        "answers": 13
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2026|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H630/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2018|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2019|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 10,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 10,
+        "working": 10,
+        "answers": 10
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2020|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 11,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2020-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 11,
+        "working": 11,
+        "answers": 11
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2020|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2021|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 13,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2021-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 13,
+        "working": 13,
+        "answers": 13
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2021|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2022|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 11,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 11,
+        "working": 11,
+        "answers": 11
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2023|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2024|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2025|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2026|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 1",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H630/02",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2018|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 14,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 14,
+        "working": 14,
+        "answers": 14
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2019|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2020|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2020|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2021|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 13,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 13,
+        "working": 13,
+        "answers": 13
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2021|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2022|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 14,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 14,
+        "working": 14,
+        "answers": 14
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2023|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2024|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2025|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 14,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p1/ocr-mei-h640-01-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 14,
+        "working": 14,
+        "answers": 14
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2026|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Mechanics",
+      "paperCode": "H640/01",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2018|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 17,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 17,
+        "working": 17,
+        "answers": 17
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2019|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2020|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2020|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2021|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2021|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2022|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2023|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 18,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 18,
+        "working": 18,
+        "answers": 18
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2024|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 16,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 16,
+        "working": 16,
+        "answers": 16
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2025|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 17,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 17,
+        "working": 17,
+        "answers": 17
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2026|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Statistics",
+      "paperCode": "H640/02",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2018|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2019|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2020|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2020|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2021|autumn",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2021|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2022|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 12,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 12,
+        "working": 12,
+        "answers": 12
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2023|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 15,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 15,
+        "working": 15,
+        "answers": 15
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2024|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 18,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 18,
+        "working": 18,
+        "answers": 18
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2025|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 14,
+      "sourceFiles": [
+        "exams/source/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 14,
+        "working": 14,
+        "answers": 14
+      }
+    },
+    {
+      "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2026|summer",
+      "qualification": "A-Level Maths",
+      "examBoard": "OCR MEI",
+      "yearGroup": "Year 2",
+      "module": "Pure Mathematics and Comprehension",
+      "paperCode": "H640/03",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 27,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 27,
+        "working": 27,
+        "answers": 27
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 27,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 27,
+        "working": 27,
+        "answers": 27
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 31,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 31,
+        "working": 31,
+        "answers": 31
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p1/edexcel-1ma1-1f-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P1",
+      "paperCode": "1MA1/1F",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 25,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 25,
+        "working": 25,
+        "answers": 25
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 27,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 27,
+        "working": 27,
+        "answers": 27
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p2/edexcel-1ma1-2f-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P2",
+      "paperCode": "1MA1/2F",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 27,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 27,
+        "working": 27,
+        "answers": 27
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 28,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 28,
+        "working": 28,
+        "answers": 28
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 27,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 27,
+        "working": 27,
+        "answers": 27
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 29,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 29,
+        "working": 29,
+        "answers": 29
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 30,
+      "sourceFiles": [
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 30,
+        "working": 30,
+        "answers": 30
+      }
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Foundation",
+      "module": "P3",
+      "paperCode": "1MA1/3F",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 20,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 20,
+        "working": 20,
+        "answers": 20
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 20,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 20,
+        "working": 20,
+        "answers": 20
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 17,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p1/edexcel-1ma1-1h-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 17,
+        "working": 17,
+        "answers": 17
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P1",
+      "paperCode": "1MA1/1H",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 25,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 25,
+        "working": 25,
+        "answers": 25
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 20,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 20,
+        "working": 20,
+        "answers": 20
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p2/edexcel-1ma1-2h-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P2",
+      "paperCode": "1MA1/2H",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2017|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2017,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2017-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2017|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2017,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 20,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2017-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 20,
+        "working": 20,
+        "answers": 20
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2018|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2018,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 20,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2018-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 20,
+        "working": 20,
+        "answers": 20
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2018|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2018,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2018-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2019|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2019,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2019-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2019|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2019,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2020|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2020,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2020|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2020,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2021|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2021,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2021-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2021|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2021,
+      "session": "summer",
+      "status": "cancelled",
+      "resourceAvailability": "not-applicable",
+      "evidence": "https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year",
+      "reason": "Summer examinations were cancelled; the autumn sitting is recorded separately.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2022|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2022,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 26,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2022-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 26,
+        "working": 26,
+        "answers": 26
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2022|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2022,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 22,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 22,
+        "working": 22,
+        "answers": 22
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2023|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2023,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2023-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2023|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2023,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 24,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 24,
+        "working": 24,
+        "answers": 24
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2024|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2024,
+      "session": "autumn",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2024-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2024|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2024,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 21,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 21,
+        "working": 21,
+        "answers": 21
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2025|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2025,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2025|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2025,
+      "session": "summer",
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 23,
+      "sourceFiles": [
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 23,
+        "working": 23,
+        "answers": 23
+      }
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2026|autumn",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2026,
+      "session": "autumn",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record.",
+      "questionCount": 0
+    },
+    {
+      "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2026|summer",
+      "qualification": "GCSE Maths",
+      "examBoard": "Pearson Edexcel",
+      "tier": "Higher",
+      "module": "P3",
+      "paperCode": "1MA1/3H",
+      "examYear": 2026,
+      "session": "summer",
+      "status": "unverified",
+      "resourceAvailability": "not-established",
+      "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established.",
+      "questionCount": 0
+    }
+  ]
+}

@@ -4,7 +4,10 @@ const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/
 const root=path.resolve(__dirname,'..'),items=plan.papers.flatMap(p=>p.questions),ids=new Set(items.map(q=>q.id)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('72 existing Further Year 1 records gain only seven support fields; all other data is preserved',()=>{
  assert.equal(items.length,72);assert.equal(ids.size,72);assert.equal(plan.papers.length,8);assert.equal(all.length,plan.baselineCount);
- const old=all.filter(q=>!ids.has(q.id));assert.equal(old.length,plan.nonTargetCount);assert.equal(sha(JSON.stringify(old)),plan.nonTargetSHA256);
+ // Reconstruct the pre-provenance-migration view for the historical snapshot.
+ // The new fields and corrected mappings have separate exact regression checks.
+ const y1=require('../tools/exams/alevel-y1-bank-plan.json').papers.flatMap(p=>p.questions);
+ const old=all.filter(q=>!ids.has(q.id)).map(q=>{const copy={...q};if(q.qualification==='GCSE Maths'){delete copy.answerSourceFile;delete copy.answerSourcePages;}const item=y1.find(i=>i.record.id===q.id);if(item)copy.sourcePages=[...new Set(item.compact.flat().map(r=>r.page))].sort((a,b)=>a-b);return copy;});assert.equal(old.length,plan.nonTargetCount);assert.equal(sha(JSON.stringify(old)),plan.nonTargetSHA256);
  for(const item of items){const q=all.find(q=>q.id===item.id);assert.deepEqual(q,{...item.original,...item.additions});assert.equal(Object.keys(item.additions).length,7);assert.equal(sha(fs.readFileSync(path.join(root,q.questionFile))),item.compactSHA256);}
  assert.equal(C.validateIndex(structuredClone(all)).length,all.length);assert.equal(new Set(all.map(q=>q.id)).size,all.length);
 });

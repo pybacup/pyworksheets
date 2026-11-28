@@ -8,7 +8,9 @@ const gcse = all.filter(q => q.qualification === 'GCSE Maths' && q.tier === 'Hig
 
 test('Higher classification audits preserve IDs, marks, source metadata and all PDF references', () => {
   const protectedRecords = gcse.map(q => Object.fromEntries(
-    Object.entries(q).filter(([k]) => !['topic', 'topics', 'subtopic', 'subtopics'].includes(k))
+    // The approved provenance migration only adds these two fields; exact
+    // values are protected by exams-provenance.test.cjs.
+    Object.entries(q).filter(([k]) => !['topic', 'topics', 'subtopic', 'subtopics', 'answerSourceFile', 'answerSourcePages'].includes(k))
   ));
   // Recorded before the approved 18 October 2026 Higher classification changes.
   // Scope this guard to Higher so later imports into other banks do not invalidate it.

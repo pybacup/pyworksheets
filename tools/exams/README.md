@@ -176,3 +176,42 @@ node tools/exams/create-alevel-y1-review-sample.cjs /path/to/output/pdf
 Chrome browser checks require Playwright (or PLAYWRIGHT_MODULE pointing to
 the installed module). See `alevel-y1-processing-report.md` for counts,
 preservation checks and the official mark-scheme subtotal inconsistency.
+
+## Provenance and coverage checks
+
+Run `node tools/exams/check-provenance.cjs` before publishing an approved import.
+This read-only check reconciles every index record with its existing extraction
+manifest, verifies official source hashes, checks source page bounds against the
+actual PDFs, detects duplicate/missing references, and verifies the coverage register.
+It does not generate PDFs or change public filters.
+
+`sourceFile` / `sourcePages` refer only to the question paper. Booklet-only figures
+retain their own `answerBookletFile` / `answerBookletPages`. Official mark-scheme
+origins use `answerSourceFile` / `answerSourcePages`; all page numbers are one-based
+physical PDF pages, not printed folios. GCSE working space is already in its question
+paper, so GCSE does not need a separate Printed Answer Booklet reference.
+
+`apply-provenance.cjs` is the idempotent metadata-only migration for the approved
+28 November 2026 changes. It never regenerates PDFs. `provenance.cjs` contains the
+shared integrity rules and adapters for the existing Higher, Foundation pilot/bulk,
+A-Level and Further Maths manifest formats.
+
+`exams/data/coverage-register.json` is the machine-readable coverage snapshot;
+`exams/coverage-register.md` is its human-readable summary. Refresh both with
+`node tools/exams/coverage.cjs` after an approved import. Imported, confirmed missing,
+cancelled and unverified sittings are distinct. Availability is an explicit dated
+policy/evidence snapshot, not inferred automatically from the current calendar year.
+Neither coverage file is loaded by the public question filters.
+
+Focused regression: `node --test tests/exams-provenance.test.cjs`.
+
+Full metadata-change regression selection (47 tests):
+
+```sh
+node --test tests/exams.test.cjs tests/exams-classification.test.cjs tests/exams-foundation-classification-audit.test.cjs tests/exams-higher-classification-audit.test.cjs tests/exams-component-filter.test.cjs tests/exams-coordinate-geometry.test.cjs tests/exams-year1-secondary-tags.test.cjs tests/exams-practice.test.cjs tests/exams-paper.test.cjs tests/exams-further-y1-support.test.cjs tests/exams-provenance.test.cjs
+node tests/exams-component-filter.browser.cjs
+node tests/exams-further-y1-support.browser.cjs
+```
+
+The browser commands use the existing local Playwright installation via
+`PLAYWRIGHT_MODULE`. These checks do not regenerate any stored PDF.
