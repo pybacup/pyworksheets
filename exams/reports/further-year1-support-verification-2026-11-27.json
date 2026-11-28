@@ -1,0 +1,80 @@
+{
+  "questions": 72,
+  "papers": 8,
+  "officialBooklets": 8,
+  "officialMarkSchemes": 8,
+  "references": 216,
+  "checkedMarkSchemeWords": 11117,
+  "checkedBookletLabels": 149,
+  "missingFiles": 0,
+  "duplicateReferences": 0,
+  "unresolvedMappings": 0,
+  "additionalYearsWithoutQuestionPapers": [],
+  "archiveSHA256": "6887ea1df4ad7e2cb0db21b787ed867001648e4c882f62d6ad3ce49a92851ef4",
+  "papersByYear": [
+    {
+      "year": 2018,
+      "questions": 10,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 11
+    },
+    {
+      "year": 2019,
+      "questions": 8,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 15
+    },
+    {
+      "year": 2020,
+      "questions": 10,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 12
+    },
+    {
+      "year": 2021,
+      "questions": 9,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 14
+    },
+    {
+      "year": 2022,
+      "questions": 8,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 13
+    },
+    {
+      "year": 2023,
+      "questions": 10,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 21
+    },
+    {
+      "year": 2024,
+      "questions": 9,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 19
+    },
+    {
+      "year": 2025,
+      "questions": 8,
+      "marks": 60,
+      "questionPages": 4,
+      "bookletPages": 12,
+      "markSchemePages": 23
+    }
+  ]
+}
