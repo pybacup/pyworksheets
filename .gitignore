@@ -1,3 +1,6 @@
 
 # Local-only exam administration: never commit or deploy.
 /admin-tools/
+
+# Local exam review caches, renders and browser verification downloads.
+/tmp/

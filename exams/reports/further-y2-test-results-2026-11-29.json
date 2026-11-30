@@ -1,0 +1,104 @@
+{
+  "reviewedOn": "2026-11-29",
+  "javascript": {
+    "tests": 154,
+    "passed": 154,
+    "failed": 0
+  },
+  "python": {
+    "tests": 15,
+    "passed": 15,
+    "failed": 0
+  },
+  "browser": {
+    "suites": 17,
+    "passed": 17,
+    "failed": 0,
+    "results": [
+      {
+        "suite": "exams-alevel-y1-bank.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-alevel-y1-pilot.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-alevel-y2-bank.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-alevel-y2-pilot.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-answers.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-classification.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-component-filter.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-foundation-bank.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-foundation-pilot.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-further-y1-support.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-further-y2-bank.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-further-y2-pilot.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-gcse-bank.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-gcse.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-practice.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-results.browser.cjs",
+        "passed": true
+      },
+      {
+        "suite": "exams-working-space.browser.cjs",
+        "passed": true
+      }
+    ]
+  },
+  "provenance": {
+    "questions": 3005,
+    "variantReferences": 9015,
+    "uniqueFiles": 9376,
+    "sourceDocuments": 345,
+    "coverage": {
+      "imported": 145,
+      "cancelled": 30,
+      "unverified": 27,
+      "missing": 15
+    },
+    "missingFiles": 0,
+    "pageMappingErrors": 0
+  },
+  "archiveRetained": true,
+  "archiveSHA256": "99f080fe2883f71ec39db971443f7b77859ee7695b20508cec4d54d8b40269f6"
+}

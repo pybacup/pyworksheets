@@ -3,14 +3,14 @@ const root=path.resolve(__dirname,'..'),all=require('../exams/data/exam-index.js
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex'),ids=new Set(plan.questions.map(q=>q.record.id)),pilot=all.filter(q=>ids.has(q.id));
 test('pilot adds 13 numbered questions / 70 marks and preserves every existing record',()=>{
- const old=all.filter(q=>q.qualification!=='A-Level Maths');assert.equal(old.length,2329);assert.equal(sha(JSON.stringify(old)),plan.baselineSHA256);
+ require('./helpers/exam-history.cjs').preserved(all);
  assert.equal(pilot.length,13);assert.equal(pilot.reduce((n,q)=>n+q.marks,0),70);assert.deepEqual(pilot.map(q=>+q.question),Array.from({length:13},(_,i)=>i+1));
  assert.equal(C.validateIndex(structuredClone(all)).length,all.length);assert.equal(new Set(all.map(q=>q.id)).size,all.length);
  for(const key of ['questionFile','workingQuestionFile','answerFile']){const files=all.map(q=>q[key]).filter(Boolean);assert.equal(new Set(files).size,files.length);}
  for(const key of ['source','markScheme','answerBooklet'])assert.equal(sha(fs.readFileSync(path.join(root,plan[key+'File']))),plan[key+'SHA256']);
 });
 test('all 39 variants are readable and match audited source regions and official files',async()=>{
- for(const item of plan.questions){const q=pilot.find(q=>q.id===item.record.id);assert.deepEqual(q,item.record);assert.equal(q.paperCode,'H630/01');assert.equal(q.series,'June');assert.equal(q.examYear,2025);
+ for(const item of plan.questions){const q=pilot.find(q=>q.id===item.record.id);require('./helpers/exam-history.cjs').imported(q,item.record);assert.equal(q.paperCode,'H630/01');assert.equal(q.series,'June');assert.equal(q.examYear,2025);
   for(const [mode,key] of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){
    const bytes=fs.readFileSync(path.join(root,q[key]));assert.equal(sha(bytes),item[mode+'SHA256']);const d=await lib.PDFDocument.load(bytes);assert.equal(d.getPageCount(),item[mode].length);
    item[mode].forEach((group,i)=>{const size=d.getPage(i).getSize();assert.equal(size.width,Math.max(...group.map(p=>p.right-p.left))+10);assert(Math.abs(size.height-(group.reduce((h,p)=>h+p.bottom-p.top,0)+6*(group.length-1)+8))<.001);});

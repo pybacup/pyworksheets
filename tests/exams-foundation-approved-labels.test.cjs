@@ -17,7 +17,7 @@ test('approved Foundation primary and secondary skills remain findable through c
   assert.equal(q.subtopics[0],subtopic);assert.equal(new Set(q.subtopics).size,q.subtopics.length);
   const original=plan.flatMap(p=>p.questions).find(p=>p.record.id===id).record;
   // Later approved audits may add searchable skills without changing the source record.
-  assert.deepEqual({...original,topics:q.topics,subtopics:q.subtopics},q);
+  require('./helpers/exam-history.cjs').imported(q,original);
   assert(original.topics.every(t=>q.topics.includes(t)));
   assert(original.subtopics.every(t=>q.subtopics.includes(t)));
   for(const [skillTopic,skillSubtopic] of [[topic,subtopic],...alternatives]){

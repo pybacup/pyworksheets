@@ -18,11 +18,11 @@ test('approved Q11 inequality labels remain precise to the actual root/exponenti
  for(const item of [q,p2])assert.deepEqual(added.find(e=>e.record.id===item.id).record,item);
 });
 test('184 additions preserve all 2342 existing records including approved pilot',()=>{
- const old=all.filter(q=>!ids.has(q.id));assert.equal(old.length,plan.baselineCount);assert.equal(sha(JSON.stringify(old)),plan.baselineSHA256);
- assert.equal(added.length,184);assert.equal(bank.length,197);assert.equal(all.length,2526);assert.equal(C.validateIndex(structuredClone(all)).length,all.length);
+ require('./helpers/exam-history.cjs').preserved(all);
+ assert.equal(added.length,184);assert.equal(bank.length,197);assert.equal(all.length,3005);assert.equal(C.validateIndex(structuredClone(all)).length,all.length);
  assert.equal(new Set(all.map(q=>q.id)).size,all.length);assert.equal(all.filter(q=>q.tier==='Higher').length,997);assert.equal(all.filter(q=>q.tier==='Foundation').length,1260);
- for(const q of added)assert.deepEqual(all.find(e=>e.id===q.record.id),q.record);
- for(const q of pilot.questions)assert.deepEqual(all.find(e=>e.id===q.record.id),q.record);
+ for(const q of added)require('./helpers/exam-history.cjs').imported(all.find(e=>e.id===q.record.id),q.record);
+ for(const q of pilot.questions)require('./helpers/exam-history.cjs').imported(all.find(e=>e.id===q.record.id),q.record);
 });
 test('all 16 papers and official source trios match; all 591 PDF variants are readable',async()=>{
  const papers=[...plan.papers,{sources:{question:pilot.sourceFile,markScheme:pilot.markSchemeFile,answerBooklet:pilot.answerBookletFile},questions:pilot.questions}];assert.equal(papers.length,16);

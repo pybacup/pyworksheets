@@ -10,13 +10,13 @@ test('every GCSE working variant exists and retains every original question page
   const pdf=await lib.PDFDocument.load(fs.readFileSync(path.join(root,q.workingQuestionFile)));assert.equal(pdf.getPageCount(),item.parts.length,q.id);
   pdf.getPages().forEach((p,i)=>{assert(Math.abs(p.getWidth()-(item.parts[i].right-item.parts[i].left))<.001);assert(Math.abs(p.getHeight()-(item.parts[i].bottom-item.parts[i].top))<.001);pages++;});
  }
- assert.equal(pages,1046);assert(all.filter(q=>q.qualification!=='GCSE Maths').every(q=>q.workingQuestionFile===undefined));
+ assert.equal(pages,1046);assert(all.filter(q=>q.qualification!=='GCSE Maths').every(q=>C.safePath(q.workingQuestionFile,'exams/questions/')));
 });
 test('working mode selects separate variants without mutating the basket; other courses retain existing PDFs',async()=>{
  const q=all.find(q=>q.id==='edexcel-1ma1-1h-2024-june-q10'),original=JSON.stringify(q),other=all.find(q=>q.qualification!=='GCSE Maths');
- assert.equal(P.fileFor(q),q.questionFile);assert.equal(P.fileFor(q,true),q.workingQuestionFile);assert.equal(P.fileFor(other,true),other.questionFile);
+ assert.equal(P.fileFor(q),q.questionFile);assert.equal(P.fileFor(q,true),q.workingQuestionFile);assert.equal(P.fileFor(other,true),other.workingQuestionFile);
  const requested=[];await P.build([q,other],{lib,includeWorkingSpace:true,load:e=>{requested.push(e.questionFile);return fs.readFileSync(path.join(root,e.questionFile));}});
- assert.deepEqual(requested,[q.workingQuestionFile,other.questionFile]);assert.equal(JSON.stringify(q),original);
+ assert.deepEqual(requested,[q.workingQuestionFile,other.workingQuestionFile]);assert.equal(JSON.stringify(q),original);
  const missing={...q};delete missing.workingQuestionFile;assert.throws(()=>P.fileFor(missing,true),/not available/);
  await assert.rejects(()=>P.build([q],{lib,includeWorkingSpace:true,load:()=>{throw Error('HTTP 404');}}),/Question 10: HTTP 404/);
  for(const bad of ['../secret.pdf','https://example.com/q.pdf',q.questionFile])assert.throws(()=>C.validateIndex([{...q,workingQuestionFile:bad}]),/working-space PDF/);

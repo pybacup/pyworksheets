@@ -1,0 +1,1844 @@
+{
+  "paperCode": "Y420/01",
+  "examYear": 2025,
+  "series": "June",
+  "questionCount": 17,
+  "totalMarks": 144,
+  "baselineCount": 2889,
+  "baselineSHA256": "b85729fc48f02a78bc0f6986707a2532c4f48d1e46ec2a472b1c92d3c87b3699",
+  "sources": {
+    "question": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+    "answerBooklet": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+    "markScheme": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf"
+  },
+  "sourceHashes": {
+    "question": "800663558f16d812cbcb5c468ae99cfebf1662e43f25811e98f9c3997c29bb96",
+    "answerBooklet": "e6061b2b0b9a614e6cfed41d5d71b87f34fb4397647caa0cc4cfd8cd4efac693",
+    "markScheme": "8da1fa989139a686e1ab49ccfcd478f33e534e611b6ce5e670055acc0bcc4def"
+  },
+  "taxonomy": [
+    "Proof by Induction",
+    "Complex Numbers",
+    "Matrices",
+    "Vectors",
+    "Roots of Polynomials",
+    "Series",
+    "Calculus",
+    "Polar Coordinates",
+    "Hyperbolic Functions",
+    "Differential Equations"
+  ],
+  "specification": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/specification-at-a-glance/",
+  "questions": [
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q1",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "1",
+        "marks": 4,
+        "section": "A",
+        "topic": "Complex Numbers",
+        "topics": [
+          "Complex Numbers"
+        ],
+        "subtopic": "Solving a complex equation",
+        "subtopics": [
+          "Solving a complex equation",
+          "Arithmetic with complex numbers"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q1.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/working-space/ocr-y420-01-2025-june-q1.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q1.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          2
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          11
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 98,
+            "bottom": 174.005
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 98,
+            "bottom": 174.005
+          },
+          {
+            "source": "answerBooklet",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 86.255,
+            "bottom": 428.5
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 11,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 195.25
+          }
+        ]
+      ],
+      "compactSHA256": "da287c719134b4c4921246da7533808083938e91eaa916f6ce155559d37e8b62",
+      "workingSHA256": "d7185d3214e04a5a4929fba23ae7227cdb6887b6fcee047ace8e8023deee26a5",
+      "answersSHA256": "c7f4cf209a2d6cadf2e1a1c348283fb8fba57e4d8c6023ec7108cb3128e87623"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q2",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "2",
+        "marks": 4,
+        "section": "A",
+        "topic": "Vectors",
+        "topics": [
+          "Vectors"
+        ],
+        "subtopic": "Angles between planes",
+        "subtopics": [
+          "Angles between planes",
+          "Scalar product"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/vectors/ocr-y420-01-2025-june-q2.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/vectors/working-space/ocr-y420-01-2025-june-q2.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/vectors/ocr-y420-01-2025-june-q2.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          2
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          12
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 218.005,
+            "bottom": 267.005
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 218.005,
+            "bottom": 267.005
+          },
+          {
+            "source": "answerBooklet",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 427.5,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 12,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 522.1
+          }
+        ]
+      ],
+      "compactSHA256": "ab6dceedbaf5061bcd188fa0f5a3538601e12aaca97a0f8a21a88bd11fe0180c",
+      "workingSHA256": "569bf851434c7ba6e791838135c0b113e4c5d5aff946b4510ade35581a0d7338",
+      "answersSHA256": "f5e9386d0ca8d5bd05e99b658c49c7b228d470a778d0af02e9a1b6ef7bea40b6"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q3",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "3",
+        "marks": 5,
+        "section": "A",
+        "topic": "Series",
+        "topics": [
+          "Series"
+        ],
+        "subtopic": "Summation formulae",
+        "subtopics": [
+          "Summation formulae",
+          "Finite sums"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/series/ocr-y420-01-2025-june-q3.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/series/working-space/ocr-y420-01-2025-june-q3.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/series/ocr-y420-01-2025-june-q3.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          3
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          13
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 311.005,
+            "bottom": 387.005
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 311.005,
+            "bottom": 387.005
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 3,
+            "left": 44,
+            "right": 551,
+            "top": 63.775,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 13,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 277.77
+          }
+        ]
+      ],
+      "compactSHA256": "9231aa748ce79767ea6c495f9d448d0eb8386593e137cd0cb0da02e477d8e810",
+      "workingSHA256": "ec4578c7ad5a89dec1527e87cfbec0f316ebf9ca436c50776952d1a8a250cc71",
+      "answersSHA256": "2c421449fdad76af403d4c684a727335ab797e5381317f809f3e6d80b2976645"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q4",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "4",
+        "marks": 7,
+        "section": "A",
+        "topic": "Matrices",
+        "topics": [
+          "Matrices"
+        ],
+        "subtopic": "Inverse of a product of matrices",
+        "subtopics": [
+          "Inverse of a product of matrices",
+          "Matrix multiplication and inverse"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/matrices/ocr-y420-01-2025-june-q4.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/matrices/working-space/ocr-y420-01-2025-june-q4.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/matrices/ocr-y420-01-2025-june-q4.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          4
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          14
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 431.005,
+            "bottom": 546.662
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 431.005,
+            "bottom": 546.662
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 4,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 14,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 364.27
+          }
+        ]
+      ],
+      "compactSHA256": "357e73a3d2747c4af8f800f3093f83ccc6d41bc65cfc84a00cc20b03b8cef0dc",
+      "workingSHA256": "15d114f2d266b863312840b028ec1e9af5fc225761893f04bccbd301d8a78161",
+      "answersSHA256": "bc5b0f90c0b711d09d7ada6268aadf923c700034a49131ca56e94f20bf215b3c"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q5",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "5",
+        "marks": 4,
+        "section": "A",
+        "topic": "Roots of Polynomials",
+        "topics": [
+          "Roots of Polynomials"
+        ],
+        "subtopic": "Transformed roots",
+        "subtopics": [
+          "Transformed roots",
+          "Relations between roots"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/roots-of-polynomials/ocr-y420-01-2025-june-q5.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/roots-of-polynomials/working-space/ocr-y420-01-2025-june-q5.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/roots-of-polynomials/ocr-y420-01-2025-june-q5.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          5
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          15
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 578.005,
+            "bottom": 641.005
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 551,
+            "top": 578.005,
+            "bottom": 641.005
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 5,
+            "left": 44,
+            "right": 551,
+            "top": 63.775,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 15,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 362.68
+          }
+        ]
+      ],
+      "compactSHA256": "390b805abd5688d613bddd1f9a686f81dc393c93b61786a9bcbfdf719261ac7d",
+      "workingSHA256": "b201e528ca0e73b918e34c52b48cb24e0440cb3002fbf45fcd93a5774dbd5215",
+      "answersSHA256": "4f8051891758ec543f8e44d739fe6e7a8fc4ccb0ccf336a7b432daee05eda52e"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q6",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "6",
+        "marks": 9,
+        "section": "A",
+        "topic": "Polar Coordinates",
+        "topics": [
+          "Polar Coordinates",
+          "Calculus"
+        ],
+        "subtopic": "Area enclosed by a polar curve",
+        "subtopics": [
+          "Area enclosed by a polar curve",
+          "Cartesian and polar conversion",
+          "Polar equations"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/polar-coordinates/ocr-y420-01-2025-june-q6.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/polar-coordinates/working-space/ocr-y420-01-2025-june-q6.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/polar-coordinates/ocr-y420-01-2025-june-q6.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          3
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          6
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          16
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 3,
+            "left": 44,
+            "right": 551,
+            "top": 61.715,
+            "bottom": 426.596
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 3,
+            "left": 44,
+            "right": 551,
+            "top": 61.715,
+            "bottom": 426.596
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 16,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 488.45
+          }
+        ]
+      ],
+      "compactSHA256": "7d318df1bc1638b1a3d55ad92de3e4d77ee77929de8b338f5e44b3023823a066",
+      "workingSHA256": "c8bd16dc4d19c43a1c758abec8c3b90320a57c46ba0c4b02bc2f7fd7e28d4bba",
+      "answersSHA256": "ad9ebe42794d5551f21060a6a696d21dfd630a86e14af8f13ea3625993be16a8"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q7",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "7",
+        "marks": 8,
+        "section": "B",
+        "topic": "Calculus",
+        "topics": [
+          "Calculus"
+        ],
+        "subtopic": "Integration using partial fractions",
+        "subtopics": [
+          "Integration using partial fractions",
+          "Partial fractions",
+          "Definite integration",
+          "Integration"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q7.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/working-space/ocr-y420-01-2025-june-q7.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q7.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          4
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          7
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          17
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 551,
+            "top": 98,
+            "bottom": 167.008
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 551,
+            "top": 98,
+            "bottom": 167.008
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 7,
+            "left": 44,
+            "right": 551,
+            "top": 86.255,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 17,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 467.62
+          }
+        ]
+      ],
+      "compactSHA256": "dc45627f5e00383ba4e311c3a41f6e6f490831e1fac193d9559d3a8071156bf5",
+      "workingSHA256": "b993036160c03b3ecbb3be6028a462d2bff8985f5a3911b6d68daac0610b0a4d",
+      "answersSHA256": "22d64723cea4caf1af6db27733d2a736133695df2647bdce2129fb69aa698d3f"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q8",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "8",
+        "marks": 7,
+        "section": "B",
+        "topic": "Proof by Induction",
+        "topics": [
+          "Proof by Induction",
+          "Calculus",
+          "Series"
+        ],
+        "subtopic": "Proof by induction with differentiation",
+        "subtopics": [
+          "Proof by induction with differentiation",
+          "Differentiation",
+          "Maclaurin series"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/proof-by-induction/ocr-y420-01-2025-june-q8.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/proof-by-induction/working-space/ocr-y420-01-2025-june-q8.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/proof-by-induction/ocr-y420-01-2025-june-q8.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          4
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          8,
+          9
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          18,
+          19
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 551,
+            "top": 211.008,
+            "bottom": 352.005
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 551,
+            "top": 211.008,
+            "bottom": 352.005
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 8,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 9,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 18,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 322.62
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 19,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 384.3
+          }
+        ]
+      ],
+      "compactSHA256": "ac83699babe323fed9dfa329d914f295ed1f97a41483cb257b2c51c6a7f32f94",
+      "workingSHA256": "5c0568a03f37e6816a196e2a7a1fc6f27c7a1c2c374b1a39ce9ad8eee008fe3e",
+      "answersSHA256": "4bd1b17c763aca848286506e83ee81a5af444937c7eb298d5a6e45af16e09e34"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q9",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "9",
+        "marks": 10,
+        "section": "B",
+        "topic": "Complex Numbers",
+        "topics": [
+          "Complex Numbers",
+          "Roots of Polynomials"
+        ],
+        "subtopic": "Roots of unity",
+        "subtopics": [
+          "Roots of unity",
+          "Argand diagrams",
+          "Modulus-argument form and powers",
+          "Trigonometry"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q9.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/working-space/ocr-y420-01-2025-june-q9.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q9.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          5
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          10
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          20,
+          21,
+          22
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 513.971
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 513.971
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 10,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 20,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 353.87
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 21,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 531.425
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 22,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 266.55
+          }
+        ]
+      ],
+      "compactSHA256": "5af4294db39b37b12f59954e0fdd5b0180a9cb1df82d4430b3ef6f4a80b0d3b8",
+      "workingSHA256": "a36c4afa8f639a73a9360d3b6fcab2aeca240cbf67d31cb40069363a8e3cdb58",
+      "answersSHA256": "9972ed75abf34a6b0f590e8873a19e169681a38066ba65bef0292124003db846"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q10",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "10",
+        "marks": 4,
+        "section": "B",
+        "topic": "Calculus",
+        "topics": [
+          "Calculus"
+        ],
+        "subtopic": "Integration using inverse trigonometric functions",
+        "subtopics": [
+          "Integration using inverse trigonometric functions",
+          "Completing the square",
+          "Definite integration",
+          "Integration"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q10.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/working-space/ocr-y420-01-2025-june-q10.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q10.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          5
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          11
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          23
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 551,
+            "top": 552.19,
+            "bottom": 623.425
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 551,
+            "top": 552.19,
+            "bottom": 623.425
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 11,
+            "left": 44,
+            "right": 551,
+            "top": 63.775,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 23,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 375.5
+          }
+        ]
+      ],
+      "compactSHA256": "c05f76086159b3204edfe75045449def456b1b342733fcccf564975de45c718a",
+      "workingSHA256": "63484d46060f519560fa873dcd808ba268edd7a55a22b0285090e2de75192e3a",
+      "answersSHA256": "53cbd8bb4f6e7ff9d22b7c2d814550efb2e5cc9aab12cd44ce0aa563f7f89813"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q11",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "11",
+        "marks": 14,
+        "section": "B",
+        "topic": "Vectors",
+        "topics": [
+          "Vectors"
+        ],
+        "subtopic": "Vector geometry in three dimensions",
+        "subtopics": [
+          "Vector geometry in three dimensions",
+          "Intersecting lines in three dimensions",
+          "Distance between parallel lines",
+          "Scalar product"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/vectors/ocr-y420-01-2025-june-q11.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/vectors/working-space/ocr-y420-01-2025-june-q11.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/vectors/ocr-y420-01-2025-june-q11.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          6
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          12,
+          13
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          24,
+          25,
+          26
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 59.122,
+            "bottom": 257.122
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 59.122,
+            "bottom": 257.122
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 12,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 13,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 24,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 285.77
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 25,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 493.25
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 26,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 445.2
+          }
+        ]
+      ],
+      "compactSHA256": "e060e189f4a09603492f327484afd8223199228238bef4d614397c3a528fd817",
+      "workingSHA256": "b9458d2dbf418e2e64baf5c63f50b53a2b9b280c4c7444affe493f04d5ffa238",
+      "answersSHA256": "895014a1b6612baf02ba91591c6abbf9a56f928088349b0c5c1823009bc56480"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q12",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "12",
+        "marks": 8,
+        "section": "B",
+        "topic": "Roots of Polynomials",
+        "topics": [
+          "Roots of Polynomials",
+          "Complex Numbers"
+        ],
+        "subtopic": "Relations between roots",
+        "subtopics": [
+          "Relations between roots",
+          "Complex roots of a quartic"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/roots-of-polynomials/ocr-y420-01-2025-june-q12.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/roots-of-polynomials/working-space/ocr-y420-01-2025-june-q12.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/roots-of-polynomials/ocr-y420-01-2025-june-q12.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          6
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          14
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          27,
+          28
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 301.122,
+            "bottom": 458.122
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 301.122,
+            "bottom": 458.122
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 14,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 27,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 517.275
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 28,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 438.77
+          }
+        ]
+      ],
+      "compactSHA256": "37006eadff0a5a71cb1fe1b3183880bee9a73947864ca83ae4afc351c0a06fe3",
+      "workingSHA256": "84a502a9d60ed9ef119adcde567ba7023159a17431648d2b8dc8b101e0347d3b",
+      "answersSHA256": "b807399a9cb05e9de9f8722d9cbcfc9c5a030f7b00e3e015cbd0dd94e1897e5c"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q13",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "13",
+        "marks": 11,
+        "section": "B",
+        "topic": "Differential Equations",
+        "topics": [
+          "Differential Equations",
+          "Calculus"
+        ],
+        "subtopic": "Integrating factors",
+        "subtopics": [
+          "Integrating factors",
+          "First order differential equations",
+          "Stationary points",
+          "Differential equations"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/differential-equations/ocr-y420-01-2025-june-q13.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/differential-equations/working-space/ocr-y420-01-2025-june-q13.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/differential-equations/ocr-y420-01-2025-june-q13.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          6
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          15
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          29,
+          30
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 494,
+            "bottom": 619.126
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 551,
+            "top": 494,
+            "bottom": 619.126
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 15,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 29,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 177.62
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 30,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 468.43
+          }
+        ]
+      ],
+      "compactSHA256": "82143d8c9a21ba252a7ac75b55c4e8b33ceb399afc8515d3ebd57ed8706ef4ad",
+      "workingSHA256": "1aae343da574f0ef7e1bf455d9b5ee72fdb3b57dee6fe928e8f8a5db6df58847",
+      "answersSHA256": "1b6a05a6ec780573b929e70d3478413015a678d04fba911ac858ba678378100b"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q14",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "14",
+        "marks": 10,
+        "section": "B",
+        "topic": "Hyperbolic Functions",
+        "topics": [
+          "Hyperbolic Functions",
+          "Matrices"
+        ],
+        "subtopic": "Hyperbolic identities",
+        "subtopics": [
+          "Hyperbolic identities",
+          "Hyperbolic equations",
+          "Matrix transformations and determinant",
+          "Exponentials and logarithms"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/hyperbolic-functions/ocr-y420-01-2025-june-q14.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/hyperbolic-functions/working-space/ocr-y420-01-2025-june-q14.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/hyperbolic-functions/ocr-y420-01-2025-june-q14.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          7
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          16,
+          17
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          31,
+          32
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 551,
+            "top": 60.278,
+            "bottom": 271.274
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 551,
+            "top": 60.278,
+            "bottom": 271.274
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 16,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 17,
+            "left": 44,
+            "right": 551,
+            "top": 62.877,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 31,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 531.425
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 32,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 172.82
+          }
+        ]
+      ],
+      "compactSHA256": "f6b6f1c8af24661c8e79f696a513dfea91d3f87c67b934e10a8f18f3b31d4fa8",
+      "workingSHA256": "55924299466c324e529672501fd5756dd27b765c5f2f89f6d07b018b647743c9",
+      "answersSHA256": "282da4ff5044801420355c871cbaec852f8e8e886cb7cf285e7e7d76c47eb003"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q15",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "15",
+        "marks": 9,
+        "section": "B",
+        "topic": "Series",
+        "topics": [
+          "Series",
+          "Complex Numbers"
+        ],
+        "subtopic": "Complex geometric series",
+        "subtopics": [
+          "Complex geometric series",
+          "Geometric series",
+          "Complex exponentials"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/series/ocr-y420-01-2025-june-q15.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/series/working-space/ocr-y420-01-2025-june-q15.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/series/ocr-y420-01-2025-june-q15.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          7
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          18
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          33
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 551,
+            "top": 315.274,
+            "bottom": 523.585
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 551,
+            "top": 315.274,
+            "bottom": 523.585
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 18,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 33,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 520.5
+          }
+        ]
+      ],
+      "compactSHA256": "718f3488540905b4bacc3798060e53a1654b593d19246514475916262f6fe6f4",
+      "workingSHA256": "ddd9899a841c67fcfb8b9e9a48115e6e6fb9569a5b9387fe200b94373af00a08",
+      "answersSHA256": "3c22e9901e1bdd7cd38d72e2b9c87e4a5f173fec6a457cd807075150c3404fb3"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q16",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "16",
+        "marks": 12,
+        "section": "B",
+        "topic": "Calculus",
+        "topics": [
+          "Calculus"
+        ],
+        "subtopic": "Definite integration",
+        "subtopics": [
+          "Definite integration",
+          "Volumes of revolution",
+          "Area under a curve",
+          "Integration"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q16.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/calculus/working-space/ocr-y420-01-2025-june-q16.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/calculus/ocr-y420-01-2025-june-q16.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          8
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          19,
+          20
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          34,
+          35,
+          36,
+          37
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 8,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 554.45
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 8,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 554.45
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 19,
+            "left": 44,
+            "right": 551,
+            "top": 63.775,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 20,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 34,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 388.32
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 35,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 489.25
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 36,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 486.05
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 37,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 323.43
+          }
+        ]
+      ],
+      "compactSHA256": "bac6193ad448e5c851a45ef247966761b928af9213e88b93f361f2b39d28b2e0",
+      "workingSHA256": "21aa6076414bc604b9c1ca35a46462038a41176af14b41d5271dec6439afe9d0",
+      "answersSHA256": "67e88a5761f9c63a0bf24161a2b15d1e79aea3534bbf49f911d2a3e5f1cc19de"
+    },
+    {
+      "record": {
+        "id": "ocr-y420-01-2025-june-q17",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Pure",
+        "tier": "",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y420/01",
+        "paperName": "Core Pure",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-05-22",
+        "question": "17",
+        "marks": 18,
+        "section": "B",
+        "topic": "Differential Equations",
+        "topics": [
+          "Differential Equations"
+        ],
+        "subtopic": "Differential equation modelling",
+        "subtopics": [
+          "Differential equation modelling",
+          "First order differential equations",
+          "Second order differential equations",
+          "Initial conditions",
+          "Modelling",
+          "Differential equations"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/pure/differential-equations/ocr-y420-01-2025-june-q17.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/pure/differential-equations/working-space/ocr-y420-01-2025-june-q17.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/pure/differential-equations/ocr-y420-01-2025-june-q17.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+        "sourcePages": [
+          9
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          21,
+          22
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          38,
+          39
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 9,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 584.021
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 9,
+            "left": 44,
+            "right": 551,
+            "top": 58.005,
+            "bottom": 584.021
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 21,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 22,
+            "left": 44,
+            "right": 551,
+            "top": 63.774,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 38,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 482.05
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 39,
+            "left": 40,
+            "right": 802,
+            "top": 52,
+            "bottom": 459.6
+          }
+        ]
+      ],
+      "compactSHA256": "fbfdec6b8d06eb5bceff404f72572681579d795448fa6d186a63b7e34df11894",
+      "workingSHA256": "b79bc40cee1b6a12678c79d14b56450963c82102465a8b6bc72523a1e705d086",
+      "answersSHA256": "fa18c3d09bc8602a12fc5749952517053667815c6a3b9eb976b1854852484e51"
+    }
+  ]
+}

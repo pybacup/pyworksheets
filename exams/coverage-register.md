@@ -1,8 +1,8 @@
 # PY Exams coverage register
 
-Reviewed: 2026-11-28. This is a documented snapshot; no automatic external-resource discovery is implied.
+Reviewed: 2026-11-29. This is a documented snapshot; no automatic external-resource discovery is implied.
 
-Current PY Exams banks plus the three configured empty Further Maths modules; not a catalogue of every examination board or optional module.
+Current PY Exams banks plus configured Further Maths Pure and Numerical Methods modules; not a catalogue of every examination board or optional module.
 
 [Machine-readable register: every sitting and its evidence](data/coverage-register.json)
 
@@ -10,7 +10,7 @@ Current PY Exams banks plus the three configured empty Further Maths modules; no
 | --- | ---: | ---: | ---: | ---: |
 | A-Level Further Maths / OCR / Year 1 / Y410/01 | 8 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 1 / Y414/01 | 0 | 8 | 2 | 1 |
-| A-Level Further Maths / OCR / Year 2 / Y420/01 | 0 | 7 | 2 | 1 |
+| A-Level Further Maths / OCR / Year 2 / Y420/01 | 7 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 2 / Y434/01 | 0 | 7 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 1 / H630/01 | 8 | 0 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 1 / H630/02 | 8 | 0 | 2 | 1 |
@@ -35,7 +35,7 @@ Summer means May/June; autumn means October/November. Existing index labels and 
 
 ## Evidence and interpretation
 
-- [OCR official Further Maths resources](https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/): the three empty Further Maths modules have confirmed listed resources.
+- [OCR official Further Maths resources](https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/): unimported Further Maths sittings have confirmed listed resources.
 - [Ofqual cancellation record](https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year): summer 2020/2021 examinations were cancelled.
 - November 2025 GCSE and all listed 2026 sittings are unverified, not confirmed available imports.
 - GCSE working space is part of the original question paper, so no separate answer booklet is expected.

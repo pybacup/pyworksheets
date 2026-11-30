@@ -3,13 +3,13 @@ const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
 const root=path.resolve(__dirname,'..'),rows=all.filter(q=>q.tier==='Foundation'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('all 45 Foundation papers and official schemes have complete, unique triples and correct totals',async()=>{
- assert.equal(rows.length,1260);assert.equal(all.length,2329);assert.equal(new Set(all.map(q=>q.id)).size,2329);assert.equal(C.validateIndex(structuredClone(all)).length,2329);
+ assert.equal(rows.length,1260);assert.equal(all.length,3005);assert.equal(new Set(all.map(q=>q.id)).size,3005);assert.equal(C.validateIndex(structuredClone(all)).length,3005);require('./helpers/exam-history.cjs').preserved(all);
  const papers=new Map();for(const q of rows){if(!papers.has(q.sourceFile))papers.set(q.sourceFile,[]);papers.get(q.sourceFile).push(q);}
  assert.equal(papers.size,45);
  for(const qs of papers.values()){assert.equal(qs.reduce((a,q)=>a+q.marks,0),80);assert.deepEqual(qs.map(q=>+q.question).sort((a,b)=>a-b),Array.from({length:qs.length},(_,i)=>i+1));}
  const schemes=new Set([pilot.markSchemeFile]),files=new Set();
  for(const paper of plan){schemes.add(paper.markSchemeFile);assert.equal(hash(fs.readFileSync(path.join(root,paper.sourceFile))),paper.sourceSHA256);assert.equal(hash(fs.readFileSync(path.join(root,paper.markSchemeFile))),paper.markSchemeSHA256);
-  for(const item of paper.questions){const q=all.find(q=>q.id===item.record.id);assert.deepEqual(q,item.record);assert.equal(q.paperCode,`1MA1/${q.paperNumber}F`);assert.equal(q.paper,'P'+q.paperNumber);assert.equal(q.examBoard,'Pearson Edexcel');assert.equal(q.tier,'Foundation');
+  for(const item of paper.questions){const q=all.find(q=>q.id===item.record.id);require('./helpers/exam-history.cjs').imported(q,item.record);assert.equal(q.paperCode,`1MA1/${q.paperNumber}F`);assert.equal(q.paper,'P'+q.paperNumber);assert.equal(q.examBoard,'Pearson Edexcel');assert.equal(q.tier,'Foundation');
    for(const [mode,key] of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){assert(!files.has(q[key]));files.add(q[key]);const b=fs.readFileSync(path.join(root,q[key]));assert.equal(hash(b),item[mode+'SHA256'],q.id+mode);const d=await lib.PDFDocument.load(b);assert(d.getPageCount()>0);if(mode!=='compact')assert.equal(d.getPageCount(),item[mode].length);}
   }
  }

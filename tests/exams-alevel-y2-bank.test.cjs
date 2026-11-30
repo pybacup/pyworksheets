@@ -3,7 +3,7 @@ const root=path.resolve(__dirname,'..'),C=require('../assets/exams/core.js'),P=r
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex'),qs=all.filter(q=>q.qualification==='A-Level Maths'&&q.yearGroup==='Year 2'),newIDs=new Set(plan.papers.flatMap(p=>p.questions.map(q=>q.record.id)));
 test('Year 2 covers all 24 papers; all earlier records and approved pilot are unchanged',()=>{
  C.validateIndex(structuredClone(all));assert.equal(qs.length,363);assert.equal(newIDs.size,349);
- assert.equal(sha(JSON.stringify(all.filter(q=>!newIDs.has(q.id)))),plan.baselineSHA256);
+ require('./helpers/exam-history.cjs').preserved(all);
  assert.deepEqual(qs.filter(q=>q.examYear===2025&&q.paperCode==='H640/03'),pilot.questions.map(q=>q.record));
  for(let year=2018;year<=2025;year++)for(let n=1;n<=3;n++){
   const code='H640/0'+n,paper=qs.filter(q=>q.examYear===year&&q.paperCode===code);

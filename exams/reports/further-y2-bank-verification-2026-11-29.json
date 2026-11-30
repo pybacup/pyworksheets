@@ -1,0 +1,46 @@
+{
+  "papers": [
+    {
+      "year": 2019,
+      "series": "June",
+      "questions": 17,
+      "marks": 144
+    },
+    {
+      "year": 2020,
+      "series": "November",
+      "questions": 16,
+      "marks": 144
+    },
+    {
+      "year": 2021,
+      "series": "Autumn",
+      "questions": 17,
+      "marks": 144
+    },
+    {
+      "year": 2022,
+      "series": "June",
+      "questions": 15,
+      "marks": 144
+    },
+    {
+      "year": 2023,
+      "series": "June",
+      "questions": 17,
+      "marks": 144
+    },
+    {
+      "year": 2024,
+      "series": "June",
+      "questions": 17,
+      "marks": 144
+    }
+  ],
+  "checkedWordsAndLabels": {
+    "question": 6648,
+    "answerBooklet": 250,
+    "markScheme": 19171
+  },
+  "geometryErrors": []
+}

@@ -1,0 +1,115 @@
+{
+  "verifiedOn": "2026-11-30",
+  "archive": "A Level Further Core Pure.zip",
+  "archiveSHA256": "99f080fe2883f71ec39db971443f7b77859ee7695b20508cec4d54d8b40269f6",
+  "verifiedOriginals": 21,
+  "missing": 0,
+  "mismatched": 0,
+  "resources": [
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2019-june-answer-booklet.pdf",
+      "sha256": "fa2c6e2c812671883ca04e8dd0ba3752e029720359509ad95eade4965c4003ee",
+      "archiveEntry": "A Level Further Core Pure/2019 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2019-june-ms.pdf",
+      "sha256": "bc940dbb3a19bcdf89b4b3dd8ab77086984ec956799820e096f73c44fa0f62a8",
+      "archiveEntry": "A Level Further Core Pure/2019 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2019-june.pdf",
+      "sha256": "ed2d3ee9fc6b4c9b6b03f8cc18de49b69fd77cddb588d83febb122934a3ed6c0",
+      "archiveEntry": "A Level Further Core Pure/2019 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2020-november-answer-booklet.pdf",
+      "sha256": "867c2c0bc37ecff2580000267b6165692f68e98dcc18094fd825f9fcd736d4fc",
+      "archiveEntry": "A Level Further Core Pure/2020 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2020-november-ms.pdf",
+      "sha256": "14fbfda7c6331c2c774bf2af8be4a4b45b107fe6ca07e1d227ba94e23810fc1c",
+      "archiveEntry": "A Level Further Core Pure/2020 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2020-november.pdf",
+      "sha256": "0eba335864a7a74c8debfcd8ee53a051bec4e0962ef5a30ea819c0ecdc7f1c59",
+      "archiveEntry": "A Level Further Core Pure/2020 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2021-autumn-answer-booklet.pdf",
+      "sha256": "4400ddc5af5d2d16b7c5df11c0244ec0b9cd5b77cf30368693818fc4dc8bb917",
+      "archiveEntry": "A Level Further Core Pure/2021 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2021-autumn-ms.pdf",
+      "sha256": "4ac144fdddc96d6d907342f7da02c15b8dbb858ad0c2e0ca48304d461ddf1a7c",
+      "archiveEntry": "A Level Further Core Pure/2021 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2021-autumn.pdf",
+      "sha256": "c55ff7c50c64d291107099ce22a32a170dfeee763209ca52293f229f9220e7aa",
+      "archiveEntry": "A Level Further Core Pure/2021 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2022-june-answer-booklet.pdf",
+      "sha256": "65ec9d8086b830bcbaa582d6e80d1308495590ad335b8b0538813b5710e55b46",
+      "archiveEntry": "A Level Further Core Pure/2022 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2022-june-ms.pdf",
+      "sha256": "eac9b8fae58f30b40f4bd3024c39af4fa7f95fa260708b3b04d0d0d18529b154",
+      "archiveEntry": "A Level Further Core Pure/2022 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2022-june.pdf",
+      "sha256": "5c8fa426408cc8a908fc5344ba4824a4c9f4b7ea56708b6ced24df53d417ca75",
+      "archiveEntry": "A Level Further Core Pure/2022 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2023-june-answer-booklet.pdf",
+      "sha256": "b9c739cf71aa13b60214e5cd1e44666a9354e1a3bead2f8d260224537d4cef28",
+      "archiveEntry": "A Level Further Core Pure/2023 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2023-june-ms.pdf",
+      "sha256": "fcf033874abaa70b112049232eb1c001c748827b08dd42b663e5f7ebcb5762ea",
+      "archiveEntry": "A Level Further Core Pure/2023 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2023-june.pdf",
+      "sha256": "615c0ad009a5d2aa8ba90958970314479ed97f95c227bed7aa25d585227d50da",
+      "archiveEntry": "A Level Further Core Pure/2023 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2024-june-answer-booklet.pdf",
+      "sha256": "3496c76dcd7d7e1c644972cf71caecd370cd955bf09607b4cd2fb163fdb48daf",
+      "archiveEntry": "A Level Further Core Pure/2024 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2024-june-ms.pdf",
+      "sha256": "dbfe1598395635006f0ccb82636f9e2abf68e6bd0595b27fb7a51a1c91783b8b",
+      "archiveEntry": "A Level Further Core Pure/2024 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2024-june.pdf",
+      "sha256": "e14b3ec09c205f57e6fe817d268099a1fa94a7e3d7cd149bad5871644833aeb5",
+      "archiveEntry": "A Level Further Core Pure/2024 Core AL QP.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2025-june-answer-booklet.pdf",
+      "sha256": "e6061b2b0b9a614e6cfed41d5d71b87f34fb4397647caa0cc4cfd8cd4efac693",
+      "archiveEntry": "A Level Further Core Pure/2025 Core AL AB.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2025-june-ms.pdf",
+      "sha256": "8da1fa989139a686e1ab49ccfcd478f33e534e611b6ce5e670055acc0bcc4def",
+      "archiveEntry": "A Level Further Core Pure/2025 Core AL MS.pdf"
+    },
+    {
+      "file": "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2025-june.pdf",
+      "sha256": "800663558f16d812cbcb5c468ae99cfebf1662e43f25811e98f9c3997c29bb96",
+      "archiveEntry": "A Level Further Core Pure/2025 Core AL QP.pdf"
+    }
+  ]
+}

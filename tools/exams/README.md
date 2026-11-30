@@ -215,3 +215,97 @@ node tests/exams-further-y1-support.browser.cjs
 
 The browser commands use the existing local Playwright installation via
 `PLAYWRIGHT_MODULE`. These checks do not regenerate any stored PDF.
+
+## Further Maths Year 2 Y420 approved pilot snapshot (June 2025)
+
+`further-y2-june-2025-y420-01-plan.json` contains the reviewed source identities,
+separate question/booklet/mark-scheme page mappings, crop rectangles, proposed
+classifications and hashes for 17 questions / 144 marks. Only the three 2025
+source PDFs are extracted. The supplied archive is retained for the later review;
+no 2019-2024 question is processed by these tools.
+
+Pilot tools, run separately when needed:
+
+```sh
+python tools/exams/plan-further-y2-pilot.py
+node tools/exams/generate-further-y2-pilot.cjs
+python tools/exams/verify-further-y2-pilot.py
+node tools/exams/create-further-y2-pilot-samples.cjs
+node --test tests/exams-further-y2-pilot.test.cjs
+node tests/exams-further-y2-pilot.browser.cjs
+```
+
+The planner uses pdfplumber and the supplied ZIP, re-reading only the stored pilot
+sources if its temporary geometry cache is absent. Verification uses pypdfium2
+and pdfplumber and never generates PDFs. Browser checks use `PLAYWRIGHT_MODULE`.
+All original 2,889 records and their 9,007 existing exam PDFs remain unchanged;
+the new manifest is registered with the shared provenance validator. The existing
+coverage register initially identified only the 2025 Y420 sitting as imported;
+the approved bulk stage below now supersedes that coverage snapshot.
+
+See `exams/reports/further-y2-pilot-audit-2026-11-29.md` and the accompanying
+classification/resource reports before any bulk processing or publication.
+
+## Further Maths Year 2 Y420 complete supplied bank (2019-2025)
+
+The six remaining sittings add 99 questions to the unchanged 17-question pilot:
+116 questions / 1,008 raw marks, with compact, official response-booklet and
+official mark-scheme variants for every question. All 2,889 earlier records and
+9,007 original PDFs remain unchanged. The archive is retained pending final review.
+
+`further-y2-bank-plan.json` stores separate source identities, hashes and physical
+page/crop mappings. `further-y2-classifications.py` contains individual reviewed
+classifications rather than keyword rules. Required booklet-only grids are
+explicit compact regions. Adjacent official answer rows sometimes overlap
+vertically in different columns; `pieces` preserves each table column in its
+original x/y position, without clipping denominators or taking another answer.
+The 2024 Q7/Q10 appendix exemplars have explicit question ownership.
+
+```sh
+python tools/exams/inspect-further-y2-bank.py
+python tools/exams/plan-further-y2-bank.py
+node tools/exams/generate-further-y2-bank.cjs
+python tools/exams/verify-further-y2-bank.py
+python tools/exams/check-further-y2-mark-subtotals.py
+node tools/exams/create-further-y2-bank-samples.cjs
+node --test tests/exams-further-y2-bank.test.cjs
+node tests/exams-further-y2-bank.browser.cjs
+node tools/exams/check-provenance.cjs
+```
+
+Inspection caches only source geometry under tmp/pdfs/further-y2-bank and can
+read the stored originals when the archive is absent. The generator only writes
+the six new sittings' variants and appends/reconciles their records, checking
+the immutable earlier-bank baseline and unchanged pilot. It does not publish.
+
+See `exams/reports/further-y2-processing-audit-2026-11-29.md`, its JSON summary,
+the full classification/page-mapping review and test-results JSON. Mixed samples
+are under output/pdf/further-y2-bank. No public UI/assets were changed.
+
+## Further Pure classification standardisation (Year 1 and Year 2)
+
+The approved import manifests above are historical extraction snapshots. Their
+classification wording is superseded by `further-pure-taxonomy-review.json`,
+which records exact before/after classifications and preservation fingerprints.
+`normalise-further-pure-taxonomy.cjs` contains the reviewed canonical skill
+mapping and individual-question exceptions. Only the public index's Further
+Pure classification fields change; PDFs, source metadata, marks and IDs do not.
+
+Do not rerun a PDF generator or source planner to edit taxonomy. Historical
+regression assertions explicitly apply this reviewed migration to the old
+classification snapshots and still compare every other metadata field exactly.
+The dedicated taxonomy tests protect the full original index, the 2,817
+unaffected records and every allowed final classification.
+
+```sh
+node --test tests/exams-further-pure-taxonomy.test.cjs
+node tests/exams-further-y1-support.browser.cjs
+node tests/exams-further-y2-bank.browser.cjs
+node tools/exams/report-further-pure-taxonomy.cjs
+```
+
+The report generator reads completed regression logs under
+`tmp/further-pure-taxonomy/` and writes documentation only. The complete old-label
+mapping, question-specific decisions, before/after counts for every label and
+exact record changes are in
+`exams/reports/further-pure-taxonomy-2026-11-29.md` and its JSON companion.

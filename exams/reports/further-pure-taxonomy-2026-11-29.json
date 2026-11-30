@@ -1,0 +1,3157 @@
+{
+  "date": "2026-11-29",
+  "bankQuestions": 3005,
+  "affectedScopeQuestions": 188,
+  "changedRecords": 109,
+  "changedByYear": {
+    "Year 1": 53,
+    "Year 2": 56
+  },
+  "before": {
+    "Year 1": {
+      "questions": 72,
+      "subtopics": 55,
+      "primarySubtopics": 55
+    },
+    "Year 2": {
+      "questions": 116,
+      "subtopics": 108,
+      "primarySubtopics": 53
+    }
+  },
+  "after": {
+    "Year 1": {
+      "questions": 72,
+      "subtopics": 39,
+      "primarySubtopics": 29
+    },
+    "Year 2": {
+      "questions": 116,
+      "subtopics": 95,
+      "primarySubtopics": 51
+    }
+  },
+  "fieldChanges": {
+    "topic": 0,
+    "topics": 0,
+    "subtopic": 72,
+    "subtopics": 109
+  },
+  "distinctAcrossBothYears": {
+    "before": 124,
+    "after": 102
+  },
+  "countTables": {
+    "Year 1": {
+      "before": {
+        "Angle between vectors": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Angles between planes": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Argand diagram regions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Argand diagrams and complex arithmetic": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Argand diagrams and loci": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Argand loci and intersections": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Arithmetic with complex numbers": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Arrangement of planes": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Associativity of matrix multiplication": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Complex roots of a cubic": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Complex roots of a polynomial": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Complex roots of a quartic": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Complex transformations on an Argand diagram": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Conjugate roots": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Determinants and combined transformations": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Exact finite series": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Finite series": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Finite sums": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Invariant lines": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Inverse matrices and planes": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Inverse of a product of matrices": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix equations and unique solutions": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix multiplication": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix multiplication and inverse": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Matrix multiplication, determinants and inverse": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix powers": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Matrix powers and transformations": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Matrix transformations": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix transformations and determinant": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix transformations and planes": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Modulus-argument form and powers": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Modulus-argument form and products": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Modulus, argument and exact trigonometric values": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Modulus, argument and parallelograms": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Planes and determinants": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Planes and position vectors": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Planes, matrices and angles": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Polynomial roots with complex roots": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Powers of a matrix and proof": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Powers using modulus-argument form": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Reflection matrices and powers": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Relations between roots": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Sequences": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Series and partial fractions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Series formula": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Solving a complex equation": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Summation formula and induction": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Summation formulae": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Transformations and invariant lines": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Transformations and matrix powers": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Transformations, determinants and invariant lines": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Transformed roots": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Transformed roots of a quadratic": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Vector geometry in three dimensions": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Vectors and planes": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        }
+      },
+      "after": {
+        "Angle between vectors": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Angles between planes": {
+          "primary": 3,
+          "secondary": 1,
+          "filter": 4
+        },
+        "Argand diagram regions": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Argand diagrams": {
+          "primary": 1,
+          "secondary": 5,
+          "filter": 6
+        },
+        "Arithmetic with complex numbers": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Arrangement of planes": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Associativity of matrix multiplication": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Complex loci": {
+          "primary": 4,
+          "secondary": 2,
+          "filter": 6
+        },
+        "Complex powers": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Complex roots of a polynomial": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Complex transformations on an Argand diagram": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Conjugate roots": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Coplanar vectors": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Determinants": {
+          "primary": 1,
+          "secondary": 10,
+          "filter": 11
+        },
+        "Exact trigonometric values": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Finite sums": {
+          "primary": 3,
+          "secondary": 5,
+          "filter": 8
+        },
+        "Intersection of three planes": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Intersections of complex loci": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Invariant lines": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Inverse of a product of matrices": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Matrix equations": {
+          "primary": 1,
+          "secondary": 3,
+          "filter": 4
+        },
+        "Matrix inverses": {
+          "primary": 3,
+          "secondary": 5,
+          "filter": 8
+        },
+        "Matrix multiplication": {
+          "primary": 2,
+          "secondary": 4,
+          "filter": 6
+        },
+        "Matrix powers": {
+          "primary": 6,
+          "secondary": 1,
+          "filter": 7
+        },
+        "Matrix transformations": {
+          "primary": 4,
+          "secondary": 6,
+          "filter": 10
+        },
+        "Method of differences": {
+          "primary": 2,
+          "secondary": 2,
+          "filter": 4
+        },
+        "Modulus-argument form": {
+          "primary": 5,
+          "secondary": 1,
+          "filter": 6
+        },
+        "Partial fractions": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Plane equations": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Polynomial equations from roots": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Proof by induction": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Relations between roots": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Scalar product": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Sequences": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Solving a complex equation": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Summation formulae": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Transformed roots": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Unit vectors": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Vectors parallel to planes": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        }
+      }
+    },
+    "Year 2": {
+      "before": {
+        "Angle between vectors": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Angles between planes": {
+          "primary": 2,
+          "secondary": 2,
+          "filter": 4
+        },
+        "Area enclosed by a polar curve": {
+          "primary": 5,
+          "secondary": 0,
+          "filter": 5
+        },
+        "Area of a triangle": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Area under a curve": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Argand diagram regions": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Argand diagrams": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Argand diagrams and loci": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Argand loci and intersections": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Arithmetic with complex numbers": {
+          "primary": 2,
+          "secondary": 4,
+          "filter": 6
+        },
+        "Arrangement of planes": {
+          "primary": 3,
+          "secondary": 2,
+          "filter": 5
+        },
+        "Auxiliary equations": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Cartesian and polar conversion": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Completing the square": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Complex exponentials": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Complex geometric series": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Complex roots of a cubic": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Complex roots of a polynomial": {
+          "primary": 5,
+          "secondary": 0,
+          "filter": 5
+        },
+        "Complex roots of a quartic": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Complex transformations on an Argand diagram": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Conjugate roots": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Coupled differential equations": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Damped oscillations": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "De Moivre's theorem": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Definite integration": {
+          "primary": 1,
+          "secondary": 19,
+          "filter": 20
+        },
+        "Determinants and combined transformations": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Differential equation modelling": {
+          "primary": 6,
+          "secondary": 1,
+          "filter": 7
+        },
+        "Differential equations": {
+          "primary": 0,
+          "secondary": 13,
+          "filter": 13
+        },
+        "Differentiation": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Differentiation of inverse trigonometric functions": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Distance between parallel lines": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Domains of functions": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Exponentials and logarithms": {
+          "primary": 0,
+          "secondary": 7,
+          "filter": 7
+        },
+        "Finite sums": {
+          "primary": 0,
+          "secondary": 9,
+          "filter": 9
+        },
+        "First order differential equations": {
+          "primary": 0,
+          "secondary": 8,
+          "filter": 8
+        },
+        "Geometric series": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Hyperbolic differentiation": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Hyperbolic equations": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Hyperbolic identities": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Hyperbolic integration": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Hyperbolic substitution": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Improper integrals": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Initial conditions": {
+          "primary": 0,
+          "secondary": 11,
+          "filter": 11
+        },
+        "Integrating factors": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Integration": {
+          "primary": 0,
+          "secondary": 24,
+          "filter": 24
+        },
+        "Integration by parts": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Integration using inverse hyperbolic functions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Integration using inverse trigonometric functions": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Integration using partial fractions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Intersecting lines in three dimensions": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Invariant lines": {
+          "primary": 1,
+          "secondary": 3,
+          "filter": 4
+        },
+        "Inverse hyperbolic functions": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Inverse matrices and planes": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Inverse of a product of matrices": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Kinematics": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Limits": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Line and plane angles": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Line and plane intersections": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Maclaurin series": {
+          "primary": 6,
+          "secondary": 1,
+          "filter": 7
+        },
+        "Matrix equations and unique solutions": {
+          "primary": 0,
+          "secondary": 5,
+          "filter": 5
+        },
+        "Matrix multiplication": {
+          "primary": 1,
+          "secondary": 5,
+          "filter": 6
+        },
+        "Matrix multiplication and inverse": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Matrix powers": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Matrix powers and transformations": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Matrix transformations": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Matrix transformations and determinant": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Mean value of a function": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Method of differences": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Modelling": {
+          "primary": 0,
+          "secondary": 7,
+          "filter": 7
+        },
+        "Modulus-argument form and powers": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Modulus-argument form and products": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Modulus, argument and parallelograms": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Multiple-angle identities": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Parametric differentiation": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Partial fractions": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Particular integrals": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Percentage error": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Planes and determinants": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Point to line distance": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Point to plane distance": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Polar equations": {
+          "primary": 1,
+          "secondary": 6,
+          "filter": 7
+        },
+        "Powers of a matrix and proof": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Proof by induction with differentiation": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Proof by induction with divisibility": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Quadratic discriminant": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Relations between roots": {
+          "primary": 7,
+          "secondary": 1,
+          "filter": 8
+        },
+        "Roots of unity": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Scalar product": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Second order differential equations": {
+          "primary": 2,
+          "secondary": 4,
+          "filter": 6
+        },
+        "Series and partial fractions": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Series approximations and validity": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Simple harmonic motion": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Singular matrices": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Sketching polar curves": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Skew lines": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Solving a complex equation": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Stationary points": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Summation formula and induction": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Summation formulae": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Tangents and normals": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Transformations and invariant lines": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Transformations, determinants and invariant lines": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Transformed roots": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Trigonometry": {
+          "primary": 0,
+          "secondary": 8,
+          "filter": 8
+        },
+        "Vector geometry in three dimensions": {
+          "primary": 8,
+          "secondary": 0,
+          "filter": 8
+        },
+        "Vector product": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Vectors and planes": {
+          "primary": 0,
+          "secondary": 5,
+          "filter": 5
+        },
+        "Volumes of revolution": {
+          "primary": 3,
+          "secondary": 1,
+          "filter": 4
+        }
+      },
+      "after": {
+        "Angle between vectors": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Angles between planes": {
+          "primary": 2,
+          "secondary": 2,
+          "filter": 4
+        },
+        "Area enclosed by a polar curve": {
+          "primary": 5,
+          "secondary": 0,
+          "filter": 5
+        },
+        "Area of a triangle": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Area under a curve": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Argand diagram regions": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Argand diagrams": {
+          "primary": 0,
+          "secondary": 9,
+          "filter": 9
+        },
+        "Arithmetic with complex numbers": {
+          "primary": 2,
+          "secondary": 4,
+          "filter": 6
+        },
+        "Arrangement of planes": {
+          "primary": 3,
+          "secondary": 2,
+          "filter": 5
+        },
+        "Auxiliary equations": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Cartesian and polar conversion": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Completing the square": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Complex exponentials": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Complex geometric series": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Complex loci": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Complex powers": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Complex roots of a polynomial": {
+          "primary": 5,
+          "secondary": 5,
+          "filter": 10
+        },
+        "Complex transformations on an Argand diagram": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Conjugate roots": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Coupled differential equations": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Damped oscillations": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "De Moivre's theorem": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Definite integration": {
+          "primary": 1,
+          "secondary": 19,
+          "filter": 20
+        },
+        "Determinants": {
+          "primary": 1,
+          "secondary": 8,
+          "filter": 9
+        },
+        "Differential equation modelling": {
+          "primary": 6,
+          "secondary": 1,
+          "filter": 7
+        },
+        "Differential equations": {
+          "primary": 0,
+          "secondary": 13,
+          "filter": 13
+        },
+        "Differentiation": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Differentiation of inverse trigonometric functions": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Distance between parallel lines": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Divisibility": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Domains of functions": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Exponentials and logarithms": {
+          "primary": 0,
+          "secondary": 7,
+          "filter": 7
+        },
+        "Finite sums": {
+          "primary": 0,
+          "secondary": 9,
+          "filter": 9
+        },
+        "First order differential equations": {
+          "primary": 0,
+          "secondary": 8,
+          "filter": 8
+        },
+        "Geometric series": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Hyperbolic differentiation": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Hyperbolic equations": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Hyperbolic identities": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Hyperbolic integration": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Hyperbolic substitution": {
+          "primary": 1,
+          "secondary": 0,
+          "filter": 1
+        },
+        "Improper integrals": {
+          "primary": 3,
+          "secondary": 0,
+          "filter": 3
+        },
+        "Initial conditions": {
+          "primary": 0,
+          "secondary": 11,
+          "filter": 11
+        },
+        "Integrating factors": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Integration": {
+          "primary": 0,
+          "secondary": 24,
+          "filter": 24
+        },
+        "Integration by parts": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Integration using inverse hyperbolic functions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Integration using inverse trigonometric functions": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Integration using partial fractions": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Intersecting lines in three dimensions": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Intersection of three planes": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Intersections of complex loci": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Invariant lines": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Inverse hyperbolic functions": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Inverse of a product of matrices": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Kinematics": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Limits": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Line and plane angles": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Line and plane intersections": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Maclaurin series": {
+          "primary": 6,
+          "secondary": 1,
+          "filter": 7
+        },
+        "Matrix equations": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Matrix inverses": {
+          "primary": 1,
+          "secondary": 4,
+          "filter": 5
+        },
+        "Matrix multiplication": {
+          "primary": 1,
+          "secondary": 6,
+          "filter": 7
+        },
+        "Matrix powers": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Matrix transformations": {
+          "primary": 1,
+          "secondary": 6,
+          "filter": 7
+        },
+        "Mean value of a function": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Method of differences": {
+          "primary": 3,
+          "secondary": 1,
+          "filter": 4
+        },
+        "Modulus-argument form": {
+          "primary": 2,
+          "secondary": 7,
+          "filter": 9
+        },
+        "Multiple-angle identities": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Parametric differentiation": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Partial fractions": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Particular integrals": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Percentage error": {
+          "primary": 0,
+          "secondary": 2,
+          "filter": 2
+        },
+        "Point to line distance": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Point to plane distance": {
+          "primary": 1,
+          "secondary": 2,
+          "filter": 3
+        },
+        "Polar equations": {
+          "primary": 1,
+          "secondary": 6,
+          "filter": 7
+        },
+        "Proof by induction": {
+          "primary": 3,
+          "secondary": 4,
+          "filter": 7
+        },
+        "Quadratic discriminant": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Relations between roots": {
+          "primary": 7,
+          "secondary": 1,
+          "filter": 8
+        },
+        "Roots of unity": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Scalar product": {
+          "primary": 0,
+          "secondary": 6,
+          "filter": 6
+        },
+        "Second order differential equations": {
+          "primary": 2,
+          "secondary": 4,
+          "filter": 6
+        },
+        "Series approximations and validity": {
+          "primary": 0,
+          "secondary": 4,
+          "filter": 4
+        },
+        "Simple harmonic motion": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Singular matrices": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Sketching polar curves": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Skew lines": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Solving a complex equation": {
+          "primary": 2,
+          "secondary": 0,
+          "filter": 2
+        },
+        "Stationary points": {
+          "primary": 0,
+          "secondary": 3,
+          "filter": 3
+        },
+        "Summation formulae": {
+          "primary": 4,
+          "secondary": 0,
+          "filter": 4
+        },
+        "Tangents and normals": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Transformed roots": {
+          "primary": 1,
+          "secondary": 1,
+          "filter": 2
+        },
+        "Trigonometry": {
+          "primary": 0,
+          "secondary": 8,
+          "filter": 8
+        },
+        "Vector product": {
+          "primary": 2,
+          "secondary": 1,
+          "filter": 3
+        },
+        "Vectors parallel to planes": {
+          "primary": 0,
+          "secondary": 1,
+          "filter": 1
+        },
+        "Volumes of revolution": {
+          "primary": 3,
+          "secondary": 1,
+          "filter": 4
+        }
+      }
+    }
+  },
+  "mapping": [
+    {
+      "label": "Matrix multiplication and inverse",
+      "replacements": [
+        "Matrix inverses",
+        "Matrix multiplication"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 3
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2019-q3",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Matrix multiplication",
+            "Inverse of a product of matrices"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2025-q1",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Matrix multiplication",
+            "Inverse of a product of matrices"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2025-june-q4",
+          "finalPrimary": "Inverse of a product of matrices",
+          "finalSubtopics": [
+            "Inverse of a product of matrices",
+            "Matrix inverses",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q3",
+          "finalPrimary": "Inverse of a product of matrices",
+          "finalSubtopics": [
+            "Inverse of a product of matrices",
+            "Matrix inverses",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q2",
+          "finalPrimary": "Matrix multiplication",
+          "finalSubtopics": [
+            "Matrix multiplication",
+            "Matrix inverses",
+            "Matrix equations"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Matrix multiplication, determinants and inverse",
+      "replacements": [
+        "Matrix multiplication",
+        "Determinants",
+        "Matrix inverses"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q6",
+          "finalPrimary": "Matrix multiplication",
+          "finalSubtopics": [
+            "Matrix multiplication",
+            "Determinants",
+            "Matrix inverses"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Matrix transformations and determinant",
+      "replacements": [
+        "Matrix transformations",
+        "Determinants"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 5
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q4",
+          "finalPrimary": "Matrix transformations",
+          "finalSubtopics": [
+            "Matrix transformations",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2025-june-q14",
+          "finalPrimary": "Hyperbolic identities",
+          "finalSubtopics": [
+            "Hyperbolic identities",
+            "Hyperbolic equations",
+            "Matrix transformations",
+            "Determinants",
+            "Exponentials and logarithms"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q9",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Determinants",
+            "Matrix transformations",
+            "Quadratic discriminant"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q9",
+          "finalPrimary": "Matrix transformations",
+          "finalSubtopics": [
+            "Matrix transformations",
+            "Determinants",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q4",
+          "finalPrimary": "Determinants",
+          "finalSubtopics": [
+            "Determinants",
+            "Matrix transformations",
+            "Singular matrices"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q8",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations",
+            "Determinants",
+            "Proof by induction"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Determinants and combined transformations",
+      "replacements": [
+        "Determinants",
+        "Matrix transformations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 1
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2024-q5",
+          "finalPrimary": "Determinants",
+          "finalSubtopics": [
+            "Determinants",
+            "Matrix transformations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q4",
+          "finalPrimary": "Determinants",
+          "finalSubtopics": [
+            "Determinants",
+            "Matrix transformations",
+            "Singular matrices"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Matrix powers and transformations",
+      "replacements": [
+        "Matrix powers",
+        "Matrix transformations"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 1
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q8",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2025-q3",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q8",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations",
+            "Determinants",
+            "Proof by induction"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Transformations and matrix powers",
+      "replacements": [
+        "Matrix powers",
+        "Matrix transformations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2021-q6",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations",
+            "Determinants"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Reflection matrices and powers",
+      "replacements": [
+        "Matrix transformations",
+        "Matrix powers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2023-q1",
+          "finalPrimary": "Matrix transformations",
+          "finalSubtopics": [
+            "Matrix transformations",
+            "Matrix powers"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Transformations and invariant lines",
+      "replacements": [
+        "Invariant lines",
+        "Matrix transformations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2022-q8",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Matrix transformations",
+            "Determinants",
+            "Matrix inverses",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q11",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Matrix transformations",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q6",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Matrix transformations",
+            "Matrix multiplication"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Transformations, determinants and invariant lines",
+      "replacements": [
+        "Invariant lines",
+        "Determinants",
+        "Matrix transformations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 1
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2019-q6",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Determinants",
+            "Matrix transformations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q9",
+          "finalPrimary": "Invariant lines",
+          "finalSubtopics": [
+            "Invariant lines",
+            "Determinants",
+            "Matrix transformations",
+            "Quadratic discriminant"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Matrix equations and unique solutions",
+      "replacements": [
+        "Matrix equations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 5
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2022-q1",
+          "finalPrimary": "Matrix equations",
+          "finalSubtopics": [
+            "Matrix equations",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q14",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations",
+            "Intersection of three planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q2",
+          "finalPrimary": "Matrix multiplication",
+          "finalSubtopics": [
+            "Matrix multiplication",
+            "Matrix inverses",
+            "Matrix equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q15",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q14",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Arrangement of planes",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q15",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations",
+            "Intersection of three planes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Inverse matrices and planes",
+      "replacements": [
+        "Matrix inverses",
+        "Intersection of three planes",
+        "Matrix equations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2019-q4",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Angles between planes",
+            "Scalar product"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q15",
+          "finalPrimary": "Point to line distance",
+          "finalSubtopics": [
+            "Point to line distance",
+            "Arrangement of planes",
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Point to plane distance",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q14",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Arrangement of planes",
+            "Determinants"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Matrix transformations and planes",
+      "replacements": [
+        "Matrix transformations",
+        "Determinants",
+        "Intersection of three planes",
+        "Matrix equations"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2025-q4",
+          "finalPrimary": "Matrix transformations",
+          "finalSubtopics": [
+            "Matrix transformations",
+            "Determinants",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Matrix inverses"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Planes and determinants",
+      "replacements": [
+        "Arrangement of planes",
+        "Determinants"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 4
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2023-q8",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2024-q7",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q14",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations",
+            "Intersection of three planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q15",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q14",
+          "finalPrimary": "Matrix inverses",
+          "finalSubtopics": [
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Arrangement of planes",
+            "Determinants"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q15",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Determinants",
+            "Matrix equations",
+            "Intersection of three planes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Planes and position vectors",
+      "replacements": [
+        "Arrangement of planes",
+        "Coplanar vectors"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2018-q10",
+          "finalPrimary": "Arrangement of planes",
+          "finalSubtopics": [
+            "Arrangement of planes",
+            "Coplanar vectors"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Planes, matrices and angles",
+      "replacements": [
+        "Angles between planes",
+        "Matrix equations",
+        "Scalar product"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2021-q3",
+          "finalPrimary": "Angles between planes",
+          "finalSubtopics": [
+            "Angles between planes",
+            "Matrix equations",
+            "Scalar product",
+            "Intersection of three planes"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Vectors and planes",
+      "replacements": [],
+      "counts": {
+        "Year 1": 3,
+        "Year 2": 5
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2022-q2",
+          "finalPrimary": "Angles between planes",
+          "finalSubtopics": [
+            "Angles between planes",
+            "Scalar product",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2024-q9",
+          "finalPrimary": "Angle between vectors",
+          "finalSubtopics": [
+            "Angle between vectors",
+            "Scalar product",
+            "Unit vectors",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2025-q2",
+          "finalPrimary": "Angle between vectors",
+          "finalSubtopics": [
+            "Angle between vectors",
+            "Scalar product"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q15",
+          "finalPrimary": "Point to line distance",
+          "finalSubtopics": [
+            "Point to line distance",
+            "Arrangement of planes",
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Point to plane distance",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q13",
+          "finalPrimary": "Line and plane intersections",
+          "finalSubtopics": [
+            "Line and plane intersections",
+            "Line and plane angles",
+            "Angles between planes",
+            "Vector product",
+            "Point to line distance"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q2",
+          "finalPrimary": "Line and plane angles",
+          "finalSubtopics": [
+            "Line and plane angles",
+            "Scalar product"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q16",
+          "finalPrimary": "Point to line distance",
+          "finalSubtopics": [
+            "Point to line distance",
+            "Point to plane distance"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q11",
+          "finalPrimary": "Point to plane distance",
+          "finalSubtopics": [
+            "Point to plane distance",
+            "Line and plane intersections",
+            "Line and plane angles"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Vector geometry in three dimensions",
+      "replacements": [],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 8
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q10",
+          "finalPrimary": "Angle between vectors",
+          "finalSubtopics": [
+            "Angle between vectors",
+            "Scalar product",
+            "Unit vectors",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2025-june-q11",
+          "finalPrimary": "Intersecting lines in three dimensions",
+          "finalSubtopics": [
+            "Intersecting lines in three dimensions",
+            "Distance between parallel lines",
+            "Scalar product"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q12",
+          "finalPrimary": "Area of a triangle",
+          "finalSubtopics": [
+            "Area of a triangle",
+            "Intersecting lines in three dimensions"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q8",
+          "finalPrimary": "Intersecting lines in three dimensions",
+          "finalSubtopics": [
+            "Intersecting lines in three dimensions",
+            "Angle between vectors",
+            "Scalar product"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q15",
+          "finalPrimary": "Point to line distance",
+          "finalSubtopics": [
+            "Point to line distance",
+            "Arrangement of planes",
+            "Matrix inverses",
+            "Intersection of three planes",
+            "Matrix equations",
+            "Point to plane distance",
+            "Vectors parallel to planes"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q11",
+          "finalPrimary": "Vector product",
+          "finalSubtopics": [
+            "Vector product",
+            "Scalar product",
+            "Angles between planes",
+            "Skew lines"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q13",
+          "finalPrimary": "Line and plane intersections",
+          "finalSubtopics": [
+            "Line and plane intersections",
+            "Line and plane angles",
+            "Angles between planes",
+            "Vector product",
+            "Point to line distance"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q16",
+          "finalPrimary": "Point to line distance",
+          "finalSubtopics": [
+            "Point to line distance",
+            "Point to plane distance"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q11",
+          "finalPrimary": "Point to plane distance",
+          "finalSubtopics": [
+            "Point to plane distance",
+            "Line and plane intersections",
+            "Line and plane angles"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Powers of a matrix and proof",
+      "replacements": [
+        "Matrix powers",
+        "Proof by induction"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2023-q6",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Proof by induction"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q6",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Proof by induction",
+            "Matrix multiplication"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q8",
+          "finalPrimary": "Matrix powers",
+          "finalSubtopics": [
+            "Matrix powers",
+            "Matrix transformations",
+            "Determinants",
+            "Proof by induction"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Modulus-argument form and powers",
+      "replacements": [
+        "Modulus-argument form",
+        "Complex powers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 6
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q3",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Complex powers"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2025-june-q9",
+          "finalPrimary": "Roots of unity",
+          "finalSubtopics": [
+            "Roots of unity",
+            "Argand diagrams",
+            "Modulus-argument form",
+            "Complex powers",
+            "Trigonometry"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q10",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial",
+            "Modulus-argument form",
+            "Complex powers",
+            "Conjugate roots"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q11",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial",
+            "Complex transformations on an Argand diagram",
+            "Modulus-argument form",
+            "Complex powers",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q3",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Arithmetic with complex numbers"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q11",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial",
+            "Complex transformations on an Argand diagram",
+            "Argand diagrams",
+            "Modulus-argument form"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q5",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial",
+            "Argand diagrams",
+            "Modulus-argument form"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Powers using modulus-argument form",
+      "replacements": [
+        "Modulus-argument form",
+        "Complex powers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2023-q7",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Complex powers"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Modulus-argument form and products",
+      "replacements": [
+        "Modulus-argument form",
+        "Arithmetic with complex numbers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 3
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2025-q5",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Arithmetic with complex numbers"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q3",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Arithmetic with complex numbers"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q1",
+          "finalPrimary": "Arithmetic with complex numbers",
+          "finalSubtopics": [
+            "Arithmetic with complex numbers",
+            "Modulus-argument form"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q2",
+          "finalPrimary": "Arithmetic with complex numbers",
+          "finalSubtopics": [
+            "Arithmetic with complex numbers",
+            "Modulus-argument form"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Modulus, argument and exact trigonometric values",
+      "replacements": [
+        "Modulus-argument form",
+        "Exact trigonometric values",
+        "Arithmetic with complex numbers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2021-q7",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Exact trigonometric values",
+            "Arithmetic with complex numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Modulus, argument and parallelograms",
+      "replacements": [
+        "Modulus-argument form",
+        "Argand diagrams",
+        "Arithmetic with complex numbers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 1
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2022-q7",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Argand diagrams",
+            "Arithmetic with complex numbers"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q12",
+          "finalPrimary": "Modulus-argument form",
+          "finalSubtopics": [
+            "Modulus-argument form",
+            "Argand diagrams",
+            "Arithmetic with complex numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Argand diagrams and complex arithmetic",
+      "replacements": [
+        "Argand diagrams",
+        "Arithmetic with complex numbers"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q2",
+          "finalPrimary": "Argand diagrams",
+          "finalSubtopics": [
+            "Argand diagrams",
+            "Arithmetic with complex numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Argand diagrams and loci",
+      "replacements": [
+        "Complex loci",
+        "Argand diagrams"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2018-q9",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Argand diagrams",
+            "Argand diagram regions",
+            "Modulus-argument form"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2019-q7",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q8",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Intersections of complex loci",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q6",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Argand diagrams",
+            "Argand diagram regions"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Argand loci and intersections",
+      "replacements": [
+        "Complex loci",
+        "Intersections of complex loci",
+        "Argand diagrams"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2021-q9",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Intersections of complex loci",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2024-q8",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Intersections of complex loci",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q8",
+          "finalPrimary": "Complex loci",
+          "finalSubtopics": [
+            "Complex loci",
+            "Intersections of complex loci",
+            "Argand diagrams"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q13",
+          "finalPrimary": "Argand diagram regions",
+          "finalSubtopics": [
+            "Argand diagram regions",
+            "Complex loci",
+            "Intersections of complex loci",
+            "Argand diagrams"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Polynomial roots with complex roots",
+      "replacements": [
+        "Polynomial equations from roots",
+        "Conjugate roots"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2018-q4",
+          "finalPrimary": "Polynomial equations from roots",
+          "finalSubtopics": [
+            "Polynomial equations from roots",
+            "Conjugate roots"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Complex roots of a cubic",
+      "replacements": [
+        "Complex roots of a polynomial"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2023-q3",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q8",
+          "finalPrimary": "Relations between roots",
+          "finalSubtopics": [
+            "Relations between roots",
+            "Complex roots of a polynomial"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q10",
+          "finalPrimary": "Relations between roots",
+          "finalSubtopics": [
+            "Relations between roots",
+            "Complex roots of a polynomial"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Complex roots of a quartic",
+      "replacements": [
+        "Complex roots of a polynomial"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 3
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q7",
+          "finalPrimary": "Complex roots of a polynomial",
+          "finalSubtopics": [
+            "Complex roots of a polynomial"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2025-june-q12",
+          "finalPrimary": "Relations between roots",
+          "finalSubtopics": [
+            "Relations between roots",
+            "Complex roots of a polynomial"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q8",
+          "finalPrimary": "Relations between roots",
+          "finalSubtopics": [
+            "Relations between roots",
+            "Complex roots of a polynomial"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q10",
+          "finalPrimary": "Relations between roots",
+          "finalSubtopics": [
+            "Relations between roots",
+            "Complex roots of a polynomial"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Transformed roots of a quadratic",
+      "replacements": [
+        "Transformed roots"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2021-q2",
+          "finalPrimary": "Transformed roots",
+          "finalSubtopics": [
+            "Transformed roots"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Finite series",
+      "replacements": [
+        "Finite sums"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2019-q1",
+          "finalPrimary": "Finite sums",
+          "finalSubtopics": [
+            "Finite sums",
+            "Method of differences"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Exact finite series",
+      "replacements": [
+        "Finite sums"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2020-q1",
+          "finalPrimary": "Finite sums",
+          "finalSubtopics": [
+            "Finite sums",
+            "Method of differences"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Series formula",
+      "replacements": [
+        "Proof by induction",
+        "Finite sums"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 0
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2019-q5",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Finite sums"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2021-q5",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Finite sums"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Summation formula and induction",
+      "replacements": [
+        "Proof by induction",
+        "Finite sums"
+      ],
+      "counts": {
+        "Year 1": 1,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2022-q6",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Finite sums",
+            "Summation formulae"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q7",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Finite sums"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q7",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Finite sums"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Series and partial fractions",
+      "replacements": [
+        "Method of differences",
+        "Partial fractions",
+        "Finite sums"
+      ],
+      "counts": {
+        "Year 1": 2,
+        "Year 2": 3
+      },
+      "questions": [
+        {
+          "id": "ocr-y410-01-2018-q7",
+          "finalPrimary": "Method of differences",
+          "finalSubtopics": [
+            "Method of differences",
+            "Partial fractions",
+            "Finite sums"
+          ]
+        },
+        {
+          "id": "ocr-y410-01-2025-q6",
+          "finalPrimary": "Method of differences",
+          "finalSubtopics": [
+            "Method of differences",
+            "Partial fractions",
+            "Finite sums"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q1",
+          "finalPrimary": "Method of differences",
+          "finalSubtopics": [
+            "Method of differences",
+            "Partial fractions",
+            "Finite sums"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q3",
+          "finalPrimary": "Method of differences",
+          "finalSubtopics": [
+            "Method of differences",
+            "Partial fractions",
+            "Finite sums",
+            "Limits"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q1",
+          "finalPrimary": "Method of differences",
+          "finalSubtopics": [
+            "Method of differences",
+            "Partial fractions",
+            "Finite sums"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proof by induction with differentiation",
+      "replacements": [
+        "Proof by induction",
+        "Differentiation"
+      ],
+      "counts": {
+        "Year 1": 0,
+        "Year 2": 1
+      },
+      "questions": [
+        {
+          "id": "ocr-y420-01-2025-june-q8",
+          "finalPrimary": "Proof by induction",
+          "finalSubtopics": [
+            "Proof by induction",
+            "Differentiation",
+            "Maclaurin series"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proof by induction with divisibility",
+      "replacements": [
+        "Divisibility",
+        "Proof by induction"
+      ],
+      "counts": {
+        "Year 1": 0,
+        "Year 2": 2
+      },
+      "questions": [
+        {
+          "id": "ocr-y420-01-2019-june-q9",
+          "finalPrimary": "Divisibility",
+          "finalSubtopics": [
+            "Divisibility",
+            "Proof by induction"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q8",
+          "finalPrimary": "Divisibility",
+          "finalSubtopics": [
+            "Divisibility",
+            "Proof by induction"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Modelling",
+      "replacements": [
+        "Differential equation modelling"
+      ],
+      "counts": {
+        "Year 1": 0,
+        "Year 2": 7
+      },
+      "questions": [
+        {
+          "id": "ocr-y420-01-2025-june-q17",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "First order differential equations",
+            "Second order differential equations",
+            "Initial conditions",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2019-june-q17",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "First order differential equations",
+            "Integrating factors",
+            "Kinematics",
+            "Initial conditions",
+            "Definite integration",
+            "Integration",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2020-november-q16",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "First order differential equations",
+            "Integrating factors",
+            "Partial fractions",
+            "Initial conditions",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2021-autumn-q17",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "First order differential equations",
+            "Integrating factors",
+            "Initial conditions",
+            "Stationary points",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2022-june-q15",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "Simple harmonic motion",
+            "Damped oscillations",
+            "Second order differential equations",
+            "Auxiliary equations",
+            "Particular integrals",
+            "Initial conditions",
+            "Kinematics",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2023-june-q17",
+          "finalPrimary": "Coupled differential equations",
+          "finalSubtopics": [
+            "Coupled differential equations",
+            "Second order differential equations",
+            "Initial conditions",
+            "Differential equation modelling",
+            "Exponentials and logarithms",
+            "Differential equations"
+          ]
+        },
+        {
+          "id": "ocr-y420-01-2024-june-q17",
+          "finalPrimary": "Differential equation modelling",
+          "finalSubtopics": [
+            "Differential equation modelling",
+            "First order differential equations",
+            "Integrating factors",
+            "Initial conditions",
+            "Stationary points",
+            "Differential equations"
+          ]
+        }
+      ]
+    }
+  ],
+  "integrity": {
+    "nonFurtherPureRecords": 2817,
+    "nonFurtherPureRecordsUnchanged": true,
+    "primaryTopicsUnchanged": true,
+    "protectedMetadataUnchanged": true,
+    "duplicateIds": 0,
+    "questionVariantReferences": 9015,
+    "affectedPDFReferences": 564,
+    "affectedUniquePDFReferences": 564,
+    "oldPDFsByteIdentical": 9007,
+    "newYear2PDFsHashVerified": 348
+  },
+  "tests": {
+    "node": {
+      "command": "node --test tests/*.test.cjs",
+      "passed": 158,
+      "failed": 0
+    },
+    "browsers": [
+      {
+        "command": "node tests/exams-further-y1-support.browser.cjs",
+        "passed": true
+      },
+      {
+        "command": "node tests/exams-further-y2-bank.browser.cjs",
+        "passed": true
+      }
+    ],
+    "exports": "Both years: compact, working only, answers only, working plus answers; ordered original PDF requests and exact A4 outputs.",
+    "notRerun": "No PDF generation, source extraction, source-render audit or unrelated Python source-processing suite."
+  },
+  "approvedJudgementCalls": "All eight approved primary topics preserved. The 2023 Q14 compound primary subtopic is normalised to Matrix inverses, with the plane and determinant skills retained individually.",
+  "committed": false,
+  "pushed": false
+}

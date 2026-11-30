@@ -1,0 +1,833 @@
+{
+  "reviewedOn": "2026-11-29",
+  "questionsAdded": 99,
+  "questionsIncludingPilot": 116,
+  "allBankQuestions": 3005,
+  "papers": [
+    {
+      "year": 2019,
+      "series": "June",
+      "questions": 17,
+      "marks": 144,
+      "sectionA": 34,
+      "sectionB": 110
+    },
+    {
+      "year": 2020,
+      "series": "November",
+      "questions": 16,
+      "marks": 144,
+      "sectionA": 36,
+      "sectionB": 108
+    },
+    {
+      "year": 2021,
+      "series": "Autumn",
+      "questions": 17,
+      "marks": 144,
+      "sectionA": 31,
+      "sectionB": 113
+    },
+    {
+      "year": 2022,
+      "series": "June",
+      "questions": 15,
+      "marks": 144,
+      "sectionA": 37,
+      "sectionB": 107
+    },
+    {
+      "year": 2023,
+      "series": "June",
+      "questions": 17,
+      "marks": 144,
+      "sectionA": 40,
+      "sectionB": 104
+    },
+    {
+      "year": 2024,
+      "series": "June",
+      "questions": 17,
+      "marks": 144,
+      "sectionA": 36,
+      "sectionB": 108
+    },
+    {
+      "year": 2025,
+      "series": "June",
+      "questions": 17,
+      "marks": 144,
+      "sectionA": 33,
+      "sectionB": 111
+    }
+  ],
+  "topicCounts": {
+    "Series": 17,
+    "Vectors": 15,
+    "Matrices": 11,
+    "Calculus": 18,
+    "Polar Coordinates": 7,
+    "Roots of Polynomials": 8,
+    "Proof by Induction": 6,
+    "Complex Numbers": 17,
+    "Hyperbolic Functions": 4,
+    "Differential Equations": 13
+  },
+  "topicFilterCounts": {
+    "Series": 20,
+    "Vectors": 16,
+    "Matrices": 17,
+    "Calculus": 36,
+    "Polar Coordinates": 7,
+    "Complex Numbers": 26,
+    "Roots of Polynomials": 14,
+    "Proof by Induction": 7,
+    "Hyperbolic Functions": 11,
+    "Differential Equations": 13
+  },
+  "distinctSubtopics": 108,
+  "subtopics": [
+    {
+      "subtopic": "Angle between vectors",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Angles between planes",
+      "primary": 2,
+      "secondary": 2,
+      "filter": 4
+    },
+    {
+      "subtopic": "Area enclosed by a polar curve",
+      "primary": 5,
+      "secondary": 0,
+      "filter": 5
+    },
+    {
+      "subtopic": "Area of a triangle",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Area under a curve",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Argand diagram regions",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Argand diagrams",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Argand diagrams and loci",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Argand loci and intersections",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Arithmetic with complex numbers",
+      "primary": 2,
+      "secondary": 4,
+      "filter": 6
+    },
+    {
+      "subtopic": "Arrangement of planes",
+      "primary": 3,
+      "secondary": 2,
+      "filter": 5
+    },
+    {
+      "subtopic": "Auxiliary equations",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Cartesian and polar conversion",
+      "primary": 1,
+      "secondary": 2,
+      "filter": 3
+    },
+    {
+      "subtopic": "Completing the square",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Complex exponentials",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Complex geometric series",
+      "primary": 4,
+      "secondary": 0,
+      "filter": 4
+    },
+    {
+      "subtopic": "Complex roots of a cubic",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Complex roots of a polynomial",
+      "primary": 5,
+      "secondary": 0,
+      "filter": 5
+    },
+    {
+      "subtopic": "Complex roots of a quartic",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Complex transformations on an Argand diagram",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Conjugate roots",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Coupled differential equations",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Damped oscillations",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "De Moivre's theorem",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Definite integration",
+      "primary": 1,
+      "secondary": 19,
+      "filter": 20
+    },
+    {
+      "subtopic": "Determinants and combined transformations",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Differential equation modelling",
+      "primary": 6,
+      "secondary": 1,
+      "filter": 7
+    },
+    {
+      "subtopic": "Differential equations",
+      "primary": 0,
+      "secondary": 13,
+      "filter": 13
+    },
+    {
+      "subtopic": "Differentiation",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Differentiation of inverse trigonometric functions",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Distance between parallel lines",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Domains of functions",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Exponentials and logarithms",
+      "primary": 0,
+      "secondary": 7,
+      "filter": 7
+    },
+    {
+      "subtopic": "Finite sums",
+      "primary": 0,
+      "secondary": 9,
+      "filter": 9
+    },
+    {
+      "subtopic": "First order differential equations",
+      "primary": 0,
+      "secondary": 8,
+      "filter": 8
+    },
+    {
+      "subtopic": "Geometric series",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Hyperbolic differentiation",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Hyperbolic equations",
+      "primary": 2,
+      "secondary": 1,
+      "filter": 3
+    },
+    {
+      "subtopic": "Hyperbolic identities",
+      "primary": 1,
+      "secondary": 4,
+      "filter": 5
+    },
+    {
+      "subtopic": "Hyperbolic integration",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Hyperbolic substitution",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Improper integrals",
+      "primary": 3,
+      "secondary": 0,
+      "filter": 3
+    },
+    {
+      "subtopic": "Initial conditions",
+      "primary": 0,
+      "secondary": 11,
+      "filter": 11
+    },
+    {
+      "subtopic": "Integrating factors",
+      "primary": 3,
+      "secondary": 4,
+      "filter": 7
+    },
+    {
+      "subtopic": "Integration",
+      "primary": 0,
+      "secondary": 24,
+      "filter": 24
+    },
+    {
+      "subtopic": "Integration by parts",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Integration using inverse hyperbolic functions",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Integration using inverse trigonometric functions",
+      "primary": 3,
+      "secondary": 4,
+      "filter": 7
+    },
+    {
+      "subtopic": "Integration using partial fractions",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Intersecting lines in three dimensions",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Invariant lines",
+      "primary": 1,
+      "secondary": 3,
+      "filter": 4
+    },
+    {
+      "subtopic": "Inverse hyperbolic functions",
+      "primary": 1,
+      "secondary": 4,
+      "filter": 5
+    },
+    {
+      "subtopic": "Inverse matrices and planes",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Inverse of a product of matrices",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Kinematics",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Limits",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Line and plane angles",
+      "primary": 1,
+      "secondary": 2,
+      "filter": 3
+    },
+    {
+      "subtopic": "Line and plane intersections",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Maclaurin series",
+      "primary": 6,
+      "secondary": 1,
+      "filter": 7
+    },
+    {
+      "subtopic": "Matrix equations and unique solutions",
+      "primary": 0,
+      "secondary": 5,
+      "filter": 5
+    },
+    {
+      "subtopic": "Matrix multiplication",
+      "primary": 1,
+      "secondary": 5,
+      "filter": 6
+    },
+    {
+      "subtopic": "Matrix multiplication and inverse",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Matrix powers",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Matrix powers and transformations",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Matrix transformations",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Matrix transformations and determinant",
+      "primary": 1,
+      "secondary": 4,
+      "filter": 5
+    },
+    {
+      "subtopic": "Mean value of a function",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Method of differences",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Modelling",
+      "primary": 0,
+      "secondary": 7,
+      "filter": 7
+    },
+    {
+      "subtopic": "Modulus, argument and parallelograms",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Modulus-argument form and powers",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Modulus-argument form and products",
+      "primary": 1,
+      "secondary": 2,
+      "filter": 3
+    },
+    {
+      "subtopic": "Multiple-angle identities",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Parametric differentiation",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Partial fractions",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Particular integrals",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Percentage error",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "subtopic": "Planes and determinants",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Point to line distance",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Point to plane distance",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Polar equations",
+      "primary": 1,
+      "secondary": 6,
+      "filter": 7
+    },
+    {
+      "subtopic": "Powers of a matrix and proof",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Proof by induction with differentiation",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Proof by induction with divisibility",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Quadratic discriminant",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Relations between roots",
+      "primary": 7,
+      "secondary": 1,
+      "filter": 8
+    },
+    {
+      "subtopic": "Roots of unity",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Scalar product",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "subtopic": "Second order differential equations",
+      "primary": 2,
+      "secondary": 4,
+      "filter": 6
+    },
+    {
+      "subtopic": "Series and partial fractions",
+      "primary": 3,
+      "secondary": 0,
+      "filter": 3
+    },
+    {
+      "subtopic": "Series approximations and validity",
+      "primary": 0,
+      "secondary": 4,
+      "filter": 4
+    },
+    {
+      "subtopic": "Simple harmonic motion",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Singular matrices",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Sketching polar curves",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Skew lines",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Solving a complex equation",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Stationary points",
+      "primary": 0,
+      "secondary": 3,
+      "filter": 3
+    },
+    {
+      "subtopic": "Summation formula and induction",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Summation formulae",
+      "primary": 4,
+      "secondary": 0,
+      "filter": 4
+    },
+    {
+      "subtopic": "Tangents and normals",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "subtopic": "Transformations and invariant lines",
+      "primary": 2,
+      "secondary": 0,
+      "filter": 2
+    },
+    {
+      "subtopic": "Transformations, determinants and invariant lines",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "subtopic": "Transformed roots",
+      "primary": 1,
+      "secondary": 1,
+      "filter": 2
+    },
+    {
+      "subtopic": "Trigonometry",
+      "primary": 0,
+      "secondary": 8,
+      "filter": 8
+    },
+    {
+      "subtopic": "Vector geometry in three dimensions",
+      "primary": 8,
+      "secondary": 0,
+      "filter": 8
+    },
+    {
+      "subtopic": "Vector product",
+      "primary": 1,
+      "secondary": 2,
+      "filter": 3
+    },
+    {
+      "subtopic": "Vectors and planes",
+      "primary": 0,
+      "secondary": 5,
+      "filter": 5
+    },
+    {
+      "subtopic": "Volumes of revolution",
+      "primary": 3,
+      "secondary": 1,
+      "filter": 4
+    }
+  ],
+  "classificationJudgements": [
+    {
+      "id": "ocr-y420-01-2019-june-q13",
+      "year": 2019,
+      "series": "June",
+      "question": 13,
+      "primary": "Hyperbolic Functions / Inverse hyperbolic functions",
+      "alternative": "Calculus / Integration by parts",
+      "reason": "The derivative proof and integral each carry five marks; inverse-hyperbolic domain work supplies the final mark, so Hyperbolic Functions unifies all parts."
+    },
+    {
+      "id": "ocr-y420-01-2020-november-q10",
+      "year": 2020,
+      "series": "November",
+      "question": 10,
+      "primary": "Calculus / Volumes of revolution",
+      "alternative": "Hyperbolic Functions / Inverse hyperbolic functions",
+      "reason": "The requested outcome is a volume; inverse hyperbolic functions and integration by parts are retained as assessed secondary techniques."
+    },
+    {
+      "id": "ocr-y420-01-2020-november-q13",
+      "year": 2020,
+      "series": "November",
+      "question": 13,
+      "primary": "Series / Maclaurin series",
+      "alternative": "Hyperbolic Functions / Hyperbolic identities",
+      "reason": "Five of nine marks construct the Maclaurin series; the identity and differentiation underpin that final task."
+    },
+    {
+      "id": "ocr-y420-01-2021-autumn-q14",
+      "year": 2021,
+      "series": "Autumn",
+      "question": 14,
+      "primary": "Polar Coordinates / Cartesian and polar conversion",
+      "alternative": "Polar Coordinates / Polar equations",
+      "reason": "The seven-mark furthest-point part and seven-mark circle-conversion part are balanced; Cartesian and polar conversion identifies the explicit conversion task, while Polar equations and Trigonometry cover both."
+    },
+    {
+      "id": "ocr-y420-01-2021-autumn-q16",
+      "year": 2021,
+      "series": "Autumn",
+      "question": 16,
+      "primary": "Calculus / Hyperbolic substitution",
+      "alternative": "Hyperbolic Functions / Hyperbolic identities",
+      "reason": "Ten of fourteen marks evaluate the integral using the hyperbolic identity, so Calculus / Hyperbolic substitution leads."
+    },
+    {
+      "id": "ocr-y420-01-2022-june-q9",
+      "year": 2022,
+      "series": "June",
+      "question": 9,
+      "primary": "Series / Maclaurin series",
+      "alternative": "Calculus / Hyperbolic differentiation",
+      "reason": "Five marks develop the approximation and its percentage error, five differentiate and two assess the domain; Series leads by the final purpose, with all those skills retained."
+    },
+    {
+      "id": "ocr-y420-01-2023-june-q14",
+      "year": 2023,
+      "series": "June",
+      "question": 14,
+      "primary": "Matrices / Inverse matrices and planes",
+      "alternative": "Vectors / Arrangement of planes",
+      "reason": "Eight marks explicitly require a matrix solution and five a determinant argument; Matrices / Inverse matrices and planes also reuses the Year 1 label."
+    },
+    {
+      "id": "ocr-y420-01-2024-june-q12",
+      "year": 2024,
+      "series": "June",
+      "question": 12,
+      "primary": "Hyperbolic Functions / Hyperbolic equations",
+      "alternative": "Calculus / Parametric differentiation",
+      "reason": "The six-mark hyperbolic intercept calculation and six-mark tangent calculation are balanced; Hyperbolic equations leads, with the complete calculus route retained."
+    }
+  ],
+  "variantCounts": {
+    "compact": 116,
+    "working": 116,
+    "answers": 116
+  },
+  "sources": {
+    "questions": 7,
+    "answerBooklets": 7,
+    "markSchemes": 7
+  },
+  "missingFiles": 0,
+  "duplicateIds": 0,
+  "duplicateQuestionIdentities": 0,
+  "unresolvedSourceMatches": 0,
+  "originalPDFs": {
+    "count": 9007,
+    "bytes": 2974462323,
+    "aggregateSHA256": "609b2e2197c8d146680a670882d1227647ec6dfca6d74272515a29622b751705"
+  },
+  "zipRetained": true
+}

@@ -2,14 +2,14 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/foundation-june-2024-p1-plan.json'),C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
 const root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),pilot=all.filter(q=>q.id.startsWith('edexcel-1ma1-1f-2024-june-q'));
 test('Foundation pilot preserves all 1069 previous records exactly and retains the approved 28 questions / 80 marks',()=>{
- const old=all.filter(q=>q.tier!=='Foundation');assert.equal(old.length,1069);assert.equal(sha(JSON.stringify(old)),'287354565d7900eaea25405e718b5f5f3d452857fb48433828220f236b9351e2');
+ require('./helpers/exam-history.cjs').preserved(all);
  assert.equal(pilot.length,28);assert.equal(pilot.reduce((n,q)=>n+q.marks,0),80);assert.deepEqual(pilot.map(q=>+q.question),Array.from({length:28},(_,i)=>i+1));
- assert.equal(C.validateIndex(structuredClone(all)).length,2329);assert.equal(new Set(all.map(q=>q.id)).size,2329);
+ assert.equal(C.validateIndex(structuredClone(all)).length,3005);assert.equal(new Set(all.map(q=>q.id)).size,3005);
  for(const key of ['questionFile','workingQuestionFile','answerFile']){const values=all.map(q=>q[key]).filter(Boolean);assert.equal(new Set(values).size,values.length);}
  assert.equal(sha(fs.readFileSync(path.join(root,plan.sourceFile))),plan.sourceSHA256);assert.equal(sha(fs.readFileSync(path.join(root,plan.markSchemeFile))),plan.markSchemeSHA256);
 });
 test('every Foundation variant is readable, has reviewed geometry and matches the audited source plan',async()=>{
- for(const q of pilot){const item=plan.questions.find(p=>p.record.id===q.id);assert.deepEqual(q,item.record);assert.equal(q.paperCode,'1MA1/1F');assert.equal(q.examYear,2024);assert.equal(q.series,'June');assert.equal(q.paper,'P1');assert.equal(q.examBoard,'Pearson Edexcel');
+ for(const q of pilot){const item=plan.questions.find(p=>p.record.id===q.id);require('./helpers/exam-history.cjs').imported(q,item.record);assert.equal(q.paperCode,'1MA1/1F');assert.equal(q.examYear,2024);assert.equal(q.series,'June');assert.equal(q.paper,'P1');assert.equal(q.examBoard,'Pearson Edexcel');
   for(const [mode,key] of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){const bytes=fs.readFileSync(path.join(root,q[key]));assert.equal(sha(bytes),item[mode+'SHA256']);const d=await lib.PDFDocument.load(bytes);assert.equal(d.getPageCount(),mode==='compact'?1:item[mode].length);
    if(mode==='compact'){assert.equal(d.getPage(0).getWidth(),517);assert(Math.abs(d.getPage(0).getHeight()-(item.compact.reduce((n,s)=>n+s.bottom-s.top,0)+6*(item.compact.length-1)))<.001);}
    else item[mode].forEach((s,i)=>{const size=d.getPage(i).getSize();assert(Math.abs(size.width-(s.right-s.left))<.001);assert(Math.abs(size.height-(s.bottom-s.top+(mode==='answers'?s.headerBottom-s.headerTop+2:0)))<.001);});

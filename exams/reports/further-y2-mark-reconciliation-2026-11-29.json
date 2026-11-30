@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "ocr-y420-01-2019-june-q1",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q2",
+    "marks": 3,
+    "questionPartMarks": [
+      3
+    ],
+    "officialBracketedSubtotals": [
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q3",
+    "marks": 7,
+    "questionPartMarks": [
+      5,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q4",
+    "marks": 3,
+    "questionPartMarks": [
+      3
+    ],
+    "officialBracketedSubtotals": [
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q5",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q6",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q7",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q8",
+    "marks": 8,
+    "questionPartMarks": [
+      6,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      6,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q9",
+    "marks": 7,
+    "questionPartMarks": [
+      7
+    ],
+    "officialBracketedSubtotals": [
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q10",
+    "marks": 8,
+    "questionPartMarks": [
+      3,
+      4,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      4,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q11",
+    "marks": 12,
+    "questionPartMarks": [
+      4,
+      5,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      5
+    ],
+    "requiresAllocationReview": [
+      3
+    ],
+    "allocationReview": {
+      "resolved": true,
+      "part": "c",
+      "officialCodes": [
+        "B1",
+        "M1",
+        "A1"
+      ],
+      "marks": 3,
+      "reason": "Official scheme omits the bracketed [3] subtotal; the three allocated marks are explicit."
+    }
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q12",
+    "marks": 9,
+    "questionPartMarks": [
+      9
+    ],
+    "officialBracketedSubtotals": [
+      9
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q13",
+    "marks": 11,
+    "questionPartMarks": [
+      5,
+      5,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      5,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q14",
+    "marks": 13,
+    "questionPartMarks": [
+      4,
+      3,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      3,
+      6,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q15",
+    "marks": 8,
+    "questionPartMarks": [
+      8
+    ],
+    "officialBracketedSubtotals": [
+      8
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q16",
+    "marks": 12,
+    "questionPartMarks": [
+      3,
+      9
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      9,
+      9
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2019-june-q17",
+    "marks": 22,
+    "questionPartMarks": [
+      1,
+      1,
+      5,
+      1,
+      1,
+      5,
+      2,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      1,
+      5,
+      1,
+      1,
+      5,
+      2,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q1",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q2",
+    "marks": 6,
+    "questionPartMarks": [
+      5,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q3",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q4",
+    "marks": 8,
+    "questionPartMarks": [
+      4,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q5",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      2,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q6",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q7",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q8",
+    "marks": 9,
+    "questionPartMarks": [
+      5,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q9",
+    "marks": 8,
+    "questionPartMarks": [
+      5,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q10",
+    "marks": 7,
+    "questionPartMarks": [
+      7
+    ],
+    "officialBracketedSubtotals": [
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q11",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      4,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      4,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q12",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q13",
+    "marks": 9,
+    "questionPartMarks": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q14",
+    "marks": 11,
+    "questionPartMarks": [
+      11
+    ],
+    "officialBracketedSubtotals": [
+      11
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q15",
+    "marks": 17,
+    "questionPartMarks": [
+      3,
+      3,
+      2,
+      4,
+      3,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      3,
+      2,
+      4,
+      3,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2020-november-q16",
+    "marks": 25,
+    "questionPartMarks": [
+      1,
+      3,
+      8,
+      4,
+      2,
+      5,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      3,
+      8,
+      4,
+      2,
+      5,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q1",
+    "marks": 7,
+    "questionPartMarks": [
+      3,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q2",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q3",
+    "marks": 6,
+    "questionPartMarks": [
+      2,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q4",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q5",
+    "marks": 6,
+    "questionPartMarks": [
+      1,
+      3,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      3,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q6",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q7",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q8",
+    "marks": 9,
+    "questionPartMarks": [
+      5,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q9",
+    "marks": 11,
+    "questionPartMarks": [
+      2,
+      1,
+      2,
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      1,
+      2,
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q10",
+    "marks": 13,
+    "questionPartMarks": [
+      2,
+      5,
+      2,
+      2,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      5,
+      2,
+      2,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q11",
+    "marks": 9,
+    "questionPartMarks": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q12",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q13",
+    "marks": 7,
+    "questionPartMarks": [
+      7
+    ],
+    "officialBracketedSubtotals": [
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q14",
+    "marks": 14,
+    "questionPartMarks": [
+      7,
+      6,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      7,
+      6,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q15",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q16",
+    "marks": 14,
+    "questionPartMarks": [
+      4,
+      10
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      10
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2021-autumn-q17",
+    "marks": 20,
+    "questionPartMarks": [
+      2,
+      2,
+      4,
+      2,
+      1,
+      9
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      4,
+      2,
+      1,
+      9
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q1",
+    "marks": 7,
+    "questionPartMarks": [
+      3,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q2",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q3",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q4",
+    "marks": 7,
+    "questionPartMarks": [
+      3,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q5",
+    "marks": 7,
+    "questionPartMarks": [
+      2,
+      5
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q6",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q7",
+    "marks": 9,
+    "questionPartMarks": [
+      9
+    ],
+    "officialBracketedSubtotals": [
+      9
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q8",
+    "marks": 11,
+    "questionPartMarks": [
+      4,
+      7
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q9",
+    "marks": 12,
+    "questionPartMarks": [
+      2,
+      2,
+      3,
+      3,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      3,
+      3,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q10",
+    "marks": 10,
+    "questionPartMarks": [
+      6,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      6,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q11",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      2,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q12",
+    "marks": 9,
+    "questionPartMarks": [
+      9
+    ],
+    "officialBracketedSubtotals": [
+      9
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q13",
+    "marks": 17,
+    "questionPartMarks": [
+      4,
+      5,
+      1,
+      3,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      5,
+      5,
+      1,
+      3,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q14",
+    "marks": 8,
+    "questionPartMarks": [
+      2,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2022-june-q15",
+    "marks": 23,
+    "questionPartMarks": [
+      1,
+      1,
+      1,
+      4,
+      2,
+      1,
+      1,
+      3,
+      7,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      1,
+      1,
+      4,
+      2,
+      1,
+      1,
+      3,
+      7,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q1",
+    "marks": 7,
+    "questionPartMarks": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q2",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q3",
+    "marks": 6,
+    "questionPartMarks": [
+      5,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q4",
+    "marks": 6,
+    "questionPartMarks": [
+      2,
+      2,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q5",
+    "marks": 7,
+    "questionPartMarks": [
+      4,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q6",
+    "marks": 9,
+    "questionPartMarks": [
+      3,
+      1,
+      2,
+      1,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      1,
+      2,
+      1,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q7",
+    "marks": 6,
+    "questionPartMarks": [
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q8",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q9",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q10",
+    "marks": 7,
+    "questionPartMarks": [
+      6,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      6,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q11",
+    "marks": 7,
+    "questionPartMarks": [
+      7
+    ],
+    "officialBracketedSubtotals": [
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q12",
+    "marks": 7,
+    "questionPartMarks": [
+      7
+    ],
+    "officialBracketedSubtotals": [
+      7
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q13",
+    "marks": 14,
+    "questionPartMarks": [
+      3,
+      3,
+      8
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      3,
+      8
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q14",
+    "marks": 13,
+    "questionPartMarks": [
+      5,
+      8
+    ],
+    "officialBracketedSubtotals": [
+      5,
+      8
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q15",
+    "marks": 5,
+    "questionPartMarks": [
+      5
+    ],
+    "officialBracketedSubtotals": [
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q16",
+    "marks": 10,
+    "questionPartMarks": [
+      10
+    ],
+    "officialBracketedSubtotals": [
+      10
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2023-june-q17",
+    "marks": 24,
+    "questionPartMarks": [
+      6,
+      2,
+      3,
+      1,
+      2,
+      4,
+      3,
+      1,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      6,
+      2,
+      3,
+      1,
+      2,
+      4,
+      3,
+      1,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q1",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q2",
+    "marks": 7,
+    "questionPartMarks": [
+      1,
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q3",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q4",
+    "marks": 4,
+    "questionPartMarks": [
+      4
+    ],
+    "officialBracketedSubtotals": [
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q5",
+    "marks": 6,
+    "questionPartMarks": [
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q6",
+    "marks": 6,
+    "questionPartMarks": [
+      3,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q7",
+    "marks": 5,
+    "questionPartMarks": [
+      1,
+      4
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      4
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q8",
+    "marks": 10,
+    "questionPartMarks": [
+      2,
+      1,
+      2,
+      4,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      1,
+      2,
+      4,
+      1
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q9",
+    "marks": 8,
+    "questionPartMarks": [
+      3,
+      5
+    ],
+    "officialBracketedSubtotals": [
+      3,
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q10",
+    "marks": 6,
+    "questionPartMarks": [
+      1,
+      3,
+      2
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      3,
+      2
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q11",
+    "marks": 14,
+    "questionPartMarks": [
+      2,
+      2,
+      3,
+      4,
+      3
+    ],
+    "officialBracketedSubtotals": [
+      2,
+      2,
+      3,
+      4,
+      3
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q12",
+    "marks": 12,
+    "questionPartMarks": [
+      4,
+      2,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      2,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q13",
+    "marks": 10,
+    "questionPartMarks": [
+      1,
+      1,
+      2,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      1,
+      2,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q14",
+    "marks": 12,
+    "questionPartMarks": [
+      7,
+      5
+    ],
+    "officialBracketedSubtotals": [
+      7,
+      5
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q15",
+    "marks": 10,
+    "questionPartMarks": [
+      4,
+      6
+    ],
+    "officialBracketedSubtotals": [
+      4,
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q16",
+    "marks": 6,
+    "questionPartMarks": [
+      6
+    ],
+    "officialBracketedSubtotals": [
+      6
+    ],
+    "requiresAllocationReview": []
+  },
+  {
+    "id": "ocr-y420-01-2024-june-q17",
+    "marks": 20,
+    "questionPartMarks": [
+      1,
+      3,
+      8,
+      2,
+      5,
+      1
+    ],
+    "officialBracketedSubtotals": [
+      1,
+      3,
+      8,
+      2,
+      5,
+      1
+    ],
+    "requiresAllocationReview": []
+  }
+]
