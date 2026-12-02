@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
-const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/further-y1-support-plan.json'),samples=require('../tools/exams/create-further-y1-support-samples.cjs');
+const all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),plan=require('../tools/exams/further-y1-support-plan.json'),samples=require('../tools/exams/create-further-y1-support-samples.cjs');
 const root=path.resolve(__dirname,'..'),items=plan.papers.flatMap(p=>p.questions),ids=new Set(items.map(q=>q.id)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const taxonomy=require('../tools/exams/normalise-further-pure-taxonomy.cjs');
 const year2=require('../tools/exams/further-y2-june-2025-y420-01-plan.json'),year2ids=new Set([...year2.questions,...require('../tools/exams/further-y2-bank-plan.json').papers.flatMap(p=>p.questions)].map(q=>q.record.id));

@@ -103519,5 +103519,2803 @@
       35
     ],
     "section": "B"
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "1",
+    "marks": 4,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bounds",
+    "subtopics": [
+      "Bounds",
+      "Rounding",
+      "Error propagation",
+      "Numerical stability"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2018-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2018-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2018-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "2",
+    "marks": 4,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Rounding",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2018-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2018-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2018-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "3",
+    "marks": 8,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Extrapolation to the limit",
+    "subtopics": [
+      "Extrapolation to the limit",
+      "Forward difference differentiation",
+      "Absolute cell references",
+      "Justifying accuracy",
+      "Linear approximation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2018-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      2,
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3,
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      8
+    ],
+    "correctionSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/corrections/ocr-y414-01-2018-june-correction.pdf",
+    "correctionSourcePages": [
+      1
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "4",
+    "marks": 11,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Convergence",
+      "Divergence",
+      "Relaxation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2018-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2018-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2018-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      3,
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4,
+      5
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "5",
+    "marks": 13,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation",
+      "Newton's forward difference interpolation",
+      "Difference tables",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2018-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2018-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2018-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      6,
+      7,
+      8
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "6",
+    "marks": 8,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "False position method",
+    "subtopics": [
+      "False position method",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2018-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2018-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2018-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      5,
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      9,
+      10
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2018-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2018,
+    "series": "June",
+    "examDate": "2018-05-22",
+    "question": "7",
+    "marks": 12,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Midpoint rule",
+      "Trapezium rule",
+      "Spreadsheet formulae",
+      "Extrapolation to the limit",
+      "Order of numerical methods",
+      "Justifying accuracy",
+      "Method comparison"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2018-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2018-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2018-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2018-june.pdf",
+    "sourcePages": [
+      6,
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2018-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2018-june-ms.pdf",
+    "answerSourcePages": [
+      14
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "1",
+    "marks": 8,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bisection method",
+    "subtopics": [
+      "Bisection method",
+      "Newton-Raphson method",
+      "Absolute error",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Convergence"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2019-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2019-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2019-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      2,
+      3,
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      6
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "2",
+    "marks": 8,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Central difference differentiation",
+    "subtopics": [
+      "Central difference differentiation",
+      "Absolute error",
+      "Linear approximation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2019-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2019-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2019-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3,
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "3",
+    "marks": 6,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Average rounding error",
+    "subtopics": [
+      "Average rounding error",
+      "Rounding",
+      "Chopping",
+      "Error accumulation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2019-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2019-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2019-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4,
+      5
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "4",
+    "marks": 5,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Midpoint rule",
+      "Trapezium rule",
+      "Limits",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2019-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2019-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2019-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      5,
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      8,
+      9
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "5",
+    "marks": 8,
+    "topic": "Use of technology",
+    "topics": [
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Spreadsheet precision",
+    "subtopics": [
+      "Spreadsheet precision",
+      "Loss of significance",
+      "Overflow",
+      "Standard form",
+      "Numerical stability"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/use-of-technology/ocr-y414-01-2019-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/use-of-technology/working-space/ocr-y414-01-2019-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/use-of-technology/ocr-y414-01-2019-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      6,
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "6",
+    "marks": 6,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Secant method",
+    "subtopics": [
+      "Secant method",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2019-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2019-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2019-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      8
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      7,
+      8
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "7",
+    "marks": 7,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Newton's forward difference interpolation",
+    "subtopics": [
+      "Newton's forward difference interpolation",
+      "Difference tables"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2019-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2019-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2019-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      9
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      8,
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2019-june-q8",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2019,
+    "series": "June",
+    "examDate": "2019-05-20",
+    "question": "8",
+    "marks": 12,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Extrapolation to the limit",
+    "subtopics": [
+      "Extrapolation to the limit",
+      "Trapezium rule",
+      "Simpson's rule",
+      "Spreadsheet formulae",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2019-june-q8.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2019-june-q8.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2019-june-q8.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2019-june.pdf",
+    "sourcePages": [
+      10
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2019-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2019-june-ms.pdf",
+    "answerSourcePages": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "1",
+    "marks": 9,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Central difference differentiation",
+    "subtopics": [
+      "Central difference differentiation",
+      "Forward difference differentiation",
+      "Order of numerical methods",
+      "Standard form",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2020-november-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2020-november-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2020-november-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      2,
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "2",
+    "marks": 8,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Relative error",
+    "subtopics": [
+      "Relative error",
+      "Rounding",
+      "Error propagation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2020-november-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2020-november-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2020-november-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      3,
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "3",
+    "marks": 7,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation",
+      "Bounds",
+      "Rounding",
+      "Error propagation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2020-november-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2020-november-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2020-november-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      9
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "4",
+    "marks": 8,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bounds",
+    "subtopics": [
+      "Bounds",
+      "Rounding",
+      "Chopping",
+      "Error accumulation",
+      "Average rounding error",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2020-november-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2020-november-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2020-november-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      6,
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "5",
+    "marks": 11,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Trapezium rule",
+      "Spreadsheet formulae",
+      "Spreadsheet precision",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2020-november-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2020-november-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2020-november-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      8,
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "6",
+    "marks": 11,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Staircase diagrams",
+      "Convergence",
+      "Divergence",
+      "Extrapolation to the limit",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2020-november-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2020-november-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2020-november-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      8,
+      9
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      9,
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2020-november-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2020,
+    "series": "November",
+    "examDate": "2020-10-22",
+    "question": "7",
+    "marks": 6,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Secant method",
+    "subtopics": [
+      "Secant method",
+      "Numerical stability",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2020-november-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2020-november-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2020-november-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2020-november.pdf",
+    "sourcePages": [
+      10
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2020-november-answer-booklet.pdf",
+    "answerBookletPages": [
+      11,
+      12
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2020-november-ms.pdf",
+    "answerSourcePages": [
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "1",
+    "marks": 5,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation",
+      "Newton's forward difference interpolation",
+      "Method comparison"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2021-autumn-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2021-autumn-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2021-autumn-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      2
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "2",
+    "marks": 6,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bounds",
+    "subtopics": [
+      "Bounds",
+      "Rounding",
+      "Error propagation",
+      "Numerical stability"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2021-autumn-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2021-autumn-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2021-autumn-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "3",
+    "marks": 5,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Forward difference differentiation",
+    "subtopics": [
+      "Forward difference differentiation",
+      "Central difference differentiation",
+      "Order of numerical methods",
+      "Method comparison"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2021-autumn-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2021-autumn-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2021-autumn-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "4",
+    "marks": 13,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Newton-Raphson method",
+    "subtopics": [
+      "Newton-Raphson method",
+      "False position method",
+      "Order of convergence",
+      "Convergence",
+      "Domains of functions",
+      "Spreadsheet formulae",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2021-autumn-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2021-autumn-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2021-autumn-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6,
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "5",
+    "marks": 10,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Extrapolation to the limit",
+    "subtopics": [
+      "Extrapolation to the limit",
+      "Simpson's rule",
+      "Midpoint rule",
+      "Trapezium rule",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2021-autumn-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2021-autumn-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2021-autumn-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      7,
+      8
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "6",
+    "marks": 9,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy",
+      "Use of technology"
+    ],
+    "subtopic": "Relative error",
+    "subtopics": [
+      "Relative error",
+      "Error propagation",
+      "Spreadsheet formulae",
+      "Absolute cell references",
+      "Standard form",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2021-autumn-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2021-autumn-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2021-autumn-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      8,
+      9
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      9,
+      10
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2021-autumn-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2021,
+    "series": "Autumn",
+    "examDate": "2021-10-21",
+    "question": "7",
+    "marks": 12,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy",
+      "Numerical differentiation"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Central difference differentiation",
+      "Convergence",
+      "Order of convergence",
+      "Relaxation",
+      "Spreadsheet formulae",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2021-autumn-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2021-autumn-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2021-autumn-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2021-autumn.pdf",
+    "sourcePages": [
+      10
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2021-autumn-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2021-autumn-ms.pdf",
+    "answerSourcePages": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "1",
+    "marks": 7,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Error propagation",
+    "subtopics": [
+      "Error propagation",
+      "Relative error",
+      "Chopping",
+      "Bounds",
+      "Numerical stability",
+      "Simultaneous equations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2022-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2022-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2022-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      7
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "2",
+    "marks": 6,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Central difference differentiation",
+    "subtopics": [
+      "Central difference differentiation",
+      "Justifying accuracy",
+      "Linear approximation",
+      "Error propagation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2022-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2022-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2022-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "3",
+    "marks": 5,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Trapezium rule",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2022-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2022-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2022-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      8
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "4",
+    "marks": 12,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "False position method",
+    "subtopics": [
+      "False position method",
+      "Newton-Raphson method",
+      "Spreadsheet formulae",
+      "Differentiation",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2022-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2022-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2022-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6,
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "5",
+    "marks": 7,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Convergence",
+      "Divergence",
+      "Relaxation",
+      "Overflow",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2022-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2022-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2022-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      7,
+      8
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      10,
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "6",
+    "marks": 10,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Midpoint rule",
+    "subtopics": [
+      "Midpoint rule",
+      "Extrapolation to the limit",
+      "Spreadsheet precision",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2022-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2022-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2022-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      11,
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2022-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2022,
+    "series": "June",
+    "examDate": "2022-06-17",
+    "question": "7",
+    "marks": 13,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation",
+      "Newton's forward difference interpolation",
+      "Method comparison",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2022-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2022-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2022-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2022-june.pdf",
+    "sourcePages": [
+      8
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2022-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2022-june-ms.pdf",
+    "answerSourcePages": [
+      12,
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "1",
+    "marks": 6,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy",
+      "Use of technology"
+    ],
+    "subtopic": "Absolute error",
+    "subtopics": [
+      "Absolute error",
+      "Chopping",
+      "Spreadsheet precision",
+      "Error propagation",
+      "Standard form"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2023-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2023-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2023-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "2",
+    "marks": 4,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2023-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2023-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2023-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "3",
+    "marks": 5,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bounds",
+    "subtopics": [
+      "Bounds",
+      "Rounding",
+      "Error propagation",
+      "Numerical stability"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2023-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2023-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2023-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3,
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "4",
+    "marks": 9,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy",
+      "Numerical differentiation"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Linear approximation",
+      "Error propagation",
+      "Convergence",
+      "Divergence",
+      "Relaxation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2023-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2023-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2023-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4,
+      5
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      13,
+      14
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "5",
+    "marks": 9,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Midpoint rule",
+      "Trapezium rule",
+      "Order of numerical methods",
+      "Extrapolation to the limit",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2023-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2023-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2023-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      14,
+      15
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "6",
+    "marks": 9,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Newton's forward difference interpolation",
+    "subtopics": [
+      "Newton's forward difference interpolation",
+      "Difference tables",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2023-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2023-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2023-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      6,
+      7,
+      8
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      15
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "7",
+    "marks": 9,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Newton-Raphson method",
+    "subtopics": [
+      "Newton-Raphson method",
+      "Differentiation",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2023-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2023-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2023-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      8,
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      15,
+      16
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2023-june-q8",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2023,
+    "series": "June",
+    "examDate": "2023-06-16",
+    "question": "8",
+    "marks": 9,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Central difference differentiation",
+    "subtopics": [
+      "Central difference differentiation",
+      "Forward difference differentiation",
+      "Method comparison",
+      "Order of numerical methods",
+      "Extrapolation to the limit",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2023-june-q8.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2023-june-q8.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2023-june-q8.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2023-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2023-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2023-june-ms.pdf",
+    "answerSourcePages": [
+      16,
+      17
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "1",
+    "marks": 3,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Difference tables",
+    "subtopics": [
+      "Difference tables",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2024-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2024-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2024-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      10
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "2",
+    "marks": 5,
+    "topic": "Use of technology",
+    "topics": [
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Spreadsheet precision",
+    "subtopics": [
+      "Spreadsheet precision",
+      "Rounding",
+      "Relative error"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/use-of-technology/ocr-y414-01-2024-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/use-of-technology/working-space/ocr-y414-01-2024-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/use-of-technology/ocr-y414-01-2024-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2,
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      11
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "3",
+    "marks": 8,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2024-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2024-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2024-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3,
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "4",
+    "marks": 11,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "False position method",
+    "subtopics": [
+      "False position method",
+      "Newton-Raphson method",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy",
+      "Method comparison"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2024-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2024-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2024-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      4,
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      13,
+      14
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "5",
+    "marks": 10,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Forward difference differentiation",
+    "subtopics": [
+      "Forward difference differentiation",
+      "Loss of significance",
+      "Numerical stability",
+      "Linear approximation",
+      "Error propagation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2024-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2024-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2024-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      15
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "6",
+    "marks": 11,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy",
+      "Numerical differentiation"
+    ],
+    "subtopic": "Fixed-point iteration",
+    "subtopics": [
+      "Fixed-point iteration",
+      "Central difference differentiation",
+      "Forward difference differentiation",
+      "Method comparison",
+      "Order of numerical methods",
+      "Convergence",
+      "Divergence",
+      "Relaxation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2024-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2024-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2024-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      8,
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      16,
+      17,
+      18
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2024-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2024,
+    "series": "June",
+    "examDate": "2024-06-14",
+    "question": "7",
+    "marks": 12,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Midpoint rule",
+      "Trapezium rule",
+      "Spreadsheet formulae",
+      "Order of convergence",
+      "Order of numerical methods",
+      "Extrapolation to the limit",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2024-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2024-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2024-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2024-june.pdf",
+    "sourcePages": [
+      8
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2024-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2024-june-ms.pdf",
+    "answerSourcePages": [
+      19,
+      20
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q1",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "1",
+    "marks": 5,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Bisection method",
+    "subtopics": [
+      "Bisection method",
+      "Spreadsheet formulae",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q1.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2025-june-q1.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q1.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      2
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      12
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q2",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "2",
+    "marks": 4,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Lagrange interpolation",
+    "subtopics": [
+      "Lagrange interpolation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2025-june-q2.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2025-june-q2.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2025-june-q2.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      2
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      3
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      13
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q3",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "3",
+    "marks": 5,
+    "topic": "Errors and accuracy",
+    "topics": [
+      "Errors and accuracy"
+    ],
+    "subtopic": "Relative error",
+    "subtopics": [
+      "Relative error",
+      "Chopping",
+      "Rounding",
+      "Error propagation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2025-june-q3.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/working-space/ocr-y414-01-2025-june-q3.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2025-june-q3.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      3
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      14
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q4",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "4",
+    "marks": 8,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Use of technology",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Forward difference differentiation",
+    "subtopics": [
+      "Forward difference differentiation",
+      "Spreadsheet precision",
+      "Justifying accuracy",
+      "Error propagation",
+      "Linear approximation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2025-june-q4.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2025-june-q4.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2025-june-q4.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      4
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      4,
+      5
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      15
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q5",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "5",
+    "marks": 7,
+    "topic": "Numerical integration",
+    "topics": [
+      "Numerical integration",
+      "Errors and accuracy",
+      "Use of technology"
+    ],
+    "subtopic": "Simpson's rule",
+    "subtopics": [
+      "Simpson's rule",
+      "Trapezium rule",
+      "Order of numerical methods",
+      "Spreadsheet formulae",
+      "Justifying accuracy",
+      "Standard form"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2025-june-q5.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-integration/working-space/ocr-y414-01-2025-june-q5.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-integration/ocr-y414-01-2025-june-q5.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      5
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      5,
+      6
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      16,
+      17
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q6",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "6",
+    "marks": 6,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Relaxation",
+    "subtopics": [
+      "Relaxation",
+      "Fixed-point iteration",
+      "Divergence",
+      "Convergence",
+      "Staircase diagrams",
+      "Domains of functions",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q6.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2025-june-q6.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q6.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      6
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      6,
+      7
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      18,
+      19
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q7",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "7",
+    "marks": 10,
+    "topic": "Interpolation",
+    "topics": [
+      "Interpolation"
+    ],
+    "subtopic": "Newton's forward difference interpolation",
+    "subtopics": [
+      "Newton's forward difference interpolation",
+      "Difference tables",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2025-june-q7.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/interpolation/working-space/ocr-y414-01-2025-june-q7.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/interpolation/ocr-y414-01-2025-june-q7.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      8,
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      20,
+      21
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q8",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "8",
+    "marks": 7,
+    "topic": "Numerical differentiation",
+    "topics": [
+      "Numerical differentiation",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Extrapolation to the limit",
+    "subtopics": [
+      "Extrapolation to the limit",
+      "Central difference differentiation",
+      "Justifying accuracy"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2025-june-q8.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2025-june-q8.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2025-june-q8.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      7
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      9
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      22
+    ]
+  },
+  {
+    "id": "ocr-y414-01-2025-june-q9",
+    "qualification": "A-Level Further Maths",
+    "yearGroup": "Year 1",
+    "component": "Numerical Methods",
+    "examBoard": "OCR",
+    "qualificationName": "AS Level Further Mathematics B (MEI)",
+    "paper": "P1",
+    "paperNumber": 1,
+    "paperCode": "Y414/01",
+    "paperName": "Numerical Methods",
+    "examYear": 2025,
+    "series": "June",
+    "examDate": "2025-06-06",
+    "question": "9",
+    "marks": 8,
+    "topic": "Solution of equations",
+    "topics": [
+      "Solution of equations",
+      "Errors and accuracy"
+    ],
+    "subtopic": "Newton-Raphson method",
+    "subtopics": [
+      "Newton-Raphson method",
+      "Order of convergence",
+      "Convergence",
+      "Justifying accuracy",
+      "Differentiation"
+    ],
+    "questionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q9.pdf",
+    "workingQuestionFile": "exams/questions/a-level-further-maths/year-1/numerical-methods/solution-of-equations/working-space/ocr-y414-01-2025-june-q9.pdf",
+    "answerFile": "exams/answers/a-level-further-maths/year-1/numerical-methods/solution-of-equations/ocr-y414-01-2025-june-q9.pdf",
+    "sourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+    "sourcePages": [
+      8
+    ],
+    "answerBookletFile": "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+    "answerBookletPages": [
+      10,
+      11
+    ],
+    "answerSourceFile": "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+    "answerSourcePages": [
+      23,
+      24
+    ]
   }
 ]

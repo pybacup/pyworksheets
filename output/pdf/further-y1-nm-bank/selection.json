@@ -1,0 +1,30 @@
+{
+  "selected": [
+    "ocr-y414-01-2018-june-q3",
+    "ocr-y414-01-2019-june-q5",
+    "ocr-y414-01-2020-november-q6",
+    "ocr-y414-01-2021-autumn-q1",
+    "ocr-y414-01-2022-june-q1",
+    "ocr-y414-01-2023-june-q8",
+    "ocr-y414-01-2024-june-q7",
+    "ocr-y414-01-2025-june-q2"
+  ],
+  "marks": 64,
+  "outputs": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Numerical-Methods-Practice-Compact.pdf",
+      "pages": 8
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Numerical-Methods-Practice-Working-Space.pdf",
+      "pages": 23
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Numerical-Methods-Practice-Answers.pdf",
+      "pages": 4
+    }
+  ]
+}

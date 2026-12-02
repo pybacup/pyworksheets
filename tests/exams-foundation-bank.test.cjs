@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/foundation-bank-plan.json'),pilot=require('../tools/exams/foundation-june-2024-p1-plan.json');
+const all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),plan=require('../tools/exams/foundation-bank-plan.json'),pilot=require('../tools/exams/foundation-june-2024-p1-plan.json');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
 const root=path.resolve(__dirname,'..'),rows=all.filter(q=>q.tier==='Foundation'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('all 45 Foundation papers and official schemes have complete, unique triples and correct totals',async()=>{

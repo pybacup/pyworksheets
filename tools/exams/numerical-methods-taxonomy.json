@@ -1,0 +1,71 @@
+{
+  "qualifications": [
+    "Y414/01",
+    "Y434/01"
+  ],
+  "topics": {
+    "Use of technology": [
+      "Spreadsheet formulae",
+      "Absolute cell references",
+      "Spreadsheet precision",
+      "Overflow"
+    ],
+    "Errors and accuracy": [
+      "Absolute error",
+      "Relative error",
+      "Error propagation",
+      "Rounding",
+      "Chopping",
+      "Bounds",
+      "Loss of significance",
+      "Justifying accuracy",
+      "Extrapolation to the limit",
+      "Order of convergence",
+      "Order of numerical methods",
+      "Error accumulation",
+      "Average rounding error",
+      "Numerical stability"
+    ],
+    "Solution of equations": [
+      "Bisection method",
+      "False position method",
+      "Secant method",
+      "Fixed-point iteration",
+      "Newton-Raphson method",
+      "Relaxation",
+      "Convergence",
+      "Divergence",
+      "Staircase diagrams",
+      "Cobweb diagrams",
+      "Domains of functions",
+      "Method comparison"
+    ],
+    "Numerical differentiation": [
+      "Forward difference differentiation",
+      "Central difference differentiation",
+      "Linear approximation",
+      "Method comparison"
+    ],
+    "Numerical integration": [
+      "Midpoint rule",
+      "Trapezium rule",
+      "Simpson's rule",
+      "Method comparison"
+    ],
+    "Interpolation": [
+      "Lagrange interpolation",
+      "Newton's forward difference interpolation",
+      "Difference tables",
+      "Polynomial extrapolation",
+      "Model limitations",
+      "Method comparison"
+    ]
+  },
+  "supportingSkills": [
+    "Standard form",
+    "Differentiation",
+    "Simultaneous equations",
+    "Limits"
+  ],
+  "policy": "Individual assessed skills only; Method comparison requires explicit comparison. No optional-solution tags."
+}

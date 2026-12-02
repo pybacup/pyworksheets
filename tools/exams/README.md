@@ -309,3 +309,84 @@ The report generator reads completed regression logs under
 mapping, question-specific decisions, before/after counts for every label and
 exact record changes are in
 `exams/reports/further-pure-taxonomy-2026-11-29.md` and its JSON companion.
+
+## Further Maths Year 1 Numerical Methods — Y414 bank
+
+The approved pilot is preserved in `further-y1-nm-june-2025-plan.json`.
+`further-y1-nm-bank-plan.json` adds the other seven papers: 51 questions,
+420 marks. Combined: 60 questions, 480 marks, 180 individual PDF variants.
+`numerical-methods-taxonomy.json` defines the shared six-topic Y414/Y434
+hierarchy. Y434 resources are not imported by this workflow.
+
+The final, individually reviewed classification rows, primary-label judgement
+calls, published source discrepancies, counts and regression results are in
+`exams/reports/further-y1-nm-bank-audit-2026-12-02.md` and its JSON companion.
+
+```sh
+python tools/exams/audit-further-y1-numerical-methods.py --all-geometry
+python tools/exams/plan-further-y1-nm-bank.py
+python tools/exams/prepare-further-y1-nm-correction.py
+node tools/exams/generate-further-y1-nm-bank.cjs
+node tools/exams/coverage.cjs
+node tools/exams/create-further-y1-nm-bank-samples.cjs
+node --test tests/*.test.cjs
+python -B -m unittest discover -s tests -p 'test_*.py'
+node tests/exams-further-y1-nm-pilot.browser.cjs
+```
+
+The existing browser-test filename now exercises the full 60-question bank.
+Run the other `tests/*.browser.cjs` scripts for the complete browser regression.
+Final mixed-year review PDFs are in `output/pdf/further-y1-nm-bank/`.
+All practice/answer booklets are A4 portrait; individual source-region assets
+retain their natural proportions for the existing exporter.
+
+The bulk generator validates the committed 3005-record baseline, source hashes
+and corrected-copy hash before merging. It preserves existing matching variants
+and all approved pilot PDFs. Never run extraction generators while integrity
+tests are running: tests must read a stable manifest and generated-file snapshot.
+The complete import and all nine classification decisions were approved on
+2 December 2026. The temporary ZIP was removed only after every one of its
+25 source entries matched the preserved original and recorded SHA-256 hash.
+No commit/push/deployment is performed by the extraction commands.
+
+Regression tests rebuild missing ignored geometry caches from the preserved
+originals with `python tools/exams/cache_further_y1_nm_sources.py`; the ZIP is
+not required. Historical preservation checks use the immutable pre-import
+commit `fc186d7b5850ff5d13b6fb167ffb7e3a75598098`, so committing the import
+does not change the preservation baseline.
+
+### Historical pilot workflow
+
+`further-y1-nm-june-2025-plan.json` holds nine individually reviewed questions
+(60 marks), 27 crop variants and separate question/booklet/mark-scheme provenance.
+The archive audit preserves all 25 supplied originals (eight source trios plus
+the official 2018 correction). Only 2025 is indexed. The 2018 Q3 preview is an
+explicit unindexed exception; no other complete paper is split or classified.
+
+```sh
+python tools/exams/audit-further-y1-numerical-methods.py
+python tools/exams/plan-further-y1-nm-pilot.py
+python tools/exams/prepare-further-y1-nm-correction.py
+node tools/exams/generate-further-y1-nm-pilot.cjs
+node tools/exams/create-further-y1-nm-samples.cjs
+node tools/exams/coverage.cjs
+node --test tests/*.test.cjs
+python -B -m unittest discover -s tests -p test_further_y1_nm_pilot.py
+node tests/exams-further-y1-nm-pilot.browser.cjs
+node tools/exams/report-further-y1-nm-pilot.cjs
+```
+
+The official correction replaces exactly one numeric text operand in a temporary
+2018 PDF copy, preserving its original minus glyph, font, position and every
+other source pixel. Both preview variants use that copy. Original source files
+are never altered. Correction-file identity, notice page, old/new value and
+operation are recorded separately in the preview manifest and verification JSON.
+
+The report generator reads completed logs under `tmp/pdfs/further-y1-nm/`.
+Browser tests use `PLAYWRIGHT_MODULE`. Review worksheets are under
+`output/pdf/further-y1-nm-pilot/`; every final booklet page is A4 portrait.
+The full audit/classification report is
+`exams/reports/further-y1-nm-pilot-audit-2026-12-02.md`.
+These historical pilot commands are superseded by the bank workflow above.
+The pilot generator deliberately refuses a bulk-populated index rather than
+removing later records. The original archive has now been verified and removed.

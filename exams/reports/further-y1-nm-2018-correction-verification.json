@@ -1,0 +1,20 @@
+{
+  "question": 3,
+  "page": 2,
+  "cell": "D6",
+  "oldValue": "-1.14279594",
+  "newValue": "-0.14279594",
+  "textOperandsChanged": 1,
+  "pixelDifferenceBoundsAt2x": [
+    545,
+    902,
+    555,
+    917
+  ],
+  "pixelsOutsideD6Changed": 0,
+  "originalQuestionSHA256": "3d026aafd83369f76b25daa11380923f102b4b43699e6fa7addb369cac3ab60e",
+  "correctionNoticeSHA256": "e87cb94e0902bf7367afb667884f63980543e1ae72d34734aa139ea06fc0204d",
+  "markSchemeAgreement": "Official derivative -0.142811869(336...) and difference ratios are consistent with the corrected table.",
+  "originalsUnchanged": true,
+  "correctedSourceSHA256": "ed37d9b4f4e82a225d4bd09d10ce278fda2a0bd53894ccb909032a150d281341"
+}

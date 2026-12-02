@@ -1,0 +1,33 @@
+{
+  "selected": [
+    "ocr-y414-01-2025-june-q1",
+    "ocr-y414-01-2025-june-q3",
+    "ocr-y414-01-2025-june-q5",
+    "ocr-y414-01-2025-june-q6",
+    "ocr-y414-01-2025-june-q7",
+    "ocr-y414-01-2025-june-q8"
+  ],
+  "marks": 40,
+  "outputs": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Numerical-Methods-Pilot-Compact.pdf",
+      "pages": 4
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Numerical-Methods-Pilot-Working-Space.pdf",
+      "pages": 13
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Numerical-Methods-Pilot-Answers.pdf",
+      "pages": 5
+    },
+    {
+      "mode": "2018 official correction preview",
+      "file": "PY-Maths-Numerical-Methods-2018-Q3-Correction-Preview.pdf",
+      "pages": 2
+    }
+  ]
+}

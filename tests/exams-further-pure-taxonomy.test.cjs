@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const T=require('../tools/exams/normalise-further-pure-taxonomy.cjs'),review=require('../tools/exams/further-pure-taxonomy-review.json');
-const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),all=require('../exams/data/exam-index.json');
+const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json'));
 const bank=all.filter(T.scope),before=all.map(T.before),byId=new Map(all.map(q=>[q.id,q])),root=path.resolve(__dirname,'..');
 
 test('review changes only explicit Further Pure classifications and preserves all 3005 records',()=>{

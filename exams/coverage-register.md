@@ -1,6 +1,6 @@
 # PY Exams coverage register
 
-Reviewed: 2026-11-29. This is a documented snapshot; no automatic external-resource discovery is implied.
+Reviewed: 2026-12-02. This is a documented snapshot; no automatic external-resource discovery is implied.
 
 Current PY Exams banks plus configured Further Maths Pure and Numerical Methods modules; not a catalogue of every examination board or optional module.
 
@@ -9,7 +9,7 @@ Current PY Exams banks plus configured Further Maths Pure and Numerical Methods 
 | Qualification / board / tier or year / paper | Imported | Missing | Cancelled | Unverified |
 | --- | ---: | ---: | ---: | ---: |
 | A-Level Further Maths / OCR / Year 1 / Y410/01 | 8 | 0 | 2 | 1 |
-| A-Level Further Maths / OCR / Year 1 / Y414/01 | 0 | 8 | 2 | 1 |
+| A-Level Further Maths / OCR / Year 1 / Y414/01 | 8 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 2 / Y420/01 | 7 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 2 / Y434/01 | 0 | 7 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 1 / H630/01 | 8 | 0 | 2 | 1 |

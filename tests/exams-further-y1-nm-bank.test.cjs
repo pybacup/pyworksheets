@@ -1,0 +1,28 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),V=require('../tools/exams/provenance.cjs'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
+const all=require('../exams/data/exam-index.json'),bank=all.filter(q=>q.paperCode==='Y414/01'),plans=[...require('../tools/exams/further-y1-nm-bank-plan.json').papers,require('../tools/exams/further-y1-nm-june-2025-plan.json')],samples=require('../tools/exams/create-further-y1-nm-bank-samples.cjs');
+const root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+test('complete eight-paper bank, 480 marks, 60 questions; all 3005 prior records exactly unchanged',()=>{
+ assert.equal(bank.length,60);assert.equal(all.length,3065);assert.equal(new Set(all.map(q=>q.id)).size,3065);
+ assert.deepEqual(all.filter(q=>q.paperCode!=='Y414/01'),JSON.parse(cp.execFileSync('git',['show','fc186d7b5850ff5d13b6fb167ffb7e3a75598098:exams/data/exam-index.json'],{encoding:'utf8',maxBuffer:15e6})));
+ const counts=[7,8,7,7,7,8,7,9];for(let y=2018;y<=2025;y++){const qs=bank.filter(q=>q.examYear===y);assert.equal(qs.length,counts[y-2018]);assert.equal(qs.reduce((s,q)=>s+q.marks,0),60);assert.deepEqual(qs.map(q=>+q.question),Array.from({length:qs.length},(_,i)=>i+1));}
+ for(const p of plans)for(const q of p.questions)assert.deepEqual(bank.find(r=>r.id===q.record.id),q.record);
+});
+test('all 180 variants and 25 original source PDFs retain verified hashes and separate provenance',async()=>{
+ const files=new Set();for(const p of plans)for(const q of p.questions)for(const[mode,field]of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){assert(!files.has(q.record[field]));files.add(q.record[field]);const b=fs.readFileSync(path.join(root,q.record[field]));assert.equal(sha(b),q[mode+'SHA256']);assert.equal((await lib.PDFDocument.load(b)).getPageCount(),q[mode+'PageCount']);}assert.equal(files.size,180);
+ const inventory=require('../exams/reports/further-y1-nm-resource-audit-2026-12-01.json');for(const r of inventory.resources)assert.equal(sha(fs.readFileSync(path.join(root,r.file))),r.sha256);if(fs.existsSync(path.join(root,inventory.archive)))assert.equal(sha(fs.readFileSync(path.join(root,inventory.archive))),inventory.archiveSHA256);
+ const result=V.validate(all);V.validate(bank,{pageCounts:await V.sourcePageCounts(bank),expected:new Map([...V.mappings().expected].filter(([id])=>bank.some(q=>q.id===id)))});assert.equal(result.questions,3065);assert.equal(result.variantReferences,9195);
+});
+test('all six topics and every individual skill route filter without duplicate selections',()=>{
+ const f={qualification:'A-Level Further Maths',yearGroup:'Year 1',component:'Numerical Methods'};assert.equal(C.filter(all,f).length,60);const topics=C.unique(bank.flatMap(C.topics));assert.equal(topics.length,6);
+ const hierarchy=require('../tools/exams/numerical-methods-taxonomy.json'),known=new Set([...Object.values(hierarchy.topics).flat(),...hierarchy.supportingSkills]);assert.deepEqual([...topics].sort(),Object.keys(hierarchy.topics).sort());for(const skills of Object.values(hierarchy.topics))assert.equal(new Set(skills).size,skills.length);for(const q of bank)for(const s of q.subtopics)assert(known.has(s),q.id+' unregistered skill '+s);
+ for(const topic of topics)for(const subtopic of C.unique(bank.filter(q=>C.topics(q).includes(topic)).flatMap(q=>q.subtopics))){const expected=bank.filter(q=>C.topics(q).includes(topic)&&q.subtopics.includes(subtopic));assert.deepEqual(C.filter(all,{...f,topic,subtopic}),expected);const b=new P.Basket();b.add(all[0]);for(let i=0;i<2;i++)for(const q of expected)b.add(q);assert.equal(b.items.length,expected.length+1);}
+ for(const q of bank){assert.equal(new Set(q.subtopics).size,q.subtopics.length);assert(!q.subtopics.some(s=>['Convergence of iterations','Loss of significant figures','Fixed point iteration'].includes(s)));}
+ const id=(y,n)=>bank.find(q=>q.examYear===y&&+q.question===n);assert(id(2024,4).subtopics.includes('Method comparison'));assert(id(2021,3).subtopics.includes('Method comparison'));assert(!id(2025,6).subtopics.includes('Newton-Raphson method'));
+});
+test('all four mixed-year export combinations use exact ordered variants and A4 pages',async()=>{
+ for(const working of [false,true])for(const answers of [false,true]){const requested=[],options={title:'Numerical Methods Practice',lib,includeWorkingSpace:working,load:q=>{requested.push(q.questionFile);return fs.readFileSync(path.join(root,q.questionFile));}};const d=await lib.PDFDocument.load(await P.build(samples,options));for(const p of d.getPages())assert.deepEqual(p.getSize(),{width:595.28,height:841.89});const expected=samples.map(q=>working?q.workingQuestionFile:q.questionFile);if(answers){const a=await lib.PDFDocument.load(await P.buildAnswers(samples,options));for(const p of a.getPages())assert.deepEqual(p.getSize(),{width:595.28,height:841.89});expected.push(...samples.map(q=>q.answerFile));}assert.deepEqual(requested,expected);}
+});
+test('2018 Q3 alone references the official unchanged correction notice',()=>{
+ const q=bank.find(q=>q.examYear===2018&&q.question==='3'),v=require('../exams/reports/further-y1-nm-2018-correction-verification.json');assert(q.correctionSourceFile.endsWith('2018-june-correction.pdf'));assert.deepEqual(q.correctionSourcePages,[1]);assert.equal(v.textOperandsChanged,1);assert.equal(v.pixelsOutsideD6Changed,0);assert.equal(v.newValue,'-0.14279594');assert.equal(bank.filter(q=>q.correctionSourceFile).length,1);
+});

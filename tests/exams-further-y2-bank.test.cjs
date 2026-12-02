@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),V=require('../tools/exams/provenance.cjs'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
-const plan=require('../tools/exams/further-y2-bank-plan.json'),pilot=require('../tools/exams/further-y2-june-2025-y420-01-plan.json'),all=require('../exams/data/exam-index.json'),sample=require('../tools/exams/create-further-y2-bank-samples.cjs');
+const plan=require('../tools/exams/further-y2-bank-plan.json'),pilot=require('../tools/exams/further-y2-june-2025-y420-01-plan.json'),all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),sample=require('../tools/exams/create-further-y2-bank-samples.cjs');
 const root=path.resolve(__dirname,'..'),papers=[...plan.papers,pilot],items=papers.flatMap(p=>p.questions),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const taxonomy=require('../tools/exams/normalise-further-pure-taxonomy.cjs');
 test('all seven Y420 sittings have complete consecutive questions and 144 official marks',()=>{
@@ -12,7 +12,7 @@ test('all seven Y420 sittings have complete consecutive questions and 144 offici
 test('348 individual PDFs and 21 official sources exist uniquely and retain their reviewed hashes',async()=>{
  const files=new Set(),sources=new Set();for(const p of papers){for(const[k,f]of Object.entries(p.sources)){assert(!sources.has(f));sources.add(f);assert.equal(sha(fs.readFileSync(path.join(root,f))),p.sourceHashes[k]);}
  for(const q of p.questions)for(const[mode,field]of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){assert(!files.has(q.record[field]));files.add(q.record[field]);const b=fs.readFileSync(path.join(root,q.record[field]));assert.equal(sha(b),q[mode+'SHA256']);const d=await lib.PDFDocument.load(b);assert.equal(d.getPageCount(),q[mode].length);}}
- assert.equal(files.size,348);assert.equal(sources.size,21);assert.equal(V.validate(all).variantReferences,9015);
+ assert.equal(files.size,348);assert.equal(sources.size,21);assert.equal(V.validate(all,{expected:require('./helpers/exam-history.cjs').expectedFor(all)}).variantReferences,9015);
 });
 test('each source mapping distinguishes questions, official response space and official marks',()=>{
  for(const p of papers)for(const q of p.questions){const r=q.record;assert.deepEqual(r.sourcePages,V.pages(q.compact.flat().filter(x=>x.source==='question')));assert.deepEqual(r.answerBookletPages,V.pages(q.working.flat().filter(x=>x.source==='answerBooklet')));assert.deepEqual(r.answerSourcePages,V.pages(q.answers.flat()));}

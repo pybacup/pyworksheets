@@ -1,6 +1,6 @@
 // Sidecar coverage inventory; never consumed by the pupil-facing filters.
 const assert=require('node:assert/strict');
-const reviewedOn='2026-11-29';
+const reviewedOn='2026-12-02';
 const ocr='https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/';
 const cancelled='https://www.gov.uk/government/statistics/entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year/background-information-for-entries-and-late-entries-for-gcse-as-and-a-level-2020-to-2021-academic-year';
 function session(series){if(/^(June|May)(?:\s|$)/i.test(series))return 'summer';if(/^(November|October|Autumn)(?:\s|$)/i.test(series))return 'autumn';throw Error('Unrecognised series '+series);}

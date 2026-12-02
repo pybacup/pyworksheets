@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const P=require('../assets/exams/practice.js'),C=require('../assets/exams/core.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js'),provenance=require('../tools/exams/provenance.cjs');
-const plan=require('../tools/exams/further-y2-june-2025-y420-01-plan.json'),all=require('../exams/data/exam-index.json'),samples=require('../tools/exams/create-further-y2-pilot-samples.cjs');
+const plan=require('../tools/exams/further-y2-june-2025-y420-01-plan.json'),all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),samples=require('../tools/exams/create-further-y2-pilot-samples.cjs');
 const root=path.resolve(__dirname,'..'),ids=new Set(plan.questions.map(q=>q.record.id)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const taxonomy=require('../tools/exams/normalise-further-pure-taxonomy.cjs');
 test('Y420 pilot adds exactly 17 records / 144 marks while all original 2889 records remain unchanged',()=>{
@@ -8,7 +8,7 @@ test('Y420 pilot adds exactly 17 records / 144 marks while all original 2889 rec
  assert.equal(all.filter(q=>q.tier==='Higher').length,997);assert.equal(all.filter(q=>q.tier==='Foundation').length,1260);
  assert.deepEqual(plan.questions.map(q=>+q.record.question),Array.from({length:17},(_,i)=>i+1));assert.deepEqual(plan.questions.map(q=>q.record.marks),[4,4,5,7,4,9,8,7,10,4,14,8,11,10,9,12,18]);
  assert.equal(plan.questions.reduce((s,q)=>s+q.record.marks,0),144);for(const q of plan.questions)assert.deepEqual(all.find(r=>r.id===q.record.id),taxonomy.apply(q.record));
- assert.equal(new Set(all.map(q=>q.id)).size,3005);assert.equal(provenance.validate(all).variantReferences,9015);
+ assert.equal(new Set(all.map(q=>q.id)).size,3005);assert.equal(provenance.validate(all,{expected:require('./helpers/exam-history.cjs').expectedFor(all)}).variantReferences,9015);
 });
 test('three correct original sources and all 51 unique individual PDFs retain their reviewed hashes and pages',async()=>{
  const sources={};for(const [kind,file]of Object.entries(plan.sources)){const bytes=fs.readFileSync(path.join(root,file));assert.equal(sha(bytes),plan.sourceHashes[kind]);sources[kind]=await lib.PDFDocument.load(bytes);}

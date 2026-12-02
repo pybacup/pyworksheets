@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/foundation-june-2024-p1-plan.json'),C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
+const all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),plan=require('../tools/exams/foundation-june-2024-p1-plan.json'),C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
 const root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),pilot=all.filter(q=>q.id.startsWith('edexcel-1ma1-1f-2024-june-q'));
 test('Foundation pilot preserves all 1069 previous records exactly and retains the approved 28 questions / 80 marks',()=>{
  require('./helpers/exam-history.cjs').preserved(all);

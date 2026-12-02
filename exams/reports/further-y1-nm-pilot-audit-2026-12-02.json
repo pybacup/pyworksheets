@@ -1,0 +1,369 @@
+{
+  "completedOn": "2026-12-02",
+  "pilot": {
+    "year": 2025,
+    "series": "June",
+    "date": "2025-06-06",
+    "paperCode": "Y414/01",
+    "questions": 9,
+    "marks": 60,
+    "compact": 9,
+    "working": 9,
+    "answers": 9
+  },
+  "localIndexQuestions": 3014,
+  "previousRecordsPreserved": 3005,
+  "previousPDFsByteIdentical": 9376,
+  "existingVariantReferencesPreserved": 9015,
+  "currentVariantReferences": 9042,
+  "papersBefore": 145,
+  "papersNow": 146,
+  "sourceAudit": {
+    "sittings": 8,
+    "questionPapers": 8,
+    "answerBooklets": 8,
+    "markSchemes": 8,
+    "correctionNotices": 1,
+    "missing": 0,
+    "duplicates": 0,
+    "unreadable": 0
+  },
+  "taxonomy": {
+    "Use of technology": [
+      "Spreadsheet formulae",
+      "Absolute cell references",
+      "Spreadsheet precision"
+    ],
+    "Errors and accuracy": [
+      "Absolute error",
+      "Relative error",
+      "Error propagation",
+      "Rounding",
+      "Chopping",
+      "Bounds",
+      "Loss of significant figures",
+      "Justifying accuracy",
+      "Extrapolation to the limit",
+      "Order of convergence",
+      "Order of numerical methods"
+    ],
+    "Solution of equations": [
+      "Bisection method",
+      "False position method",
+      "Secant method",
+      "Fixed point iteration",
+      "Newton-Raphson method",
+      "Relaxation",
+      "Convergence of iterations",
+      "Divergence",
+      "Staircase diagrams",
+      "Cobweb diagrams",
+      "Domains of functions"
+    ],
+    "Numerical differentiation": [
+      "Forward difference differentiation",
+      "Central difference differentiation",
+      "Linear approximation"
+    ],
+    "Numerical integration": [
+      "Midpoint rule",
+      "Trapezium rule",
+      "Simpson's rule"
+    ],
+    "Interpolation": [
+      "Lagrange interpolation",
+      "Newton's forward difference interpolation",
+      "Difference tables",
+      "Polynomial extrapolation",
+      "Model limitations"
+    ]
+  },
+  "sharedSupportingSkills": [
+    "Standard form",
+    "Differentiation"
+  ],
+  "subtopicCounts": [
+    {
+      "tag": "Bisection method",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Central difference differentiation",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Chopping",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Convergence of iterations",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "tag": "Difference tables",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Differentiation",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Divergence",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Domains of functions",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Error propagation",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "tag": "Extrapolation to the limit",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Fixed point iteration",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Forward difference differentiation",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Justifying accuracy",
+      "primary": 0,
+      "secondary": 6,
+      "filter": 6
+    },
+    {
+      "tag": "Lagrange interpolation",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Linear approximation",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Model limitations",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Newton-Raphson method",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Newton's forward difference interpolation",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Order of convergence",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Order of numerical methods",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Polynomial extrapolation",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Relative error",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Relaxation",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Rounding",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Simpson's rule",
+      "primary": 1,
+      "secondary": 0,
+      "filter": 1
+    },
+    {
+      "tag": "Spreadsheet formulae",
+      "primary": 0,
+      "secondary": 2,
+      "filter": 2
+    },
+    {
+      "tag": "Spreadsheet precision",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Staircase diagrams",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Standard form",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    },
+    {
+      "tag": "Trapezium rule",
+      "primary": 0,
+      "secondary": 1,
+      "filter": 1
+    }
+  ],
+  "classificationJudgements": [
+    {
+      "question": 4,
+      "primary": "Numerical differentiation / Forward difference differentiation",
+      "alternative": "Errors and accuracy / Error propagation or Spreadsheet precision",
+      "reason": "The question analyses a derivative estimate throughout; the error and spreadsheet skills remain explicit secondary filters."
+    },
+    {
+      "question": 5,
+      "primary": "Numerical integration / Simpson's rule",
+      "alternative": "Errors and accuracy / Order of numerical methods",
+      "reason": "The estimates and rule relationship frame all parts; three of seven marks analyse method order, retained as a secondary skill."
+    },
+    {
+      "question": 6,
+      "primary": "Solution of equations / Relaxation",
+      "alternative": "Solution of equations / Fixed point iteration",
+      "reason": "The successful relaxed iteration carries three of six marks; the initial fixed-point failure and staircase remain separately searchable."
+    },
+    {
+      "question": 8,
+      "primary": "Numerical differentiation / Extrapolation to the limit",
+      "alternative": "Numerical differentiation / Central difference differentiation; or Errors and accuracy / Extrapolation to the limit",
+      "reason": "Five of seven marks are for extrapolation of derivative estimates; the derivative context leads the main topic and both assessed techniques are retained."
+    }
+  ],
+  "correction": {
+    "question": 3,
+    "page": 2,
+    "cell": "D6",
+    "oldValue": "-1.14279594",
+    "newValue": "-0.14279594",
+    "textOperandsChanged": 1,
+    "pixelDifferenceBoundsAt2x": [
+      545,
+      902,
+      555,
+      917
+    ],
+    "pixelsOutsideD6Changed": 0,
+    "originalQuestionSHA256": "3d026aafd83369f76b25daa11380923f102b4b43699e6fa7addb369cac3ab60e",
+    "correctionNoticeSHA256": "e87cb94e0902bf7367afb667884f63980543e1ae72d34734aa139ea06fc0204d",
+    "markSchemeAgreement": "Official derivative -0.142811869(336...) and difference ratios are consistent with the corrected table.",
+    "originalsUnchanged": true
+  },
+  "sample": {
+    "selected": [
+      "ocr-y414-01-2025-june-q1",
+      "ocr-y414-01-2025-june-q3",
+      "ocr-y414-01-2025-june-q5",
+      "ocr-y414-01-2025-june-q6",
+      "ocr-y414-01-2025-june-q7",
+      "ocr-y414-01-2025-june-q8"
+    ],
+    "marks": 40,
+    "outputs": [
+      {
+        "mode": "Compact",
+        "file": "PY-Maths-Numerical-Methods-Pilot-Compact.pdf",
+        "pages": 4
+      },
+      {
+        "mode": "Working-Space",
+        "file": "PY-Maths-Numerical-Methods-Pilot-Working-Space.pdf",
+        "pages": 13
+      },
+      {
+        "mode": "Answers",
+        "file": "PY-Maths-Numerical-Methods-Pilot-Answers.pdf",
+        "pages": 5
+      },
+      {
+        "mode": "2018 official correction preview",
+        "file": "PY-Maths-Numerical-Methods-2018-Q3-Correction-Preview.pdf",
+        "pages": 2
+      }
+    ]
+  },
+  "tests": {
+    "javascript": {
+      "passed": 165,
+      "failed": 0
+    },
+    "python": {
+      "passed": 6,
+      "failed": 0
+    },
+    "browsers": {
+      "passed": 3,
+      "failed": 0,
+      "numericalMethodsTopicSubtopicCombinations": 66,
+      "exportCombinations": 4
+    }
+  },
+  "missingFiles": 0,
+  "duplicateIds": 0,
+  "duplicateQuestionIdentities": 0,
+  "unresolvedSourceMatches": 0,
+  "zipRetained": true,
+  "committed": false,
+  "pushed": false,
+  "deployed": false
+}

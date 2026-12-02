@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/alevel-y1-bank-plan.json'),pilot=require('../tools/exams/alevel-y1-june-2025-h630-01-plan.json');
+const all=require('./helpers/exam-history.cjs').beforeNumericalPilot(require('../exams/data/exam-index.json')),plan=require('../tools/exams/alevel-y1-bank-plan.json'),pilot=require('../tools/exams/alevel-y1-june-2025-h630-01-plan.json');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js'),root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const added=plan.papers.flatMap(p=>p.questions),ids=new Set(added.map(q=>q.record.id)),bank=all.filter(q=>q.qualification==='A-Level Maths'&&q.yearGroup==='Year 1');
 test('approved Q11 inequality labels remain precise to the actual root/exponential skill',()=>{
