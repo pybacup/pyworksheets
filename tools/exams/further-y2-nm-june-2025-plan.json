@@ -1,0 +1,981 @@
+{
+  "reviewedOn": "2026-12-02",
+  "paperCode": "Y434/01",
+  "examYear": 2025,
+  "series": "June",
+  "examDate": "2025-06-18",
+  "baselineCommit": "5a2c546ea6639d27cc992ff0f566d649930904b5",
+  "baselineCount": 3065,
+  "baselineSHA256": "b75e17dee947262ed691f544695c740804ae9087ab8c8ec646385ff892aca33e",
+  "sources": {
+    "answerBooklet": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+    "markScheme": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+    "question": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf"
+  },
+  "sourceHashes": {
+    "answerBooklet": "44eed46431317ceb246659eaf7601fc1db8849bdb41365fd9634f7bce706131e",
+    "markScheme": "8a3a75c718041197a60db891a9dab3e62b85527062974141a5532edf3a986f1c",
+    "question": "883bc7646e19aad467eb0fb2c314ddd86e34aafbd74aeced83d6d5c3ccfc9566"
+  },
+  "taxonomyFile": "tools/exams/numerical-methods-taxonomy.json",
+  "officialCorrections": [],
+  "sourceDiscrepancies": [
+    {
+      "question": "1",
+      "part": "b",
+      "source": "markScheme",
+      "page": 12,
+      "description": "Guidance prints -0.03028/0.2, but the printed data give -0.03208/0.2. The answer-column expression and final -0.1604 are correct. Original official guidance is preserved without unofficial correction."
+    },
+    {
+      "question": "5",
+      "part": "c",
+      "source": "markScheme",
+      "page": 16,
+      "description": "Alternative-method numerator prints 2.262752 rather than table value 2.627252, and alternative answer 2.62726340 does not agree to 6 dp with 2.627264. The main sign-change method and first alternative value 2.6272639(9067) are consistent. All official text is preserved unchanged."
+    }
+  ],
+  "questions": [
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q1",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "1",
+        "marks": 4,
+        "topic": "Numerical differentiation",
+        "topics": [
+          "Numerical differentiation"
+        ],
+        "subtopic": "Central difference differentiation",
+        "subtopics": [
+          "Central difference differentiation",
+          "Forward difference differentiation"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/ocr-y434-01-2025-june-q1.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/working-space/ocr-y434-01-2025-june-q1.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/ocr-y434-01-2025-june-q1.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          2
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          12
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 195
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 195
+          },
+          {
+            "source": "answerBooklet",
+            "page": 2,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 428.73
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 12,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 275.01
+          }
+        ]
+      ],
+      "compactSHA256": "b404e8c29731ffa052e762ee7830d49fc4a9ea1ea5621269c57b6383294ad840",
+      "compactPageCount": 1,
+      "workingSHA256": "4058cb5a1cbf870f367fb2654b21015c113cb40603e36e7ec1124cba98c065a6",
+      "workingPageCount": 1,
+      "answersSHA256": "3bd41e26d93169da86c6b13c0b41279ad0d7fe4ee453ad9a54f4cfe5b8c1a125",
+      "answersPageCount": 1
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q2",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "2",
+        "marks": 6,
+        "topic": "Errors and accuracy",
+        "topics": [
+          "Errors and accuracy"
+        ],
+        "subtopic": "Bounds",
+        "subtopics": [
+          "Bounds",
+          "Relative error",
+          "Rounding",
+          "Chopping",
+          "Error propagation",
+          "Numerical stability"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/ocr-y434-01-2025-june-q2.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/working-space/ocr-y434-01-2025-june-q2.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/ocr-y434-01-2025-june-q2.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          2,
+          3
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          13
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 230,
+            "bottom": 450
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 230,
+            "bottom": 450
+          },
+          {
+            "source": "answerBooklet",
+            "page": 2,
+            "left": 50,
+            "right": 550,
+            "top": 427.73,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 3,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 13,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 524.896
+          }
+        ]
+      ],
+      "compactSHA256": "99b4b7bd86f04c13a9ab7b03f9a6e3ee89ad199ca747d1f11efc943d7e9310a7",
+      "compactPageCount": 1,
+      "workingSHA256": "512e463a22bd82859825f2e2b27ead2aab0c98cdb9d8b66f69c12f712e926ae2",
+      "workingPageCount": 2,
+      "answersSHA256": "f7a532348d297d61c4f1de10935f76195d196afa234c010be85ea6a9f1d23fee",
+      "answersPageCount": 1
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q3",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "3",
+        "marks": 5,
+        "topic": "Numerical integration",
+        "topics": [
+          "Numerical integration",
+          "Errors and accuracy"
+        ],
+        "subtopic": "Simpson's rule",
+        "subtopics": [
+          "Simpson's rule",
+          "Midpoint rule",
+          "Trapezium rule",
+          "Justifying accuracy"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q3.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/working-space/ocr-y434-01-2025-june-q3.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q3.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          2
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          4
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          14
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 476.896,
+            "bottom": 690
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 2,
+            "left": 44,
+            "right": 557,
+            "top": 476.896,
+            "bottom": 690
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 4,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 14,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 406.43
+          }
+        ]
+      ],
+      "compactSHA256": "b23c08b9737e506d6aa319a577b8f360a5c97d6ea9fae58228ac1dd601d608c1",
+      "compactPageCount": 1,
+      "workingSHA256": "f9c4f70623ee97185a20e739df084ff3dde78edbe156355bb5f01677ddb79e72",
+      "workingPageCount": 2,
+      "answersSHA256": "a1401b5b25e63ab1152d4a63e287f788ad5e0a3028d1dcedc006931da3a3af2f",
+      "answersPageCount": 1
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q4",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "4",
+        "marks": 7,
+        "topic": "Solution of equations",
+        "topics": [
+          "Solution of equations",
+          "Errors and accuracy"
+        ],
+        "subtopic": "Newton-Raphson method",
+        "subtopics": [
+          "Newton-Raphson method",
+          "Differentiation",
+          "Convergence",
+          "Justifying accuracy"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q4.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q4.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q4.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          3
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          5,
+          6
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          15
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 3,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 480
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 3,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 480
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 5,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 6,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 338.02
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 15,
+            "left": 40,
+            "right": 803,
+            "top": 55.64,
+            "bottom": 528.976
+          }
+        ]
+      ],
+      "compactSHA256": "6ca5faf7f79e7fc1d3b42bb7089d24003a201a94bb9321af9720387448b836ec",
+      "compactPageCount": 1,
+      "workingSHA256": "ef38efa28f3ef0ab21268cc93c3e5f9a38d63d8446c1d93185fee6a979d401f3",
+      "workingPageCount": 3,
+      "answersSHA256": "f749953a6c029f765ffc2cf9a9721f40c648101a0a4db0e4b865cb5478be648b",
+      "answersPageCount": 1
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q5",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "5",
+        "marks": 10,
+        "topic": "Solution of equations",
+        "topics": [
+          "Solution of equations",
+          "Use of technology",
+          "Errors and accuracy"
+        ],
+        "subtopic": "Secant method",
+        "subtopics": [
+          "Secant method",
+          "Spreadsheet formulae",
+          "Convergence",
+          "Order of convergence",
+          "Justifying accuracy"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q5.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q5.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q5.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          4,
+          5
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          6,
+          7
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          16,
+          17
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 724
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 418
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 4,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 724
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 418
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 6,
+            "left": 50,
+            "right": 550,
+            "top": 337.02,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 7,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 519.44
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 16,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 515.056
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 17,
+            "left": 40,
+            "right": 803,
+            "top": 55.64,
+            "bottom": 524.176
+          }
+        ]
+      ],
+      "compactSHA256": "da2ae44ee91df7e95026a137584a57eb47811162ad4ed0840aece33d8cceb8ea",
+      "compactPageCount": 2,
+      "workingSHA256": "166363b9bc8f9e0de71615775c1be21dca630111e5cbe93b06f3b49a61a635f4",
+      "workingPageCount": 4,
+      "answersSHA256": "576439a12b9be683201778d5788459fa9a280f9ab5618487e3d943b74c6ed2c4",
+      "answersPageCount": 2
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q6",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "6",
+        "marks": 7,
+        "topic": "Numerical integration",
+        "topics": [
+          "Numerical integration",
+          "Errors and accuracy"
+        ],
+        "subtopic": "Extrapolation to the limit",
+        "subtopics": [
+          "Extrapolation to the limit",
+          "Midpoint rule",
+          "Order of numerical methods",
+          "Justifying accuracy"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q6.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/working-space/ocr-y434-01-2025-june-q6.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q6.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          5
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          7,
+          8
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          18
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 557,
+            "top": 435,
+            "bottom": 789
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 5,
+            "left": 44,
+            "right": 557,
+            "top": 435,
+            "bottom": 789
+          },
+          {
+            "source": "answerBooklet",
+            "page": 7,
+            "left": 50,
+            "right": 550,
+            "top": 518.44,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 8,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 406.05
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 18,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 519.616
+          }
+        ]
+      ],
+      "compactSHA256": "82049a6132ce5d12c06316621746aac6fc3abeaa261612d7ee8090e90325c1a2",
+      "compactPageCount": 1,
+      "workingSHA256": "911520aa66f3898d2494b96abdc198355363cb0e6bfc087c639ff597b699afec",
+      "workingPageCount": 2,
+      "answersSHA256": "b7fae2599cf1c131f3ec89db8ab960058cbaba7a11cc83947c4889eafb61d769",
+      "answersPageCount": 1
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q7",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "7",
+        "marks": 11,
+        "topic": "Solution of equations",
+        "topics": [
+          "Solution of equations",
+          "Use of technology",
+          "Errors and accuracy"
+        ],
+        "subtopic": "Relaxation",
+        "subtopics": [
+          "Relaxation",
+          "Fixed-point iteration",
+          "Convergence",
+          "Divergence",
+          "Spreadsheet precision",
+          "Justifying accuracy"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q7.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q7.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q7.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          6,
+          7
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          8,
+          9
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          19,
+          20
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 774
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 250
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 6,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 774
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 7,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 250
+          },
+          {
+            "source": "answerBooklet",
+            "page": 8,
+            "left": 50,
+            "right": 550,
+            "top": 405.05,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 9,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 19,
+            "left": 40,
+            "right": 803,
+            "top": 69.46,
+            "bottom": 525.016
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 20,
+            "left": 40,
+            "right": 803,
+            "top": 55.64,
+            "bottom": 514.936
+          }
+        ]
+      ],
+      "compactSHA256": "bfb04163f652e40df56080cd9fdd1d579287635a631a54ef91ecac94f30bd3b1",
+      "compactPageCount": 2,
+      "workingSHA256": "5d9a090839b43a63d0837cb5012d0d206446baf1cd8c840b143fb2117c01afb2",
+      "workingPageCount": 3,
+      "answersSHA256": "f0e505285c7697e957845e9e169be4bd3d2b87fc25837c3183cfd7b68a86414c",
+      "answersPageCount": 2
+    },
+    {
+      "record": {
+        "id": "ocr-y434-01-2025-june-q8",
+        "qualification": "A-Level Further Maths",
+        "yearGroup": "Year 2",
+        "component": "Numerical Methods",
+        "examBoard": "OCR",
+        "qualificationName": "A Level Further Mathematics B (MEI)",
+        "paper": "P1",
+        "paperNumber": 1,
+        "paperCode": "Y434/01",
+        "paperName": "Numerical Methods",
+        "examYear": 2025,
+        "series": "June",
+        "examDate": "2025-06-18",
+        "question": "8",
+        "marks": 10,
+        "topic": "Interpolation",
+        "topics": [
+          "Interpolation"
+        ],
+        "subtopic": "Newton's forward difference interpolation",
+        "subtopics": [
+          "Newton's forward difference interpolation",
+          "Lagrange interpolation",
+          "Difference tables",
+          "Polynomial extrapolation",
+          "Model limitations"
+        ],
+        "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/interpolation/ocr-y434-01-2025-june-q8.pdf",
+        "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/interpolation/working-space/ocr-y434-01-2025-june-q8.pdf",
+        "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/interpolation/ocr-y434-01-2025-june-q8.pdf",
+        "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "sourcePages": [
+          8,
+          9
+        ],
+        "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "answerBookletPages": [
+          10,
+          11
+        ],
+        "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "answerSourcePages": [
+          21,
+          22
+        ]
+      },
+      "compact": [
+        [
+          {
+            "source": "question",
+            "page": 8,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 760
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 9,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 180
+          }
+        ]
+      ],
+      "working": [
+        [
+          {
+            "source": "question",
+            "page": 8,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 760
+          }
+        ],
+        [
+          {
+            "source": "question",
+            "page": 9,
+            "left": 44,
+            "right": 557,
+            "top": 59,
+            "bottom": 180
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 10,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ],
+        [
+          {
+            "source": "answerBooklet",
+            "page": 11,
+            "left": 50,
+            "right": 550,
+            "top": 63,
+            "bottom": 770
+          }
+        ]
+      ],
+      "answers": [
+        [
+          {
+            "source": "markScheme",
+            "page": 21,
+            "left": 40,
+            "right": 803,
+            "top": 55.64,
+            "bottom": 506.416
+          }
+        ],
+        [
+          {
+            "source": "markScheme",
+            "page": 22,
+            "left": 40,
+            "right": 803,
+            "top": 55.64,
+            "bottom": 334.31
+          }
+        ]
+      ],
+      "compactSHA256": "c853859896de8e0370d57577356bcb01b7e6395a7cada2143c8572e71e632468",
+      "compactPageCount": 2,
+      "workingSHA256": "83f6e97b88d7237e4c750494fae947a8ed89979602d47138bf995f68151a2996",
+      "workingPageCount": 4,
+      "answersSHA256": "02c5c1e48d6c3c031f14944d12d1d017cd40f4a91c435a3cc8716e7eb2dfecb5",
+      "answersPageCount": 2
+    }
+  ]
+}

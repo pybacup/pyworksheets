@@ -667,11 +667,18 @@
       "paperCode": "Y434/01",
       "examYear": 2019,
       "session": "summer",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 6,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2019-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 6,
+        "working": 6,
+        "answers": 6
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2020|autumn",
@@ -682,11 +689,18 @@
       "paperCode": "Y434/01",
       "examYear": 2020,
       "session": "autumn",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "November",
+      "questionCount": 7,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2020-november.pdf"
+      ],
+      "variantCounts": {
+        "compact": 7,
+        "working": 7,
+        "answers": 7
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2020|summer",
@@ -712,11 +726,18 @@
       "paperCode": "Y434/01",
       "examYear": 2021,
       "session": "autumn",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "Autumn",
+      "questionCount": 7,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2021-autumn.pdf"
+      ],
+      "variantCounts": {
+        "compact": 7,
+        "working": 7,
+        "answers": 7
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2021|summer",
@@ -742,11 +763,18 @@
       "paperCode": "Y434/01",
       "examYear": 2022,
       "session": "summer",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 7,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2022-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 7,
+        "working": 7,
+        "answers": 7
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2023|summer",
@@ -757,11 +785,18 @@
       "paperCode": "Y434/01",
       "examYear": 2023,
       "session": "summer",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 9,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2023-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 9,
+        "working": 9,
+        "answers": 9
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2024|summer",
@@ -772,11 +807,18 @@
       "paperCode": "Y434/01",
       "examYear": 2024,
       "session": "summer",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 7,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2024-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 7,
+        "working": 7,
+        "answers": 7
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2025|summer",
@@ -787,11 +829,18 @@
       "paperCode": "Y434/01",
       "examYear": 2025,
       "session": "summer",
-      "status": "missing",
-      "resourceAvailability": "officially-listed",
-      "evidence": "https://www.ocr.org.uk/qualifications/as-and-a-level/further-mathematics-b-mei-h635-h645-from-2017/assessment/",
-      "reason": "Official question paper, printed answer booklet and mark scheme are listed, but this sitting has not been imported.",
-      "questionCount": 0
+      "status": "imported",
+      "resourceAvailability": "stored",
+      "indexSeries": "June",
+      "questionCount": 8,
+      "sourceFiles": [
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf"
+      ],
+      "variantCounts": {
+        "compact": 8,
+        "working": 8,
+        "answers": 8
+      }
     },
     {
       "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2026|summer",

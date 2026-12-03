@@ -19,7 +19,7 @@ function mappings(){
   for(const q of paper.questions){const r=q.record;add(r.id,{qualification:r.qualification,tier:r.tier,examYear:r.examYear,paperCode:r.paperCode,question:r.question,marks:r.marks},
    {questionFile:r.questionFile,workingQuestionFile:r.workingQuestionFile,answerFile:r.answerFile,sourceFile:r.sourceFile,sourcePages:r.sourcePages,answerSourceFile:paper.markSchemeFile,answerSourcePages:pages(q.answers)});}
  }
- for(const file of ['alevel-y1-bank-plan.json','alevel-y1-june-2025-h630-01-plan.json','alevel-y2-bank-plan.json','alevel-y2-june-2025-h640-03-plan.json','further-y2-june-2025-y420-01-plan.json','further-y2-bank-plan.json','further-y1-nm-june-2025-plan.json','further-y1-nm-bank-plan.json']){
+ for(const file of ['alevel-y1-bank-plan.json','alevel-y1-june-2025-h630-01-plan.json','alevel-y2-bank-plan.json','alevel-y2-june-2025-h640-03-plan.json','further-y2-june-2025-y420-01-plan.json','further-y2-bank-plan.json','further-y1-nm-june-2025-plan.json','further-y1-nm-bank-plan.json','further-y2-nm-june-2025-plan.json','further-y2-nm-bank-plan.json']){
   const plan=read('tools/exams/'+file);
   for(const paper of plan.papers||[plan]){
    const sources=paper.sources||{question:paper.sourceFile,answerBooklet:paper.answerBookletFile,markScheme:paper.markSchemeFile};

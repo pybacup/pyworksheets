@@ -390,3 +390,109 @@ The full audit/classification report is
 These historical pilot commands are superseded by the bank workflow above.
 The pilot generator deliberately refuses a bulk-populated index rather than
 removing later records. The original archive has now been verified and removed.
+
+## Further Maths Year 2 Numerical Methods — Y434 pilot
+
+Only June 2025 is indexed: eight questions, 60 marks and 24 variants. The
+shared `numerical-methods-taxonomy.json` and all Year 1 classifications remain
+unchanged. The other six source trios are preserved, not split or classified.
+The initial ZIP has one duplicate 2021 question paper in place of a mark scheme;
+the separately supplied `2021 NM AL MS.pdf` completes the seven source trios.
+Both original root uploads are retained pending approval.
+
+The initial archive inventory is dated 2026-12-02. The completed source inventory,
+pilot audit/classification review and sample verification are dated 2026-12-03
+under `exams/reports/`. The pilot manifest records separate question-paper,
+answer-booklet and mark-scheme pages and hashes. Official Q1(b)/Q5(c) scheme
+inconsistencies are documented and preserved, without unofficial corrections.
+
+```sh
+python tools/exams/audit-further-y2-numerical-methods.py
+python tools/exams/add-further-y2-nm-supplement.py
+python tools/exams/plan-further-y2-nm-pilot.py
+node tools/exams/generate-further-y2-nm-pilot.cjs
+node tools/exams/coverage.cjs
+node tools/exams/create-further-y2-nm-samples.cjs
+```
+
+These are explicit reproduction commands, not required steps when resuming review.
+Do not repeat completed extraction merely to rebuild a report. Read-only review:
+
+```sh
+python -B tests/test_further_y2_nm_pilot.py
+node --test tests/exams-further-y2-nm-pilot.test.cjs
+node tests/exams-further-y2-nm-pilot.browser.cjs
+python tools/exams/verify-further-y2-nm-samples.py
+node tools/exams/report-further-y2-nm-pilot.cjs
+```
+
+Browser tests use `PLAYWRIGHT_MODULE`. The ignored cache can be rebuilt from
+verified originals using `cache_further_y2_nm_sources.py`, without regenerating
+PDFs. The three complete A4 review booklets are under
+`output/pdf/further-y2-nm-pilot/`. No command commits, pushes, deploys, removes
+an upload or processes another complete paper.
+
+### Complete Y434 bank (supersedes the pilot-only workflow)
+
+The six-paper manifest `further-y2-nm-bank-plan.json` adds 43 questions to the
+unchanged eight-question pilot: 51 questions / 420 marks / 153 variants across
+2019-2025. All seven official source trios are preserved. The shared taxonomy
+adds only the genuinely assessed supporting skill Sigma notation (2019 Q1);
+all 60 Year 1 Numerical Methods records and classifications are unchanged.
+
+The complete individually reviewed classifications, nine new primary-label
+choices, topic/subtopic counts, source discrepancies and regression evidence are
+in `exams/reports/further-y2-nm-bank-audit-2026-12-03.md` and its JSON companion.
+Five required separate-booklet graphs/tables are included in compact variants.
+The original ZIP and supplemental 2021 mark scheme are retained for approval.
+
+Explicit reproduction from verified originals:
+
+```sh
+python tools/exams/cache_further_y2_nm_sources.py --years 2019 2020 2021 2022 2023 2024
+python tools/exams/plan-further-y2-nm-bank.py
+node tools/exams/generate-further-y2-nm-bank.cjs
+node tools/exams/coverage.cjs
+node tools/exams/create-further-y2-nm-bank-samples.cjs
+```
+
+The generator checks baseline metadata, every original source hash and every
+approved pilot hash, and skips already-matching variants. Never generate PDFs
+while tests are reading them. The pilot generator intentionally refuses a
+bulk-populated index rather than deleting later questions.
+
+Read-only verification (no need to repeat completed extraction):
+
+```sh
+node --test tests/*.test.cjs
+python -B -m unittest discover -s tests -p 'test_further_*.py'
+node tests/exams-further-y2-nm-pilot.browser.cjs
+python tools/exams/verify-further-y2-nm-bank.py
+node tools/exams/report-further-y2-nm-bank.cjs
+```
+
+The historical browser-test filename now exercises the whole Y434 bank:
+six topic routes, 129 populated secondary/topic combinations, Select All and
+selection deduplication, 153 previews and all four ordered A4 export modes.
+The mixed-year review set is under `output/pdf/further-y2-nm-bank/`.
+Final publication remains a separate user-approved step.
+
+### Approved Y434 publication
+
+The complete bank, all nine new and five pilot primary-label choices, and Sigma
+notation were approved on 3 December 2026. Both temporary root uploads were
+verified against every permanent source copy and then removed as authorised.
+All 21 unique originals remain under `exams/source/`; the duplicate 2021 question
+paper is not a second indexed paper. See the publication-preflight receipt in
+`exams/reports/`. Regression tests require the permanent originals and verify
+their hashes; they do not require the redundant ZIP or supplemental root copy.
+
+`report-py-exams-bank-coverage.cjs` records all eight banks and distinguishes
+confirmed missing, cancelled and unverified sittings. The real publication
+verifier (`tests/exams-publication.live.cjs`) checks 3,116 records, 160 papers,
+9,348 PDF URLs, exact original/variant bytes for both Numerical Methods years,
+all six Y434 topic routes and all 42 populated tags, basket deduplication and
+four export modes across all eight banks. `tests/exams-publication-pdfs.py`
+checks the downloaded PDFs for A4, source-heading order, the official 2021 Y434
+answers and the unchanged official 2018 Y414 correction. These checks do not
+write to the deployed site.

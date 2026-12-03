@@ -1,0 +1,873 @@
+{
+  "completedOn": "2026-12-03",
+  "pilot": {
+    "paperCode": "Y434/01",
+    "series": "June",
+    "examYear": 2025,
+    "examDate": "2025-06-18",
+    "questions": 8,
+    "marks": 60,
+    "compactPDFs": 8,
+    "workingPDFs": 8,
+    "answerPDFs": 8
+  },
+  "sourceAudit": {
+    "inventoryFile": "exams/reports/further-y2-nm-resource-audit-2026-12-03.json",
+    "archiveFiles": 21,
+    "supplementalFiles": 1,
+    "uniqueOriginals": 21,
+    "questionPapers": 7,
+    "answerBooklets": 7,
+    "markSchemes": 7,
+    "duplicateArchiveEntries": 1,
+    "missingResources": [],
+    "unreadablePDFs": 0,
+    "officialCorrectionNoticesSupplied": 0,
+    "archiveRetained": true,
+    "supplementRetained": true
+  },
+  "classificationHierarchy": {
+    "qualifications": [
+      "Y414/01",
+      "Y434/01"
+    ],
+    "topics": {
+      "Use of technology": [
+        "Spreadsheet formulae",
+        "Absolute cell references",
+        "Spreadsheet precision",
+        "Overflow"
+      ],
+      "Errors and accuracy": [
+        "Absolute error",
+        "Relative error",
+        "Error propagation",
+        "Rounding",
+        "Chopping",
+        "Bounds",
+        "Loss of significance",
+        "Justifying accuracy",
+        "Extrapolation to the limit",
+        "Order of convergence",
+        "Order of numerical methods",
+        "Error accumulation",
+        "Average rounding error",
+        "Numerical stability"
+      ],
+      "Solution of equations": [
+        "Bisection method",
+        "False position method",
+        "Secant method",
+        "Fixed-point iteration",
+        "Newton-Raphson method",
+        "Relaxation",
+        "Convergence",
+        "Divergence",
+        "Staircase diagrams",
+        "Cobweb diagrams",
+        "Domains of functions",
+        "Method comparison"
+      ],
+      "Numerical differentiation": [
+        "Forward difference differentiation",
+        "Central difference differentiation",
+        "Linear approximation",
+        "Method comparison"
+      ],
+      "Numerical integration": [
+        "Midpoint rule",
+        "Trapezium rule",
+        "Simpson's rule",
+        "Method comparison"
+      ],
+      "Interpolation": [
+        "Lagrange interpolation",
+        "Newton's forward difference interpolation",
+        "Difference tables",
+        "Polynomial extrapolation",
+        "Model limitations",
+        "Method comparison"
+      ]
+    },
+    "supportingSkills": [
+      "Standard form",
+      "Differentiation",
+      "Simultaneous equations",
+      "Limits"
+    ],
+    "policy": "Individual assessed skills only; Method comparison requires explicit comparison. No optional-solution tags."
+  },
+  "topicCounts": [
+    {
+      "topic": "Use of technology",
+      "primary": 0,
+      "searchable": 2
+    },
+    {
+      "topic": "Errors and accuracy",
+      "primary": 1,
+      "searchable": 6
+    },
+    {
+      "topic": "Solution of equations",
+      "primary": 3,
+      "searchable": 3
+    },
+    {
+      "topic": "Numerical differentiation",
+      "primary": 1,
+      "searchable": 1
+    },
+    {
+      "topic": "Numerical integration",
+      "primary": 2,
+      "searchable": 2
+    },
+    {
+      "topic": "Interpolation",
+      "primary": 1,
+      "searchable": 1
+    }
+  ],
+  "subtopicCounts": [
+    {
+      "tag": "Bounds",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Central difference differentiation",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Chopping",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Convergence",
+      "primary": 0,
+      "secondary": 3,
+      "total": 3
+    },
+    {
+      "tag": "Difference tables",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Differentiation",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Divergence",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Error propagation",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Extrapolation to the limit",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Fixed-point iteration",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Forward difference differentiation",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Justifying accuracy",
+      "primary": 0,
+      "secondary": 5,
+      "total": 5
+    },
+    {
+      "tag": "Lagrange interpolation",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Midpoint rule",
+      "primary": 0,
+      "secondary": 2,
+      "total": 2
+    },
+    {
+      "tag": "Model limitations",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Newton-Raphson method",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Newton's forward difference interpolation",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Numerical stability",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Order of convergence",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Order of numerical methods",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Polynomial extrapolation",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Relative error",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Relaxation",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Rounding",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Secant method",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Simpson's rule",
+      "primary": 1,
+      "secondary": 0,
+      "total": 1
+    },
+    {
+      "tag": "Spreadsheet formulae",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Spreadsheet precision",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    },
+    {
+      "tag": "Trapezium rule",
+      "primary": 0,
+      "secondary": 1,
+      "total": 1
+    }
+  ],
+  "year1ActiveSubtopics": 44,
+  "pilotActiveSubtopics": 29,
+  "newSubtopics": [],
+  "classificationReview": [
+    {
+      "id": "ocr-y434-01-2025-june-q1",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "1",
+      "marks": 4,
+      "topic": "Numerical differentiation",
+      "topics": [
+        "Numerical differentiation"
+      ],
+      "subtopic": "Central difference differentiation",
+      "subtopics": [
+        "Central difference differentiation",
+        "Forward difference differentiation"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/ocr-y434-01-2025-june-q1.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/working-space/ocr-y434-01-2025-june-q1.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-differentiation/ocr-y434-01-2025-june-q1.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        2
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        12
+      ],
+      "mathematicalContent": "Calculate forward- and central-difference estimates of f′(2) from three supplied function values; both methods carry two marks."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q2",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "2",
+      "marks": 6,
+      "topic": "Errors and accuracy",
+      "topics": [
+        "Errors and accuracy"
+      ],
+      "subtopic": "Bounds",
+      "subtopics": [
+        "Bounds",
+        "Relative error",
+        "Rounding",
+        "Chopping",
+        "Error propagation",
+        "Numerical stability"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/ocr-y434-01-2025-june-q2.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/working-space/ocr-y434-01-2025-june-q2.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/errors-and-accuracy/ocr-y434-01-2025-june-q2.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        2,
+        3
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        13
+      ],
+      "mathematicalContent": "Relative error after rounding/chopping; bound 200/(p−2q); explain the sensitivity caused by a nearly zero denominator."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q3",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "3",
+      "marks": 5,
+      "topic": "Numerical integration",
+      "topics": [
+        "Numerical integration",
+        "Errors and accuracy"
+      ],
+      "subtopic": "Simpson's rule",
+      "subtopics": [
+        "Simpson's rule",
+        "Midpoint rule",
+        "Trapezium rule",
+        "Justifying accuracy"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q3.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/working-space/ocr-y434-01-2025-june-q3.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q3.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        2
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        4
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        14
+      ],
+      "mathematicalContent": "Complete midpoint, trapezium and Simpson estimates for the integral of √(1+x³), then justify the precision of the final integral estimate."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q4",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "4",
+      "marks": 7,
+      "topic": "Solution of equations",
+      "topics": [
+        "Solution of equations",
+        "Errors and accuracy"
+      ],
+      "subtopic": "Newton-Raphson method",
+      "subtopics": [
+        "Newton-Raphson method",
+        "Differentiation",
+        "Convergence",
+        "Justifying accuracy"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q4.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q4.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q4.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        3
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        5,
+        6
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        15
+      ],
+      "mathematicalContent": "Draw the Newton-Raphson tangent construction for tanh(x)−x²+4; differentiate to form the iteration; calculate and justify the root to seven decimal places."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q5",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "5",
+      "marks": 10,
+      "topic": "Solution of equations",
+      "topics": [
+        "Solution of equations",
+        "Use of technology",
+        "Errors and accuracy"
+      ],
+      "subtopic": "Secant method",
+      "subtopics": [
+        "Secant method",
+        "Spreadsheet formulae",
+        "Convergence",
+        "Order of convergence",
+        "Justifying accuracy"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q5.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q5.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q5.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        6,
+        7
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        16,
+        17
+      ],
+      "mathematicalContent": "Use a secant-method spreadsheet for sinh(x)−3x+1, write a cell formula, justify root accuracy, discuss a changed initial value and infer order from two ratio columns."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q6",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "6",
+      "marks": 7,
+      "topic": "Numerical integration",
+      "topics": [
+        "Numerical integration",
+        "Errors and accuracy"
+      ],
+      "subtopic": "Extrapolation to the limit",
+      "subtopics": [
+        "Extrapolation to the limit",
+        "Midpoint rule",
+        "Order of numerical methods",
+        "Justifying accuracy"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q6.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/numerical-integration/working-space/ocr-y434-01-2025-june-q6.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/numerical-integration/ocr-y434-01-2025-june-q6.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        5
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        7,
+        8
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        18
+      ],
+      "mathematicalContent": "Infer midpoint-rule order for the integral of √(sin x), extrapolate its estimates to the limit and justify the quoted precision."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q7",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "7",
+      "marks": 11,
+      "topic": "Solution of equations",
+      "topics": [
+        "Solution of equations",
+        "Use of technology",
+        "Errors and accuracy"
+      ],
+      "subtopic": "Relaxation",
+      "subtopics": [
+        "Relaxation",
+        "Fixed-point iteration",
+        "Convergence",
+        "Divergence",
+        "Spreadsheet precision",
+        "Justifying accuracy"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q7.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/solution-of-equations/working-space/ocr-y434-01-2025-june-q7.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/solution-of-equations/ocr-y434-01-2025-june-q7.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        8,
+        9
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        19,
+        20
+      ],
+      "mathematicalContent": "Analyse derivative-based convergence/divergence; apply relaxed fixed-point iterations to two roots; explain stored versus displayed spreadsheet precision."
+    },
+    {
+      "id": "ocr-y434-01-2025-june-q8",
+      "qualification": "A-Level Further Maths",
+      "yearGroup": "Year 2",
+      "component": "Numerical Methods",
+      "examBoard": "OCR",
+      "qualificationName": "A Level Further Mathematics B (MEI)",
+      "paper": "P1",
+      "paperNumber": 1,
+      "paperCode": "Y434/01",
+      "paperName": "Numerical Methods",
+      "examYear": 2025,
+      "series": "June",
+      "examDate": "2025-06-18",
+      "question": "8",
+      "marks": 10,
+      "topic": "Interpolation",
+      "topics": [
+        "Interpolation"
+      ],
+      "subtopic": "Newton's forward difference interpolation",
+      "subtopics": [
+        "Newton's forward difference interpolation",
+        "Lagrange interpolation",
+        "Difference tables",
+        "Polynomial extrapolation",
+        "Model limitations"
+      ],
+      "questionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/interpolation/ocr-y434-01-2025-june-q8.pdf",
+      "workingQuestionFile": "exams/questions/a-level-further-maths/year-2/numerical-methods/interpolation/working-space/ocr-y434-01-2025-june-q8.pdf",
+      "answerFile": "exams/answers/a-level-further-maths/year-2/numerical-methods/interpolation/ocr-y434-01-2025-june-q8.pdf",
+      "sourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "sourcePages": [
+        8,
+        9
+      ],
+      "answerBookletFile": "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "answerBookletPages": [
+        10,
+        11
+      ],
+      "answerSourceFile": "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "answerSourcePages": [
+        21,
+        22
+      ],
+      "mathematicalContent": "Fit an athlete-time model by Lagrange interpolation; refine using Newton forward differences; assess fit, extrapolate and explain limitations."
+    }
+  ],
+  "classificationJudgements": [
+    {
+      "question": 1,
+      "primary": "Numerical differentiation → Central difference differentiation",
+      "alternative": "Numerical differentiation → Forward difference differentiation",
+      "reason": "The two explicitly required methods have equal marks. The final central-difference task is primary by convention; the forward method remains equally searchable as a secondary tag.",
+      "marks": 4,
+      "content": "Calculate forward- and central-difference estimates of f′(2) from three supplied function values; both methods carry two marks.",
+      "secondaryTags": [
+        "Forward difference differentiation"
+      ]
+    },
+    {
+      "question": 2,
+      "primary": "Errors and accuracy → Bounds",
+      "alternative": "Errors and accuracy → Error propagation / Relative error",
+      "reason": "Three marks assess the interval of the derived expression, compared with two for relative errors and one for explaining sensitivity. Those other assessed skills remain secondary.",
+      "marks": 6,
+      "content": "Relative error after rounding/chopping; bound 200/(p−2q); explain the sensitivity caused by a nearly zero denominator.",
+      "secondaryTags": [
+        "Relative error",
+        "Rounding",
+        "Chopping",
+        "Error propagation",
+        "Numerical stability"
+      ]
+    },
+    {
+      "question": 3,
+      "primary": "Numerical integration → Simpson's rule",
+      "alternative": "Numerical integration → Trapezium rule / Midpoint rule",
+      "reason": "All three methods are explicitly used. The final best estimate and accuracy justification use the Simpson estimates; the other two methods remain individual searchable tags.",
+      "marks": 5,
+      "content": "Complete midpoint, trapezium and Simpson estimates for the integral of √(1+x³), then justify the precision of the final integral estimate.",
+      "secondaryTags": [
+        "Midpoint rule",
+        "Trapezium rule",
+        "Justifying accuracy"
+      ]
+    },
+    {
+      "question": 6,
+      "primary": "Numerical integration → Extrapolation to the limit",
+      "alternative": "Numerical integration → Midpoint rule",
+      "reason": "Five of seven marks assess extrapolation and justified accuracy rather than constructing midpoint sums. Midpoint rule and order of numerical methods remain secondary; Errors and accuracy is an additional topic route.",
+      "marks": 7,
+      "content": "Infer midpoint-rule order for the integral of √(sin x), extrapolate its estimates to the limit and justify the quoted precision.",
+      "secondaryTags": [
+        "Midpoint rule",
+        "Order of numerical methods",
+        "Justifying accuracy"
+      ]
+    },
+    {
+      "question": 8,
+      "primary": "Interpolation → Newton's forward difference interpolation",
+      "alternative": "Interpolation → Lagrange interpolation / Model limitations",
+      "reason": "The refined Newton model supplies part (c) and the final prediction/limitations. Lagrange is explicitly required earlier and retained, together with difference-table, extrapolation and model-limitation tags.",
+      "marks": 10,
+      "content": "Fit an athlete-time model by Lagrange interpolation; refine using Newton forward differences; assess fit, extrapolate and explain limitations.",
+      "secondaryTags": [
+        "Lagrange interpolation",
+        "Difference tables",
+        "Polynomial extrapolation",
+        "Model limitations"
+      ]
+    }
+  ],
+  "officialDiscrepancies": [
+    {
+      "question": "1",
+      "part": "b",
+      "source": "markScheme",
+      "page": 12,
+      "description": "Guidance prints -0.03028/0.2, but the printed data give -0.03208/0.2. The answer-column expression and final -0.1604 are correct. Original official guidance is preserved without unofficial correction."
+    },
+    {
+      "question": "5",
+      "part": "c",
+      "source": "markScheme",
+      "page": 16,
+      "description": "Alternative-method numerator prints 2.262752 rather than table value 2.627252, and alternative answer 2.62726340 does not agree to 6 dp with 2.627264. The main sign-change method and first alternative value 2.6272639(9067) are consistent. All official text is preserved unchanged."
+    }
+  ],
+  "integrity": {
+    "localQuestions": 3073,
+    "localPapers": 154,
+    "uniqueVariantReferences": 9219,
+    "preservedQuestions": 3065,
+    "preservedVariantReferences": 9195,
+    "preservedExamPDFs": 9581,
+    "missingFiles": 0,
+    "duplicateIds": 0,
+    "duplicateQuestionIdentities": 0,
+    "duplicateVariantReferences": 0,
+    "priorRecordsExactlyEqual": true,
+    "priorPDFsByteIdentical": true,
+    "separateProvenance": true,
+    "sourcePageBoundsValid": true
+  },
+  "tests": {
+    "javascriptChecks": 175,
+    "initialPassed": 174,
+    "initialFailed": 1,
+    "fixtureIssue": "An existing hypothetical future import used the now-imported 2025 sitting with a different series spelling. Changed only that fixture to the still-unimported June 2024 sitting.",
+    "focusedProvenanceRecheck": {
+      "passed": 7,
+      "failed": 0
+    },
+    "outstandingFailures": 0,
+    "pythonPilotPassed": 6,
+    "pythonYear1RegressionPassed": 12,
+    "supplementHashTestPassed": 1,
+    "browserSuitesPassed": 4,
+    "pilotTopicRoutes": 6,
+    "pilotTopicSubtopicCombinations": 55,
+    "pilotExportCombinations": 4,
+    "pilotPreviewPaths": 24
+  },
+  "samples": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Compact.pdf",
+      "pages": 9,
+      "sha256": "8a792da2d516803f9757ecab1875a9d28cfda89b480bf3c336c0a841cc3ecd44",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Working-Space.pdf",
+      "pages": 21,
+      "sha256": "fe15ec73820386a0d0eaff6cd4dab56de7afa11b291a36e4da019656cb8a4a1f",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Answers.pdf",
+      "pages": 6,
+      "sha256": "ca18df054749feea9b7094e450b392a655967bb00166f38ab752a9943190242c",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    }
+  ],
+  "visualReview": {
+    "renderedPages": 58,
+    "files": 19,
+    "completed": true,
+    "scope": "All 36 review-booklet pages and all 22 compact/official-answer asset pages; working response regions included in the complete working-space sample."
+  },
+  "remainingPapersProcessed": 0,
+  "committed": false,
+  "pushed": false,
+  "deployed": false
+}

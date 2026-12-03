@@ -1,0 +1,61 @@
+{
+  "reviewedOn": "2026-12-03",
+  "passed": true,
+  "regenerated": false,
+  "samples": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Compact.pdf",
+      "pages": 9,
+      "sha256": "8a792da2d516803f9757ecab1875a9d28cfda89b480bf3c336c0a841cc3ecd44",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Working-Space.pdf",
+      "pages": 21,
+      "sha256": "fe15ec73820386a0d0eaff6cd4dab56de7afa11b291a36e4da019656cb8a4a1f",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Pilot-Answers.pdf",
+      "pages": 6,
+      "sha256": "ca18df054749feea9b7094e450b392a655967bb00166f38ab752a9943190242c",
+      "a4": true,
+      "questionOrder": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceHeadings": true
+    }
+  ]
+}

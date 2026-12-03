@@ -1,0 +1,364 @@
+{
+  "reviewedOn": "2026-12-03",
+  "banks": [
+    {
+      "name": "GCSE Higher",
+      "boards": [
+        "Pearson Edexcel"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "June",
+        "November"
+      ],
+      "papers": 45,
+      "questions": 997,
+      "compact": 997,
+      "working": 997,
+      "answers": 997,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "GCSE Foundation",
+      "boards": [
+        "Pearson Edexcel"
+      ],
+      "years": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "June",
+        "November"
+      ],
+      "papers": 45,
+      "questions": 1260,
+      "compact": 1260,
+      "working": 1260,
+      "answers": 1260,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "A-Level Maths Year 1",
+      "boards": [
+        "OCR MEI"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "Autumn",
+        "June",
+        "November"
+      ],
+      "papers": 16,
+      "questions": 197,
+      "compact": 197,
+      "working": 197,
+      "answers": 197,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "A-Level Maths Year 2",
+      "boards": [
+        "OCR MEI"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "Autumn",
+        "June",
+        "November"
+      ],
+      "papers": 24,
+      "questions": 363,
+      "compact": 363,
+      "working": 363,
+      "answers": 363,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "Further Maths Year 1 Core Pure",
+      "boards": [
+        "OCR"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "May 2018",
+        "May 2019",
+        "May 2022",
+        "May 2023",
+        "May 2024",
+        "May 2025",
+        "October 2020",
+        "October 2021"
+      ],
+      "papers": 8,
+      "questions": 72,
+      "compact": 72,
+      "working": 72,
+      "answers": 72,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "Further Maths Year 2 Core Pure",
+      "boards": [
+        "OCR"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "Autumn",
+        "June",
+        "November"
+      ],
+      "papers": 7,
+      "questions": 116,
+      "compact": 116,
+      "working": 116,
+      "answers": 116,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "Further Maths Year 1 Numerical Methods",
+      "boards": [
+        "OCR"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "Autumn",
+        "June",
+        "November"
+      ],
+      "papers": 8,
+      "questions": 60,
+      "compact": 60,
+      "working": 60,
+      "answers": 60,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    },
+    {
+      "name": "Further Maths Year 2 Numerical Methods",
+      "boards": [
+        "OCR"
+      ],
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "series": [
+        "Autumn",
+        "June",
+        "November"
+      ],
+      "papers": 7,
+      "questions": 51,
+      "compact": 51,
+      "working": 51,
+      "answers": 51,
+      "missingOrInvalidReferences": 0,
+      "incompleteClassifications": 0
+    }
+  ],
+  "totals": {
+    "questions": 3116,
+    "variantReferences": 9348,
+    "uniqueFiles": 9755,
+    "papers": 160,
+    "compact": 3116,
+    "working": 3116,
+    "answers": 3116,
+    "missingOrInvalidReferences": 0
+  },
+  "coverageStatus": {
+    "imported": 160,
+    "cancelled": 30,
+    "unverified": 27
+  },
+  "remainingResourceGaps": {
+    "confirmedMissing": [],
+    "unverified": [
+      {
+        "id": "A-Level Further Maths|Year 1|OCR|Y410/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Further Maths|Year 1|OCR|Y414/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Further Maths|Year 2|OCR|Y420/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Further Maths|Year 2|OCR|Y434/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Maths|Year 1|OCR MEI|H630/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Maths|Year 1|OCR MEI|H630/02|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Maths|Year 2|OCR MEI|H640/01|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Maths|Year 2|OCR MEI|H640/02|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "A-Level Maths|Year 2|OCR MEI|H640/03|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/1F|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/2F|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Foundation|Pearson Edexcel|1MA1/3F|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/1H|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/2H|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2025|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2026|autumn",
+        "reason": "November sitting not stored locally. Public release/access has not been established; this is not a broken imported record."
+      },
+      {
+        "id": "GCSE Maths|Higher|Pearson Edexcel|1MA1/3H|2026|summer",
+        "reason": "Not stored locally. Availability/access for a suitable released official source set has not been established."
+      }
+    ],
+    "cancelledCount": 30
+  },
+  "publication": {
+    "status": "Local integrity verified; live publication proof is recorded separately after deployment."
+  }
+}

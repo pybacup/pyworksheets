@@ -1,0 +1,34 @@
+{
+  "reviewedOn": "2026-12-03",
+  "passed": true,
+  "variantPDFsRendered": 153,
+  "variantPagesRendered": 264,
+  "originalSourceHashesValid": 21,
+  "archiveRetained": true,
+  "samples": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Compact.pdf",
+      "pages": 11,
+      "sha256": "55833eb5fb16ab470427f3d294e1a644d035625c1e525c80c4d19c852b47b558",
+      "a4": true,
+      "sourceOrderCorrect": true
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Working-Space.pdf",
+      "pages": 25,
+      "sha256": "8d1ad2cf35d78e853706a5d16059d81f48940c1436db1c7c0f1153b27d8bdba2",
+      "a4": true,
+      "sourceOrderCorrect": true
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Answers.pdf",
+      "pages": 8,
+      "sha256": "64207e8aae4aade88a68feb5ba95cfdc9d15a8b9d1d76f9cc38a04983b82e931",
+      "a4": true,
+      "sourceOrderCorrect": true
+    }
+  ]
+}

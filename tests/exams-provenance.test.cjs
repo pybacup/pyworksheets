@@ -4,7 +4,7 @@ const all=P.read('exams/data/exam-index.json'),mapping=P.mappings(),sha=b=>crypt
 const taxonomy=require('../tools/exams/normalise-further-pure-taxonomy.cjs');
 const y420=P.read('tools/exams/further-y2-june-2025-y420-01-plan.json'),y420ids=new Set([...y420.questions,...P.read('tools/exams/further-y2-bank-plan.json').papers.flatMap(p=>p.questions)].map(q=>q.record.id));
 test('all questions have reviewed provenance; original 2889 records and their 8667 variant paths remain intact',()=>{
- const result=P.validate(all,{expected:mapping.expected});assert.equal(result.questions,2889+y420ids.size+60);assert.equal(result.variantReferences,8667+3*y420ids.size+180);assert.equal(result.uniqueFiles,9007+3*y420ids.size+21+205);
+ const result=P.validate(all,{expected:mapping.expected});assert.equal(result.questions,2889+y420ids.size+60+51);assert.equal(result.variantReferences,8667+3*y420ids.size+180+153);assert.equal(result.uniqueFiles,9007+3*y420ids.size+21+205+174);
  const protectedRecords=require('./helpers/exam-history.cjs').beforeNumericalPilot(all).filter(q=>!y420ids.has(q.id)).map(taxonomy.before).map(q=>Object.fromEntries(Object.entries(q).filter(([k])=>!['sourcePages','answerSourceFile','answerSourcePages'].includes(k))));
  assert.equal(sha(JSON.stringify(protectedRecords)),'7e95d695d313b4d1adb0a037caffc0215f9902d3efb06bc6de4e39d8262d3ff9');
  assert.equal(all.filter(q=>q.tier==='Higher').length,997);assert.equal(all.filter(q=>q.tier==='Foundation').length,1260);
@@ -35,15 +35,15 @@ test('checks reject missing, duplicated, wrong-document and apparently in-range 
  const mixed=structuredClone(all);mixed.find(q=>q.id==='ocr-mei-h630-02-2018-june-q2').sourcePages=[2,3];assert.throws(()=>P.validate(mixed,{expected:mapping.expected}),/sourcePages/);
 });
 test('coverage separates imported, confirmed missing, cancelled and unverified sittings',()=>{
- const register=P.read('exams/data/coverage-register.json');assert.deepEqual(coverage.validate(register,all),{missing:7,cancelled:30,unverified:27,imported:153});
+ const register=P.read('exams/data/coverage-register.json');assert.deepEqual(coverage.validate(register,all),{cancelled:30,unverified:27,imported:160});
  assert.equal(fs.readFileSync(path.join(P.root,'exams/coverage-register.md'),'utf8'),coverage.markdown(register));
- assert.equal(register.sittings.filter(r=>r.status==='imported').reduce((n,r)=>n+r.questionCount,0),2889+y420ids.size+60);
+ assert.equal(register.sittings.filter(r=>r.status==='imported').reduce((n,r)=>n+r.questionCount,0),2889+y420ids.size+60+51);
  const nov2025=register.sittings.filter(r=>r.qualification==='GCSE Maths'&&r.examYear===2025&&r.session==='autumn');assert.equal(nov2025.length,6);assert(nov2025.every(r=>r.status==='unverified'));
  assert(register.sittings.filter(r=>r.status==='cancelled').every(r=>[2020,2021].includes(r.examYear)&&r.session==='summer'));
  const stale=structuredClone(register);stale.sittings[0].status=stale.sittings[0].status==='imported'?'missing':'imported';assert.throws(()=>coverage.validate(stale,all));
  // Future approved imports supersede missing/unverified status rather than colliding.
- const future={...all.find(q=>q.id==='ocr-y410-01-2025-q1'),id:'future-y434-q1',yearGroup:'Year 2',component:'Numerical Methods',paperCode:'Y434/01'};
- const next=coverage.create([...all,future]);assert.equal(next.sittings.find(r=>r.paperCode==='Y434/01'&&r.examYear===2025).status,'imported');assert.equal(next.sittings.filter(r=>r.status==='missing').length,6);
+ const future={...all.find(q=>q.id==='ocr-y410-01-2025-q1'),id:'future-y434-q1',yearGroup:'Year 2',component:'Numerical Methods',paperCode:'Y434/01',examYear:2026,series:'June'};
+ const next=coverage.create([...all,future]);assert.equal(next.sittings.find(r=>r.paperCode==='Y434/01'&&r.examYear===2026).status,'imported');assert.equal(next.sittings.filter(r=>r.status==='missing').length,0);assert.equal(next.sittings.filter(r=>r.status==='unverified').length,26);
 });
 test('the documented OCR source discrepancies remain preserved',()=>{
  assert.equal(all.find(q=>q.id==='ocr-mei-h630-02-2024-june-q9').marks,6);

@@ -11,7 +11,7 @@ Current PY Exams banks plus configured Further Maths Pure and Numerical Methods 
 | A-Level Further Maths / OCR / Year 1 / Y410/01 | 8 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 1 / Y414/01 | 8 | 0 | 2 | 1 |
 | A-Level Further Maths / OCR / Year 2 / Y420/01 | 7 | 0 | 2 | 1 |
-| A-Level Further Maths / OCR / Year 2 / Y434/01 | 0 | 7 | 2 | 1 |
+| A-Level Further Maths / OCR / Year 2 / Y434/01 | 7 | 0 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 1 / H630/01 | 8 | 0 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 1 / H630/02 | 8 | 0 | 2 | 1 |
 | A-Level Maths / OCR MEI / Year 2 / H640/01 | 8 | 0 | 2 | 1 |

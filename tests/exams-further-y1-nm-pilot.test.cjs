@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),V=require('../tools/exams/provenance.cjs'),coverage=require('../tools/exams/coverage.cjs'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
-const all=require('../exams/data/exam-index.json'),plan=require('../tools/exams/further-y1-nm-june-2025-plan.json'),samples=require('../tools/exams/create-further-y1-nm-samples.cjs');
+const H=require('./helpers/exam-history.cjs'),all=H.beforeYear2NumericalPilot(require('../exams/data/exam-index.json')),plan=require('../tools/exams/further-y1-nm-june-2025-plan.json'),samples=require('../tools/exams/create-further-y1-nm-samples.cjs');
 const root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),ids=new Set(plan.questions.map(q=>q.record.id)),bank=all.filter(q=>ids.has(q.id));
 test('one complete 9-question / 60-mark pilot; every existing record is exactly preserved',()=>{
  assert.equal(bank.length,9);assert.equal(all.length,3065);assert.deepEqual(bank.map(q=>+q.question),[1,2,3,4,5,6,7,8,9]);assert.deepEqual(bank.map(q=>q.marks),[5,4,5,8,7,6,10,7,8]);assert.equal(bank.reduce((n,q)=>n+q.marks,0),60);
@@ -15,9 +15,9 @@ test('27 readable, unique variants and all 25 supplied source originals retain t
 });
 test('global provenance and coverage validate with separately mapped paper/booklet/answers',async()=>{
  const m=V.mappings(),counts=await V.sourcePageCounts(bank);for(const q of bank)for(const [key,value]of Object.entries(m.expected.get(q.id).fields))assert.deepEqual(q[key],value);
- const result=V.validate(all);assert.equal(result.questions,3065);assert.equal(result.variantReferences,9195);
+ const result=V.validate(all,{expected:H.expectedFor(all)});assert.equal(result.questions,3065);assert.equal(result.variantReferences,9195);
  for(const q of bank)for(const [pages,file]of [['sourcePages','sourceFile'],['answerBookletPages','answerBookletFile'],['answerSourcePages','answerSourceFile']])for(const p of q[pages])assert(p>=1&&p<=counts.get(q[file]));
- assert.deepEqual(coverage.validate(require('../exams/data/coverage-register.json'),all),{missing:7,cancelled:30,unverified:27,imported:153});
+ assert.deepEqual(coverage.validate(require('../exams/data/coverage-register.json'),require('../exams/data/exam-index.json')),{cancelled:30,unverified:27,imported:160});
  assert.deepEqual(bank.find(q=>q.question==='6').sourcePages,[6]);assert.deepEqual(bank.find(q=>q.question==='6').answerBookletPages,[6,7]);assert.deepEqual(bank.find(q=>q.question==='5').answerSourcePages,[16,17]);assert.deepEqual(bank.find(q=>q.question==='9').answerSourcePages,[23,24]);
 });
 test('every primary and secondary route filters and Select All preserves unique selections',()=>{

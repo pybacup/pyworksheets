@@ -1,0 +1,30 @@
+{
+  "selected": [
+    "ocr-y434-01-2019-june-q1",
+    "ocr-y434-01-2020-november-q3",
+    "ocr-y434-01-2021-autumn-q6",
+    "ocr-y434-01-2022-june-q7",
+    "ocr-y434-01-2023-june-q3",
+    "ocr-y434-01-2024-june-q6",
+    "ocr-y434-01-2024-june-q7",
+    "ocr-y434-01-2025-june-q7"
+  ],
+  "marks": 80,
+  "outputs": [
+    {
+      "mode": "Compact",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Compact.pdf",
+      "pages": 11
+    },
+    {
+      "mode": "Working-Space",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Working-Space.pdf",
+      "pages": 25
+    },
+    {
+      "mode": "Answers",
+      "file": "PY-Maths-Year-2-Numerical-Methods-Answers.pdf",
+      "pages": 8
+    }
+  ]
+}

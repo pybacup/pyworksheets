@@ -11,13 +11,20 @@ function imported(actual,record){
  for(const[k,v]of Object.entries(expected.fields))assert.deepEqual(actual[k],v,record.id+' reviewed provenance '+k);
  preserved(require('../../exams/data/exam-index.json'));
 }
-// Historical import assertions retain their exact bank snapshot. The only excluded
-// additions are the 60 approved Numerical Methods records, which must equal their manifest.
+// Historical import assertions retain their exact bank snapshot. Excluded additions
+// are the 60 Y414 and 51 Y434 records, each checked against its exact manifest.
 function beforeNumericalPilot(entries){
+ entries=beforeYear2NumericalPilot(entries);
  const items=[...require('../../tools/exams/further-y1-nm-june-2025-plan.json').questions,...require('../../tools/exams/further-y1-nm-bank-plan.json').papers.flatMap(p=>p.questions)];
  assert.equal(items.length,60);const ids=new Set(items.map(q=>q.record.id));
  for(const q of items)assert.deepEqual(entries.find(r=>r.id===q.record.id),q.record);
  return entries.filter(q=>!ids.has(q.id));
 }
 function expectedFor(entries){const ids=new Set(entries.map(q=>q.id));return new Map([...require('../../tools/exams/provenance.cjs').mappings().expected].filter(([id])=>ids.has(id)));}
-module.exports={preserved,imported,beforeNumericalPilot,expectedFor};
+function beforeYear2NumericalPilot(entries){
+ const items=[...require('../../tools/exams/further-y2-nm-june-2025-plan.json').questions,...require('../../tools/exams/further-y2-nm-bank-plan.json').papers.flatMap(p=>p.questions)];
+ assert.equal(items.length,51);const ids=new Set(items.map(q=>q.record.id));
+ for(const q of items)assert.deepEqual(entries.find(r=>r.id===q.record.id),q.record);
+ return entries.filter(q=>!ids.has(q.id));
+}
+module.exports={preserved,imported,beforeNumericalPilot,beforeYear2NumericalPilot,expectedFor};

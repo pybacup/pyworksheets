@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
 const C=require('../assets/exams/core.js'),P=require('../assets/exams/practice.js'),V=require('../tools/exams/provenance.cjs'),lib=require('../assets/vendor/pdf-lib/pdf-lib.min.js');
-const all=require('../exams/data/exam-index.json'),bank=all.filter(q=>q.paperCode==='Y414/01'),plans=[...require('../tools/exams/further-y1-nm-bank-plan.json').papers,require('../tools/exams/further-y1-nm-june-2025-plan.json')],samples=require('../tools/exams/create-further-y1-nm-bank-samples.cjs');
+const H=require('./helpers/exam-history.cjs'),all=H.beforeYear2NumericalPilot(require('../exams/data/exam-index.json')),bank=all.filter(q=>q.paperCode==='Y414/01'),plans=[...require('../tools/exams/further-y1-nm-bank-plan.json').papers,require('../tools/exams/further-y1-nm-june-2025-plan.json')],samples=require('../tools/exams/create-further-y1-nm-bank-samples.cjs');
 const root=path.resolve(__dirname,'..'),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 test('complete eight-paper bank, 480 marks, 60 questions; all 3005 prior records exactly unchanged',()=>{
  assert.equal(bank.length,60);assert.equal(all.length,3065);assert.equal(new Set(all.map(q=>q.id)).size,3065);
@@ -11,7 +11,7 @@ test('complete eight-paper bank, 480 marks, 60 questions; all 3005 prior records
 test('all 180 variants and 25 original source PDFs retain verified hashes and separate provenance',async()=>{
  const files=new Set();for(const p of plans)for(const q of p.questions)for(const[mode,field]of [['compact','questionFile'],['working','workingQuestionFile'],['answers','answerFile']]){assert(!files.has(q.record[field]));files.add(q.record[field]);const b=fs.readFileSync(path.join(root,q.record[field]));assert.equal(sha(b),q[mode+'SHA256']);assert.equal((await lib.PDFDocument.load(b)).getPageCount(),q[mode+'PageCount']);}assert.equal(files.size,180);
  const inventory=require('../exams/reports/further-y1-nm-resource-audit-2026-12-01.json');for(const r of inventory.resources)assert.equal(sha(fs.readFileSync(path.join(root,r.file))),r.sha256);if(fs.existsSync(path.join(root,inventory.archive)))assert.equal(sha(fs.readFileSync(path.join(root,inventory.archive))),inventory.archiveSHA256);
- const result=V.validate(all);V.validate(bank,{pageCounts:await V.sourcePageCounts(bank),expected:new Map([...V.mappings().expected].filter(([id])=>bank.some(q=>q.id===id)))});assert.equal(result.questions,3065);assert.equal(result.variantReferences,9195);
+ const result=V.validate(all,{expected:H.expectedFor(all)});V.validate(bank,{pageCounts:await V.sourcePageCounts(bank),expected:new Map([...V.mappings().expected].filter(([id])=>bank.some(q=>q.id===id)))});assert.equal(result.questions,3065);assert.equal(result.variantReferences,9195);
 });
 test('all six topics and every individual skill route filter without duplicate selections',()=>{
  const f={qualification:'A-Level Further Maths',yearGroup:'Year 1',component:'Numerical Methods'};assert.equal(C.filter(all,f).length,60);const topics=C.unique(bank.flatMap(C.topics));assert.equal(topics.length,6);
