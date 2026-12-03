@@ -4,3 +4,7 @@
 
 # Local exam review caches, renders and browser verification downloads.
 /tmp/
+
+# Generated v1.1 acceptance/review downloads and screenshots stay local.
+/output/pdf/pyexams-v1.1-review/
+/output/pyexams-v1.1-review/
