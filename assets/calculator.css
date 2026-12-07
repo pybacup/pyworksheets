@@ -1,0 +1,81 @@
+/* Prototype casing, keys and LCD, isolated from the surrounding PY Maths page. */
+.calculator-page{min-height:100dvh}
+.calculator-stage{display:grid;place-items:center;width:100%;flex:1;padding:16px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.calc{width:min(100%,460px);font-family:system-ui,sans-serif;color:#fff;background:linear-gradient(145deg,#353638,#202123);border:2px solid #4d4e50;border-radius:25px 25px 44px 44px;padding:20px 19px 26px;box-shadow:0 12px 30px #0003}
+.calc header{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.calc header b{font-size:23px;letter-spacing:.5px}.calc header span{font-size:11px;letter-spacing:2px;color:#ccc;white-space:nowrap}
+.calc .screen{background:#d5e1d3;color:#17251e;border:8px solid #111;border-radius:9px;height:154px;padding:10px 12px;box-shadow:inset 0 0 7px #0003;display:grid;grid-template-rows:14px minmax(0,1fr) 64px}
+.calc .status{font-size:11px;line-height:1.2;display:flex;justify-content:space-between;letter-spacing:1px}
+.calc .expr{font-family:Cambria,Georgia,serif;font-size:clamp(21px,5vw,29px);line-height:1.2;padding-top:4px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap;overscroll-behavior:contain}
+.calc .result{text-align:right;font-family:Cambria,Georgia,serif;font-size:30px;line-height:1.2;overflow:auto;overflow-wrap:anywhere;overscroll-behavior:contain}
+.calc-brand{text-align:right;letter-spacing:3px;font-size:12px;color:#bbb;margin:7px 2px 12px}
+.calc .grid{display:grid;gap:10px;align-items:end}.calc .nav,.calc .science{grid-template-columns:repeat(6,minmax(0,1fr));margin-bottom:13px}
+.calc .numbers{grid-template-columns:repeat(5,minmax(0,1fr));gap:13px 11px}
+.calc .key{min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px}
+.calc .hint{height:13px;color:#84b7f4;font-size:10px;font-weight:600;white-space:nowrap}
+.calc button{font:inherit;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;width:100%;min-height:44px;aspect-ratio:1.12;border-radius:50%;background:linear-gradient(#f1f2f1,#c9cbcb);color:#252729;font-size:clamp(18px,5vw,29px);box-shadow:0 3px 0 #777,0 4px 6px #0005;display:flex;align-items:center;justify-content:center}
+.calc button:active{transform:translateY(2px);box-shadow:0 1px 0 #777}
+.calc button:focus-visible{outline:3px solid #e4b963;outline-offset:3px}
+.calc .nav button{background:linear-gradient(#515256,#292a2d);color:#eee;font-size:18px;box-shadow:0 3px 0 #111}
+.calc .nav .shift{background:#2365bb}
+.calc .science button{font-size:clamp(13px,3.8vw,20px)}.calc .numbers button.small{font-size:clamp(11px,3.5vw,15px)}
+.calc button[disabled]{opacity:.45;cursor:default;box-shadow:none}
+.calc .foot{font-size:11px;color:#bbb;text-align:center;margin-top:18px;line-height:1.5}
+.calc .navlabel{font-size:9px;color:#ddd;letter-spacing:.4px}
+.calc .frac{display:inline-flex;flex-direction:column;text-align:center;vertical-align:middle;line-height:1.05;font-size:.88em}
+.calc .frac span:first-child{border-bottom:1px solid currentColor;padding:0 5px 3px}.calc .frac span:last-child{padding-top:3px}
+.calculator-menu{margin-left:auto}.calculator-menu>summary{display:none}
+.calculator-page-footer{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.calculator-page-footer a{display:flex;align-items:center;min-height:36px;color:#115e59;text-underline-offset:4px;white-space:nowrap}
+@media(min-width:701px) and (orientation:portrait) and (max-height:1100px){
+ .calc{padding:14px 16px 18px}.calc header{margin-bottom:10px}
+ .calc .screen{height:126px;border-width:6px;padding:8px 10px;grid-template-rows:12px minmax(0,1fr) 52px}
+ .calc .expr{font-size:24px;padding-top:0}.calc .result{font-size:26px}.calc .frac{font-size:.82em}
+ .calc-brand{margin:5px 2px 8px}.calc .key{gap:2px}.calc .hint{height:10px}.calc .grid{gap:6px}
+ .calc .nav,.calc .science{margin-bottom:10px}.calc .nav button,.calc .science button:disabled{height:36px;min-height:36px;aspect-ratio:auto}
+ .calc .science button:not(:disabled){height:44px;aspect-ratio:auto}.calc .numbers{gap:8px}.calc .numbers button{height:52px;aspect-ratio:auto}.calc .foot{margin-top:10px}
+}
+@media(min-width:750px) and (orientation:landscape){
+ .calc{width:min(100%,780px);display:grid;grid-template-columns:1fr 1fr;gap:0 22px;align-content:start}
+ .calc header,.calc-brand,.calc .foot{grid-column:1/-1}.calc .screen{grid-column:1/-1}
+ .calc .nav,.calc .science{grid-column:1}.calc .numbers{grid-column:2;grid-row:4/6}
+ .calc .numbers button{aspect-ratio:1.4;min-height:48px}.calc .nav button,.calc .science button{aspect-ratio:1.5}
+}
+@media(max-width:700px){
+ .calculator-page .site-header{min-height:60px;padding:8px 16px;gap:10px;flex-wrap:nowrap}
+ .calculator-page .site-header .brand{font-size:23px}.calculator-page .site-header .version{margin-left:0;padding-left:10px}
+ .calculator-menu{position:relative}.calculator-menu>summary{display:block;min-height:44px;padding:11px 13px;border:1px solid #ffffff50;border-radius:8px;font-size:14px;cursor:pointer;color:white}
+ .calculator-menu>summary:focus-visible{outline:3px solid #e4b963;outline-offset:3px}
+ .calculator-menu[open]>.site-nav{display:grid;grid-template-columns:1fr 1fr;position:absolute;right:0;top:calc(100% + 10px);width:280px;max-width:calc(100vw - 32px);padding:10px;margin:0;z-index:10;border:1px solid #ffffff50;border-radius:10px;background:#134e4a;box-shadow:0 8px 20px #0003}
+ .calculator-stage{padding:10px 8px}.calc{padding:14px 12px 18px}.calc header{margin-bottom:10px}.calc header b{font-size:21px}.calc header span{font-size:9px;letter-spacing:1px}
+ .calculator-page-footer{padding:2px 12px}.calculator-page-footer>span{display:none}
+}
+/* Compact height removes spare key spacing, not active functions or touch targets. */
+@media(max-width:700px) and (max-height:950px){
+ .calc{padding:12px 8px 16px}.calc .screen{height:126px;border-width:6px;padding:8px 10px;grid-template-rows:12px minmax(0,1fr) 52px}
+ .calc .expr{font-size:22px;padding-top:0}.calc .result{font-size:24px}.calc .frac{font-size:.88em}
+ .calc-brand{margin:5px 2px 8px;font-size:10px}.calc .key{gap:2px}.calc .hint{height:10px;font-size:9px}
+ .calc .grid{gap:5px 4px}.calc .nav,.calc .science{margin-bottom:8px}.calc .numbers{gap:8px 7px}
+ .calc .nav button,.calc .science button:disabled{min-height:28px;height:28px;aspect-ratio:auto}
+ .calc .science button:not(:disabled){height:44px;aspect-ratio:auto}.calc .numbers button{height:48px;aspect-ratio:auto}
+ .calc .foot{margin-top:10px;font-size:10px}
+}
+@media(max-width:700px) and (max-height:760px){
+ .calculator-stage{padding:8px}.calc{padding:10px 8px 14px}
+ .calc .hint,.calc .navlabel{display:none}.calc .key{gap:0}.calc .screen{height:112px;grid-template-rows:12px minmax(0,1fr) 44px}
+ .calc .expr{font-size:20px}.calc .frac{font-size:.72em}.calc .numbers button{height:44px}.calc .nav button,.calc .science button:disabled{height:24px;min-height:24px}
+ .calc .foot{margin-top:8px}.calculator-page-footer{min-height:36px}
+}
+@media(min-width:750px) and (orientation:landscape) and (max-height:800px){
+ .calculator-stage{padding:10px 16px}.calc{padding:14px 16px 18px}
+ .calc .screen{height:126px;border-width:6px;padding:8px 10px;grid-template-rows:12px minmax(0,1fr) 52px}
+ .calc .expr{font-size:24px;padding-top:0}.calc .result{font-size:26px}.calc .frac{font-size:.82em}
+ .calc .grid{gap:7px}.calc .numbers{gap:9px}.calc .nav,.calc .science{margin-bottom:10px}.calc .foot{margin-top:10px}
+}
+@media(min-width:750px) and (orientation:landscape) and (max-height:700px){
+ .calculator-stage{padding:6px 16px}.calc{padding:12px 16px 14px}.calc header{margin-bottom:10px}
+ .calc .hint,.calc .navlabel{display:none}.calc .key{gap:0}
+ .calc .screen{height:112px;grid-template-rows:12px minmax(0,1fr) 44px}
+ .calc .expr{font-size:20px}.calc .result{font-size:24px}.calc .frac{font-size:.72em}.calc .foot{margin-top:6px}
+}
