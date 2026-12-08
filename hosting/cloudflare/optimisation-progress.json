@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2026-12-08T17:16:59.795640+00:00",
+  "scope": "Performance work on temporary staging only. No paid plan, DNS, main push, public R2 or changes to original PDFs/index.",
+  "checkpoint": "hosting/cloudflare/optimisation-checkpoint.json",
+  "originalPages": "https://0b4a4047.pymaths-staging.pages.dev/",
+  "pagesAlias": "https://r2-staging.pymaths-staging.pages.dev/",
+  "workerURL": "https://pymaths-pdf-comparison.pyworksheets.workers.dev/",
+  "workerControlVersion": "e09e7daf-e3e2-4cf2-aa36-b3301cf611e8",
+  "workerCachedVersion": "5a588e4e-2b84-4fb6-aab0-f4f1dfd5b0e9",
+  "completed": {
+    "pagesConcurrencyClean": "240/240 trials at C1/2/4/6/8, 80/100 marks, four modes, cold/warm, three repetitions",
+    "workerControl": "48/48 trials: C1, 80/100, four modes, cold/warm, three repetitions",
+    "minimalTransport": "transport-control-v2.json: Node, Chrome auto/H3 and forced H2 paired GH/Pages",
+    "workerCached": "144/144 C1/C4 trials, all four modes, 80/100/200, cold/warm",
+    "workerSingleCache": "72/72 C4 trials; redundant inner Cache API disabled",
+    "githubContemporary": "48/48 read-only original-engine control; one retained browser fetch interruption recovered by resuming incomplete cases; original source verified",
+    "analytics": "CPU units confirmed by GraphQL schema as microseconds; final deployment tail median/p95 1 ms, max 2 ms, zero exceptions.",
+    "final": "All optimisation experiments and final staging verification complete; see optimisation-report.html/json"
+  },
+  "inProgress": null,
+  "savedData": "tmp/cloudflare-pages/optimisation/",
+  "failedHistoricalExperiment": "pages-concurrency.json: two interrupted instrumented runs, 199 saved trials, 184 before first failure; do not silently mix with clean cohort. Heavy request interception removed and memory samples reduced.",
+  "remaining": [
+    "Finish Workers Cache comparison and consider bypassing redundant inner Cache API as independent variant",
+    "Native preview/browser cache/buffer-cache study via benchmark-browser-reuse.cjs",
+    "Forced HTTP/2 generation comparison at C4",
+    "Deploy experimental Pages perf-lab branch with --batch, test batch vs normal loading and native cached ranges",
+    "Choose conservative default using speed and memory data",
+    "Final 20/50/80/100/200 matrix, concurrent users, all eight banks/four export modes and existing functionality",
+    "Full focused regressions and PDF integrity/layout validation",
+    "Publish only best staging variant, preserve rollback and write complete optimisation report"
+  ],
+  "perfLab": "https://perf-lab.pymaths-staging.pages.dev/",
+  "perfLabDeployment": "755268cb",
+  "currentWorkerVersion": "a8b6358d-e482-42f0-90b0-b7ac244003b4",
+  "currentStage": "Production candidate prepared locally; migration plan approval pending; no DNS/main push/paid plan changes."
+}

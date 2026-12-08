@@ -1,0 +1,15 @@
+{
+  "base": "https://r2-staging.pymaths-staging.pages.dev/",
+  "startedAt": "2026-12-08T17:04:22.882Z",
+  "completedAt": "2026-12-08T17:08:10.094Z",
+  "passed": true,
+  "verifiedObjects": 9755,
+  "verifiedBytes": 3289545141,
+  "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+  "retries": 0,
+  "unresolved": 0,
+  "localAndRemoteSHA256Unchanged": true,
+  "freshR2CacheMisses": 9755,
+  "fullReportSHA256": "84ace01037478f00c3d831bedae9548b91bb02dbc7208c041c0dc5c25e366388",
+  "fullLocalReport": "tmp/cloudflare-pages/production-preflight/pdf-verification.json"
+}

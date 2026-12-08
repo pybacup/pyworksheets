@@ -1,0 +1,5 @@
+# Preserve byte-sensitive resources and hashes in Windows and Linux checkouts.
+*.pdf -text
+exams/data/exam-index.json text eol=lf
+tools/r2/pdf-manifest*.json text eol=lf
+tools/r2/manifests/pdf-manifest*.json text eol=lf

@@ -22,7 +22,13 @@ function fileFor(q,includeWorkingSpace=false){
  if(q.qualification==='GCSE Maths')throw Error('Original working-space PDF is not available for this question. Choose compact mode.');
  return q.questionFile;
 }
-async function build(questions,{title='Maths Practice',lib,load,includeWorkingSpace=false,answers=false,onProgress=()=>{}}){
+// Only a small moving window of compressed source PDFs is retained. Assembly stays ordered.
+function prefetchJobs(jobs,load,concurrency){
+ const limit=Math.max(1,Math.min(8,Math.floor(Number(concurrency)||1))),pending=new Map(),metrics={limit,active:0,maxActive:0,bufferedBytes:0,maxBufferedBytes:0};let next=0;
+ function fill(index){while(next<jobs.length&&next<index+limit){const i=next++;pending.set(i,Promise.resolve().then(()=>{metrics.active++;metrics.maxActive=Math.max(metrics.maxActive,metrics.active);return load(jobs[i]);}).then(bytes=>{metrics.active--;metrics.bufferedBytes+=bytes.byteLength;metrics.maxBufferedBytes=Math.max(metrics.maxBufferedBytes,metrics.bufferedBytes);return {bytes};},error=>{metrics.active--;return {error};}));}}
+ return {metrics,async take(index){fill(index);const result=await pending.get(index);pending.delete(index);if(result.error)throw result.error;metrics.bufferedBytes-=result.bytes.byteLength;return result.bytes;},advance(index){fill(index);},clear(){pending.clear();}};
+}
+async function build(questions,{title='Maths Practice',lib,load,includeWorkingSpace=false,answers=false,concurrency=4,onProgress=()=>{},onPipelineMetrics=()=>{}}){
  if(!questions.length)throw Error('Select at least one question.');
  if(answers)requireAnswers(questions);
  const width=595.28,height=841.89,margin=32,gap=answers?16:28,usable=width-2*margin;
@@ -35,8 +41,10 @@ async function build(questions,{title='Maths Practice',lib,load,includeWorkingSp
  }
  const C=root.ExamCore||(typeof require==='function'?require('./core.js'):null),materials=answers?[]:C.requiredMaterials(questions);
  const jobs=[...questions.map(q=>({q})),...materials.map(material=>({q:material.question,material}))];
+ const pipeline=prefetchJobs(jobs,({q,material})=>load({...q,questionFile:material?material.file:answers?q.answerFile:fileFor(q,includeWorkingSpace)}),concurrency);
+ try{
  for(let i=0;i<jobs.length;i++){const {q,material}=jobs[i];try{
-  onProgress(i,questions.length,q,material);if(material)newPage();const selectedFile=material?material.file:answers?q.answerFile:fileFor(q,includeWorkingSpace);const src=await lib.PDFDocument.load(await load({...q,questionFile:selectedFile}));const count=src.getPageCount();if(!count)throw Error('PDF has no pages.');
+  onProgress(i,questions.length,q,material);if(material)newPage();const src=await lib.PDFDocument.load(await pipeline.take(i));const count=src.getPageCount();if(!count)throw Error('PDF has no pages.');
   for(let n=0;n<count;n++){
    const original=src.getPage(n),box=original.getCropBox(),rotation=((original.getRotation().angle%360)+360)%360;
    if(![0,90,180,270].includes(rotation))throw Error('Unsupported page rotation.');
@@ -62,12 +70,14 @@ async function build(questions,{title='Maths Practice',lib,load,includeWorkingSp
    page.drawPage(embedded,{x,y:y0,width:w,height:h,rotate:lib.degrees(-rotation)});
    cursor=bottom-gap;hasContent=true;
   }
+  pipeline.advance(i+1);
  }catch(error){throw Error('Could not include '+(material?'required reading insert '+material.title+' for ':'')+q.examBoard+' '+q.paperCode+' · '+series(q)+' · Question '+q.question+': '+error.message);}}
  return out.save();
+ }finally{onPipelineMetrics({...pipeline.metrics});pipeline.clear();}
 }
 async function loadPDF(file,prefix){if(!root.ExamCore.safePath(file,prefix))throw Error('Invalid PDF path.');const url=new URL(file,document.baseURI);if(url.origin!==location.origin)throw Error('PDF must be hosted on this site.');const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);try{const response=await fetch(url,{signal:controller.signal,redirect:'error'});if(!response.ok)throw Error('PDF request returned HTTP '+response.status+'.');const data=new Uint8Array(await response.arrayBuffer());if(data.length>80*1024*1024)throw Error('PDF exceeds 80 MB.');return data;}finally{clearTimeout(timer);}}
 function loadQuestion(q){return loadPDF(q.questionFile,'exams/questions/');}
 function loadAnswer(q){return loadPDF(q.answerFile,'exams/answers/');}
 function buildAnswers(questions,options){return build(questions,{...options,title:(options.title||'Maths Practice')+' - Answers / Mark Scheme',includeWorkingSpace:false,answers:true});}
-const api={Basket,series,sourceLines,filename,answerFilename,requireAnswers,wrap,fileFor,build,buildAnswers,loadQuestion,loadAnswer};if(typeof module!=='undefined')module.exports=api;else root.ExamPractice=api;
+const api={Basket,series,sourceLines,filename,answerFilename,requireAnswers,wrap,fileFor,build,buildAnswers,loadQuestion,loadAnswer,prefetchJobs};if(typeof module!=='undefined')module.exports=api;else root.ExamPractice=api;
 })(globalThis);

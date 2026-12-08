@@ -1,0 +1,18 @@
+{
+  "inspectionDate": "2026-12-08",
+  "source": "Authenticated Cloudflare DNS Records dashboard: Showing 1-5 of 5; full BIND export saved without edits. Independently checked public DNS via Google DNS-over-HTTPS.",
+  "zone": "pymaths.co.uk",
+  "nameservers": ["emma.ns.cloudflare.com", "jason.ns.cloudflare.com"],
+  "records": [
+    {"type":"A","name":"pymaths.co.uk","content":"185.199.108.153","proxied":false,"ttl":1},
+    {"type":"A","name":"pymaths.co.uk","content":"185.199.109.153","proxied":false,"ttl":1},
+    {"type":"A","name":"pymaths.co.uk","content":"185.199.110.153","proxied":false,"ttl":1},
+    {"type":"A","name":"pymaths.co.uk","content":"185.199.111.153","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"www.pymaths.co.uk","content":"pybacup.github.io","proxied":false,"ttl":1}
+  ],
+  "ttlMeaning": "Cloudflare 1 means Auto; public A/www CNAME TTL observed as 300 seconds.",
+  "emailRecords": {"MX":0,"SPF":0,"DKIM":0,"DMARC":0,"otherTXT":0},
+  "caution": "Re-export immediately before cutover. Preserve any records added after this snapshot. Restore only the changed website records, never replace the entire zone blindly.",
+  "existingHTTP": {"httpsApex":200,"httpsWWW":301,"wwwLocation":"https://pymaths.co.uk/","githubCalculator":404},
+  "noChangesMade": true
+}

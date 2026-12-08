@@ -5,6 +5,11 @@
 # Local exam review caches, renders and browser verification downloads.
 /tmp/
 
+# Local Cloudflare CLI/runtime caches are not website source.
+/.wrangler/
+/hosting/cloudflare/.wrangler/
+__pycache__/
+
 # Generated v1.1 acceptance/review downloads and screenshots stay local.
 /output/pdf/pyexams-v1.1-review/
 /output/pyexams-v1.1-review/

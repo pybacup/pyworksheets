@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "preparedOn": "2026-12-07",
+  "readiness": "Ready for approval to deploy temporary pages.dev staging only; not production/cutover approval",
+  "deploymentPerformed": false,
+  "dnsChanged": false,
+  "committed": false,
+  "pushed": false,
+  "migrationMilestone": {
+    "schemaVersion": 1,
+    "recordedOn": "2026-12-07",
+    "milestone": "R2 examination PDF copy and independent verification completed",
+    "evidenceSource": "User-supplied successful migration output; no remote verification rerun by the agent",
+    "bucket": "pymaths-pdfs",
+    "storageClass": "Standard",
+    "location": "Western Europe",
+    "publicAccess": "Disabled (reported by user)",
+    "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+    "questions": 3116,
+    "individualPDFReferences": 9348,
+    "objects": 9755,
+    "bytes": 3289545141,
+    "bulkUpload": {
+      "success": true,
+      "processed": 9755,
+      "uploaded-verified": 9734,
+      "skipped-verified": 21,
+      "fullPass": true
+    },
+    "independentVerification": {
+      "success": true,
+      "processed": 9755,
+      "existing-verified": 9755,
+      "fullPass": true
+    },
+    "localAndGitHubOriginalsPreserved": true,
+    "websiteCutover": false,
+    "cloudflareStagingDeployed": false
+  },
+  "integrity": {
+    "questions": 3116,
+    "papers": 160,
+    "individualPDFReferences": 9348,
+    "requiredPDFObjects": 9755,
+    "requiredPDFBytes": 3289545141,
+    "missingOrSizeChangedPDFs": 0,
+    "duplicateIDs": 0,
+    "duplicateQuestionIdentities": 0,
+    "indexUnchangedFromHEAD": true,
+    "indexSHA256": "bf6b26af39ddc211208c791b582d5be6806dcbd0fdfc22d0e9f7389fe518ac6c",
+    "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+    "head": "aa6cf4fd6b693877ae0b8179fbc03d6606eb9653",
+    "stableTags": {
+      "pyexams-v1.0.0": "6882f08c24bcabf76fdac96c4392619117ced9eb",
+      "pyexams-v1.1.0": "a9bd685afded188a98f8b65830b41af6f6174e72"
+    }
+  },
+  "bundle": {
+    "stagingOnly": true,
+    "output": "C:\\Users\\pybac\\Documents\\pyworksheets\\tmp\\cloudflare-pages\\site",
+    "files": 55,
+    "totalBytes": 7547156,
+    "pdfFiles": 0,
+    "r2Objects": 9755,
+    "r2Bytes": 3289545141,
+    "questionCount": 3116,
+    "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+    "indexSHA256": "bf6b26af39ddc211208c791b582d5be6806dcbd0fdfc22d0e9f7389fe518ac6c",
+    "workerBytes": 1520726
+  },
+  "tests": {
+    "uniqueJavaScriptTestsPassed": 230,
+    "completedFullJavaScriptRun": 225,
+    "finalFocusedHostingTests": 20,
+    "focusedPythonTestsPassed": 37,
+    "browserExportCombinations": 36,
+    "banks": 8,
+    "generatedPDFsValidated": 54,
+    "nativeRuntime": "Passed, including largest 4,121,311-byte PDF and 30 concurrent warm range previews",
+    "wranglerSmoke": [
+      {
+        "path": "/calculator.html",
+        "status": 200
+      },
+      {
+        "path": "/pyexams.html",
+        "status": 200
+      },
+      {
+        "path": "/tools/r2/pdf-manifest.json",
+        "status": 404
+      },
+      {
+        "path": "/_worker.js",
+        "status": 404
+      },
+      {
+        "path": "/admin-tools/PYExamsImporter.html",
+        "status": 404
+      }
+    ],
+    "browserIntegration": {
+      "passed": true,
+      "environment": "local Node/file-backed R2 harness; not deployed Cloudflare",
+      "exports": 32,
+      "banks": 8,
+      "existingReleaseUI": true,
+      "calculatorViewports": 4,
+      "games": true,
+      "realGoogleSheets": true,
+      "workerStats": {
+        "r2Gets": 256,
+        "r2Heads": 0,
+        "requests": 336
+      }
+    },
+    "supplementalSourcePDFHashes": 28,
+    "supplementalInsertExportModes": 4
+  },
+  "benchmarks": {
+    "githubBaselineComplete": true,
+    "githubOrigin": "https://pymaths.co.uk/",
+    "githubTrials": 120,
+    "githubPreviewRequests": 144,
+    "generation": [
+      {
+        "marks": 20,
+        "questions": 5,
+        "working": false,
+        "answers": false,
+        "coldMedianMs": 320.89999997615814,
+        "warmMedianMs": 290.3000000715256,
+        "warmTrialsMs": [
+          290.3000000715256,
+          236.70000004768372,
+          348.10000002384186
+        ],
+        "warmNetworkMs": 155.29999995231628,
+        "sourceBytes": 4234501,
+        "outputBytes": 4091567
+      },
+      {
+        "marks": 20,
+        "questions": 5,
+        "working": false,
+        "answers": true,
+        "coldMedianMs": 577.3999999761581,
+        "warmMedianMs": 551,
+        "warmTrialsMs": [
+          551,
+          554.2000000476837,
+          532.1000000238419
+        ],
+        "warmNetworkMs": 314.5000001192093,
+        "sourceBytes": 5808828,
+        "outputBytes": 5625433
+      },
+      {
+        "marks": 20,
+        "questions": 5,
+        "working": true,
+        "answers": false,
+        "coldMedianMs": 196.09999990463257,
+        "warmMedianMs": 196,
+        "warmTrialsMs": [
+          196,
+          185.70000004768372,
+          200.60000002384186
+        ],
+        "warmNetworkMs": 119.79999995231628,
+        "sourceBytes": 1193374,
+        "outputBytes": 1166112
+      },
+      {
+        "marks": 20,
+        "questions": 5,
+        "working": true,
+        "answers": true,
+        "coldMedianMs": 418.60000002384186,
+        "warmMedianMs": 416,
+        "warmTrialsMs": [
+          401.2999999523163,
+          437.3000000715256,
+          416
+        ],
+        "warmNetworkMs": 265.39999997615814,
+        "sourceBytes": 2767701,
+        "outputBytes": 2699980
+      },
+      {
+        "marks": 50,
+        "questions": 14,
+        "working": false,
+        "answers": false,
+        "coldMedianMs": 1300.3000000715256,
+        "warmMedianMs": 1266.5,
+        "warmTrialsMs": [
+          1392.5,
+          1266.5,
+          1250.5999999046326
+        ],
+        "warmNetworkMs": 544.5000002384186,
+        "sourceBytes": 10744529,
+        "outputBytes": 10461864
+      },
+      {
+        "marks": 50,
+        "questions": 14,
+        "working": false,
+        "answers": true,
+        "coldMedianMs": 2919.6999999284744,
+        "warmMedianMs": 2079.6999999284744,
+        "warmTrialsMs": [
+          2181.100000023842,
+          2079.6999999284744,
+          2064.100000023842
+        ],
+        "warmNetworkMs": 1004.0999999046326,
+        "sourceBytes": 15271975,
+        "outputBytes": 14881886
+      },
+      {
+        "marks": 50,
+        "questions": 14,
+        "working": true,
+        "answers": false,
+        "coldMedianMs": 565.3999999761581,
+        "warmMedianMs": 568.3999999761581,
+        "warmTrialsMs": [
+          563.1000000238419,
+          568.3999999761581,
+          583.3000000715256
+        ],
+        "warmNetworkMs": 376.2999997138977,
+        "sourceBytes": 3241902,
+        "outputBytes": 3178563
+      },
+      {
+        "marks": 50,
+        "questions": 14,
+        "working": true,
+        "answers": true,
+        "coldMedianMs": 1356.1000000238419,
+        "warmMedianMs": 1345.8000000715256,
+        "warmTrialsMs": [
+          1345.8000000715256,
+          1209.7999999523163,
+          2671.5
+        ],
+        "warmNetworkMs": 779.3999998569489,
+        "sourceBytes": 7769348,
+        "outputBytes": 7598583
+      },
+      {
+        "marks": 80,
+        "questions": 22,
+        "working": false,
+        "answers": false,
+        "coldMedianMs": 1401.7000000476837,
+        "warmMedianMs": 1166.5,
+        "warmTrialsMs": [
+          1688.9000000953674,
+          1166.5,
+          1147.8999999761581
+        ],
+        "warmNetworkMs": 715.6000000238419,
+        "sourceBytes": 19983848,
+        "outputBytes": 19330887
+      },
+      {
+        "marks": 80,
+        "questions": 22,
+        "working": false,
+        "answers": true,
+        "coldMedianMs": 1725,
+        "warmMedianMs": 1694.7999999523163,
+        "warmTrialsMs": [
+          1719.1999999284744,
+          1694.7999999523163,
+          1632
+        ],
+        "warmNetworkMs": 1076.9999996423721,
+        "sourceBytes": 24876331,
+        "outputBytes": 24104475
+      },
+      {
+        "marks": 80,
+        "questions": 22,
+        "working": true,
+        "answers": false,
+        "coldMedianMs": 559.3999999761581,
+        "warmMedianMs": 563.5,
+        "warmTrialsMs": [
+          605.2000000476837,
+          563.5,
+          539.8000000715256
+        ],
+        "warmNetworkMs": 424.7000000476837,
+        "sourceBytes": 5294582,
+        "outputBytes": 5446909
+      },
+      {
+        "marks": 80,
+        "questions": 22,
+        "working": true,
+        "answers": true,
+        "coldMedianMs": 1154.6000000238419,
+        "warmMedianMs": 1129.2999999523163,
+        "warmTrialsMs": [
+          1113.5,
+          1129.2999999523163,
+          1134.2000000476837
+        ],
+        "warmNetworkMs": 853,
+        "sourceBytes": 10187065,
+        "outputBytes": 10220497
+      },
+      {
+        "marks": 100,
+        "questions": 24,
+        "working": false,
+        "answers": false,
+        "coldMedianMs": 1442.5,
+        "warmMedianMs": 1379.8999999761581,
+        "warmTrialsMs": [
+          1379.8999999761581,
+          1306.2999999523163,
+          1392.0999999046326
+        ],
+        "warmNetworkMs": 666.700000166893,
+        "sourceBytes": 15552864,
+        "outputBytes": 15068722
+      },
+      {
+        "marks": 100,
+        "questions": 24,
+        "working": false,
+        "answers": true,
+        "coldMedianMs": 2149.2999999523163,
+        "warmMedianMs": 2090.6999999284744,
+        "warmTrialsMs": [
+          2044,
+          2090.6999999284744,
+          5780.399999976158
+        ],
+        "warmNetworkMs": 1185.3000001907349,
+        "sourceBytes": 21578063,
+        "outputBytes": 20961533
+      },
+      {
+        "marks": 100,
+        "questions": 24,
+        "working": true,
+        "answers": false,
+        "coldMedianMs": 661.4000000953674,
+        "warmMedianMs": 577.6000000238419,
+        "warmTrialsMs": [
+          640.2999999523163,
+          576.5,
+          577.6000000238419
+        ],
+        "warmNetworkMs": 436.60000014305115,
+        "sourceBytes": 4955141,
+        "outputBytes": 5692009
+      },
+      {
+        "marks": 100,
+        "questions": 24,
+        "working": true,
+        "answers": true,
+        "coldMedianMs": 1282.2000000476837,
+        "warmMedianMs": 2072.399999976158,
+        "warmTrialsMs": [
+          2730.100000023842,
+          2072.399999976158,
+          1256.2000000476837
+        ],
+        "warmNetworkMs": 1708.799999833107,
+        "sourceBytes": 10980340,
+        "outputBytes": 11584813
+      },
+      {
+        "marks": 200,
+        "questions": 54,
+        "working": false,
+        "answers": false,
+        "coldMedianMs": 2586.600000023842,
+        "warmMedianMs": 2516.5,
+        "warmTrialsMs": [
+          2748.5999999046326,
+          2516.5,
+          2427.100000023842
+        ],
+        "warmNetworkMs": 1571.3000001907349,
+        "sourceBytes": 38001701,
+        "outputBytes": 36760971
+      },
+      {
+        "marks": 200,
+        "questions": 54,
+        "working": false,
+        "answers": true,
+        "coldMedianMs": 4275.5,
+        "warmMedianMs": 9460.100000023842,
+        "warmTrialsMs": [
+          9786.699999928474,
+          3940.7999999523163,
+          9460.100000023842
+        ],
+        "warmNetworkMs": 8002.400000214577,
+        "sourceBytes": 51356548,
+        "outputBytes": 49792843
+      },
+      {
+        "marks": 200,
+        "questions": 54,
+        "working": true,
+        "answers": false,
+        "coldMedianMs": 1539.6000000238419,
+        "warmMedianMs": 1449.7999999523163,
+        "warmTrialsMs": [
+          1583.2000000476837,
+          1382.6999999284744,
+          1449.7999999523163
+        ],
+        "warmNetworkMs": 1076.5,
+        "sourceBytes": 12275860,
+        "outputBytes": 12114890
+      },
+      {
+        "marks": 200,
+        "questions": 54,
+        "working": true,
+        "answers": true,
+        "coldMedianMs": 4691.099999904633,
+        "warmMedianMs": 3076.2000000476837,
+        "warmTrialsMs": [
+          3011.100000023842,
+          3567.899999976158,
+          3076.2000000476837
+        ],
+        "warmNetworkMs": 2221.199999690056,
+        "sourceBytes": 25630707,
+        "outputBytes": 25146762
+      }
+    ],
+    "githubPreviewSummary": {
+      "previewColdMs": {
+        "n": 72,
+        "median": 22.829100000000835,
+        "p95": 258.35299999999995,
+        "min": 14.368599999999788,
+        "max": 966.0692999999992
+      },
+      "previewWarmMs": {
+        "n": 72,
+        "median": 19.84060000000045,
+        "p95": 33.42789999999991,
+        "min": 13.107700000000023,
+        "max": 76.2016000000001
+      },
+      "generationCases": 120,
+      "sourceBytesTransferred": 1863098232
+    },
+    "githubConcurrency": [
+      {
+        "phase": "cold",
+        "logicalUsers": 1,
+        "requests": 3,
+        "wallMs": 473.5202000000281,
+        "latencyMs": {
+          "n": 3,
+          "median": 172.09370000002673,
+          "p95": 182.01339999999618,
+          "min": 119.00380000000587,
+          "max": 182.01339999999618
+        },
+        "cacheHits": 0,
+        "bytes": 637693
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 1,
+        "requests": 3,
+        "wallMs": 60.71450000000186,
+        "latencyMs": {
+          "n": 3,
+          "median": 20.075499999977183,
+          "p95": 21.213300000003073,
+          "min": 19.12369999999646,
+          "max": 21.213300000003073
+        },
+        "cacheHits": 0,
+        "bytes": 637693
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 5,
+        "requests": 15,
+        "wallMs": 150.85080000001471,
+        "latencyMs": {
+          "n": 15,
+          "median": 30.543599999975413,
+          "p95": 85.09570000000531,
+          "min": 18.418899999989662,
+          "max": 85.09570000000531
+        },
+        "cacheHits": 0,
+        "bytes": 3188465
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 5,
+        "requests": 15,
+        "wallMs": 132.73509999999078,
+        "latencyMs": {
+          "n": 15,
+          "median": 25.84580000001006,
+          "p95": 84.66120000003139,
+          "min": 17.803399999975227,
+          "max": 84.66120000003139
+        },
+        "cacheHits": 0,
+        "bytes": 3188465
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 15,
+        "requests": 45,
+        "wallMs": 196.6031999999541,
+        "latencyMs": {
+          "n": 45,
+          "median": 34.01480000000447,
+          "p95": 126.00329999998212,
+          "min": 19.746099999989383,
+          "max": 131.20079999999143
+        },
+        "cacheHits": 0,
+        "bytes": 9565395
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 15,
+        "requests": 45,
+        "wallMs": 243.289700000023,
+        "latencyMs": {
+          "n": 45,
+          "median": 49.2846000000136,
+          "p95": 116.51449999999022,
+          "min": 20.394100000034086,
+          "max": 129.3405999999959
+        },
+        "cacheHits": 0,
+        "bytes": 9565395
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 30,
+        "requests": 90,
+        "wallMs": 356.0577999999514,
+        "latencyMs": {
+          "n": 90,
+          "median": 73.68499999999767,
+          "p95": 178.4493000000366,
+          "min": 25.371500000008382,
+          "max": 191.25110000005225
+        },
+        "cacheHits": 0,
+        "bytes": 19130790
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 30,
+        "requests": 90,
+        "wallMs": 355.76640000002226,
+        "latencyMs": {
+          "n": 90,
+          "median": 90.24640000000363,
+          "p95": 152.1021999999648,
+          "min": 24.73420000000624,
+          "max": 189.6821999999811
+        },
+        "cacheHits": 0,
+        "bytes": 19130790
+      }
+    ],
+    "githubConcurrentPaperBuilds": {
+      "logicalUsers": 3,
+      "target": 80,
+      "wallMs": 3981.665500000003,
+      "perUserMs": [
+        3709.399999976158,
+        3584.6999999284744,
+        3633.7999999523163
+      ],
+      "a4": true
+    },
+    "localSimulation": {
+      "summary": {
+        "previewColdMs": {
+          "n": 24,
+          "median": 5.2526000000000295,
+          "p95": 14.137900000000059,
+          "min": 2.1450999999999567,
+          "max": 64.56899999999996
+        },
+        "previewWarmMs": {
+          "n": 24,
+          "median": 5.339400000000069,
+          "p95": 11.787399999999934,
+          "min": 1.455199999999877,
+          "max": 14.07890000000009
+        },
+        "generationCases": 40,
+        "sourceBytesTransferred": 664395868
+      },
+      "warmGenerationCacheHits": 714,
+      "warmGenerationRequests": 714,
+      "concurrency": [
+        {
+          "phase": "cold",
+          "logicalUsers": 1,
+          "requests": 3,
+          "wallMs": 25.069100000000617,
+          "latencyMs": {
+            "n": 3,
+            "median": 6.890999999995984,
+            "p95": 11.82050000000163,
+            "min": 5.910100000000966,
+            "max": 11.82050000000163
+          },
+          "cacheHits": 0,
+          "bytes": 637693
+        },
+        {
+          "phase": "warm",
+          "logicalUsers": 1,
+          "requests": 3,
+          "wallMs": 14.5254999999961,
+          "latencyMs": {
+            "n": 3,
+            "median": 3.14089999999851,
+            "p95": 8.250200000002224,
+            "min": 2.8193000000028405,
+            "max": 8.250200000002224
+          },
+          "cacheHits": 3,
+          "bytes": 637693
+        },
+        {
+          "phase": "cold",
+          "logicalUsers": 5,
+          "requests": 15,
+          "wallMs": 59.160699999993085,
+          "latencyMs": {
+            "n": 15,
+            "median": 17.369299999998475,
+            "p95": 24.713199999998324,
+            "min": 14.194600000002538,
+            "max": 24.713199999998324
+          },
+          "cacheHits": 0,
+          "bytes": 3188465
+        },
+        {
+          "phase": "warm",
+          "logicalUsers": 5,
+          "requests": 15,
+          "wallMs": 25.57510000000184,
+          "latencyMs": {
+            "n": 15,
+            "median": 7.336200000005192,
+            "p95": 9.649599999997008,
+            "min": 3.6583000000027823,
+            "max": 9.649599999997008
+          },
+          "cacheHits": 15,
+          "bytes": 3188465
+        },
+        {
+          "phase": "cold",
+          "logicalUsers": 15,
+          "requests": 45,
+          "wallMs": 174.3773000000001,
+          "latencyMs": {
+            "n": 45,
+            "median": 46.202799999999115,
+            "p95": 65.0150000000067,
+            "min": 36.04269999999815,
+            "max": 72.4036999999953
+          },
+          "cacheHits": 0,
+          "bytes": 9565395
+        },
+        {
+          "phase": "warm",
+          "logicalUsers": 15,
+          "requests": 45,
+          "wallMs": 107.29450000000361,
+          "latencyMs": {
+            "n": 45,
+            "median": 28.454600000004575,
+            "p95": 38.11959999999817,
+            "min": 17.9774000000034,
+            "max": 39.37050000000454
+          },
+          "cacheHits": 45,
+          "bytes": 9565395
+        },
+        {
+          "phase": "cold",
+          "logicalUsers": 30,
+          "requests": 90,
+          "wallMs": 437.1267999999982,
+          "latencyMs": {
+            "n": 90,
+            "median": 134.273199999996,
+            "p95": 171.20539999999892,
+            "min": 97.17200000000594,
+            "max": 185.64080000000104
+          },
+          "cacheHits": 0,
+          "bytes": 19130790
+        },
+        {
+          "phase": "warm",
+          "logicalUsers": 30,
+          "requests": 90,
+          "wallMs": 364.75190000000293,
+          "latencyMs": {
+            "n": 90,
+            "median": 106.75219999999536,
+            "p95": 146.1284999999989,
+            "min": 60.12299999999959,
+            "max": 154.47230000000127
+          },
+          "cacheHits": 90,
+          "bytes": 19130790
+        }
+      ]
+    },
+    "realCloudflareComparison": "Pending staging approval/deployment; no real Cloudflare regression verdict yet"
+  },
+  "runningCosts": {
+    "currency": "USD, before tax",
+    "accountWideAllowancesApply": true,
+    "r2StorageGB": 3.289545141,
+    "r2FreeStorageGBMonth": 10,
+    "r2FreeReadsPerMonth": 10000000,
+    "r2ExtraStoragePerGBMonth": 0.015,
+    "r2ExtraReadsPerMillion": 0.36,
+    "r2EgressCost": 0,
+    "workerFreeRequestsPerDay": 100000,
+    "workerFreeCPUmsPerRequest": 10,
+    "workerPaidBasePerMonth": 5,
+    "workerPaidIncludedRequestsPerMonth": 10000000,
+    "workerPaidIncludedCPUmsPerMonth": 30000000,
+    "workerExtraRequestsPerMillion": 0.3,
+    "workerExtraCPUmsPerMillion": 0.02,
+    "example80MarksWithAnswers": {
+      "papersPerMonth": 5000,
+      "pdfRequestsPerPaper": 44,
+      "functionRequestsPerMonth": 220000,
+      "r2ReadsUpperBound": 220000
+    },
+    "example200MarksWithAnswers": {
+      "papersPerMonth": 5000,
+      "pdfRequestsPerPaper": 108,
+      "functionRequestsPerMonth": 540000,
+      "r2ReadsUpperBound": 540000
+    },
+    "estimate": "Potentially $0 inside available Free allowances, or $5/month paid Worker base inside included usage; no plan changes performed"
+  },
+  "warningsAndLimitations": [
+    "Real Cloudflare Pages/R2 timings, account usage and CPU metrics are pending approved staging deployment.",
+    "GitHub cold phase is not controlled CDN cold: 24 preview requests were MISS and 48 were HIT; all 72 warm previews were HIT.",
+    "The 200-mark compact+answers warm trials varied from 3.94 to 9.79 seconds; 2.58\u20138.29 seconds was recorded in sequential fetch waits, with about 1.36\u20131.50 seconds outside fetches.",
+    "That 200-mark case transfers 51.36 MB and creates about 49.79 MB of PDFs. Physical iPad memory/performance and school Wi-Fi remain staging acceptance checks.",
+    "Local Node/cache timings are simulation evidence only and cannot establish a real Cloudflare performance improvement or regression.",
+    "Cache API is per data centre. Simultaneous cold requests can duplicate R2 reads before cache fill. Every warm PDF request still invokes a billed Function.",
+    "Server-Timing records header/cache/R2 lookup work, not full body transfer time or provider-billed CPU. Browser total/network timings are reported separately.",
+    "Benchmark sourceBytesTransferred covers previews, serial generation matrix and concurrent previews; it excludes static assets and the three concurrent paper builds.",
+    "Small-sample medians/p95 and one-machine logical concurrency are not an SLA or a physical 30-iPad classroom test."
+  ],
+  "nextApprovalScope": [
+    "Create a new staging-only Pages project if the chosen name is available",
+    "Bind private pymaths-pdfs without enabling public access",
+    "Deploy current generated bundle to a pages.dev preview only",
+    "Run real hash/export/range/cache and comparative performance checks",
+    "Report findings before any DNS/cutover or production approval"
+  ]
+}

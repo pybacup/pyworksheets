@@ -1,0 +1,18 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url');
+const {build}=require('../tools/r2/build-pages.cjs'),{MemoryCache}=require('../tools/r2/local-pages.cjs');
+test('production bundle preserves public source bytes, excludes PDFs/admin/tests and removes staging-only crawl restrictions on live domains',()=>{
+ const r=build('tmp/cloudflare-pages/production-test/site',{environment:'production'});assert.equal(r.environment,'production');assert.equal(r.r2Objects,9755);assert.equal(r.questionCount,3116);assert(r.totalBytes<8e6);assert.equal(r.pdfFiles,0);assert(!r.experimentalBatch);
+ for(const f of r.staticFiles){assert(!/^(hosting|tests|tools|admin-tools|output)\//.test(f.path));assert(!/\.pdf$/.test(f.path));if(!f.path.startsWith('_')&&!['robots.txt','404.html'].includes(f.path))assert.deepEqual(fs.readFileSync(path.join(r.output,f.path)),fs.readFileSync(f.path));}
+ const headers=fs.readFileSync(path.join(r.output,'_headers'),'utf8');assert(!headers.startsWith('/*\n  X-Robots-Tag'));assert(headers.includes('https://pymaths-production.pages.dev/*\n  X-Robots-Tag: noindex'));assert(headers.includes('https://:preview.pymaths-production.pages.dev/*'));assert.match(fs.readFileSync(path.join(r.output,'robots.txt'),'utf8'),/Allow: \//);assert(!fs.readFileSync(path.join(r.output,'_worker.js'),'utf8').includes('createBatchWorker'));
+ assert.throws(()=>build('tmp/cloudflare-pages/invalid-production',{environment:'production',batch:true}),/cannot ship/);assert.throws(()=>build(undefined,{manifest:'exams/data/exam-index.json'}),/versioned PDF manifest/);
+});
+test('production configuration binds the existing private bucket, disables benchmark partitions, keeps tested runtime and names no custom domains',()=>{
+ const c=JSON.parse(fs.readFileSync('hosting/cloudflare/production/wrangler.jsonc'));assert.equal(c.name,'pymaths-production');assert.equal(c.compatibility_date,'2026-07-30');assert.equal(c.vars.PY_ENV,'production');assert.equal(c.vars.ENABLE_BENCHMARKS,'false');assert.deepEqual(c.r2_buckets,[{binding:'EXAM_PDFS',bucket_name:'pymaths-pdfs'}]);assert.deepEqual(c.env.preview.vars,c.vars);assert(!c.routes&&!c.custom_domain&&!c.triggers);
+});
+test('both apex and www serve the exact PDF directly; production ignores benchmark queries and pages.dev remains noindex',async()=>{
+ const {createPdfWorker}=await import(pathToFileURL(path.resolve('hosting/cloudflare/pdf-worker.mjs'))),b=Buffer.from('%PDF-1.7\nproduction fixture'),sha=require('node:crypto').createHash('sha256').update(b).digest('hex'),key='exams/questions/test.pdf',cache=new MemoryCache(),pending=[];let reads=0;
+ const worker=createPdfWorker({[key]:[b.length,sha]},cache),env={PY_ENV:'production',ENABLE_BENCHMARKS:'false',PDF_CACHE_NAMESPACE:'verified-v1',EXAM_PDFS:{async get(){reads++;return {size:b.length,customMetadata:{sha256:sha},uploaded:new Date(),body:new Response(b).body};}}},ctx={waitUntil(p){pending.push(p);}};
+ for(const host of ['pymaths.co.uk','www.pymaths.co.uk','pymaths-production.pages.dev']){
+  for(const partition of ['one','two']){const r=await worker.fetch(new Request('https://'+host+'/'+key+'?py_bench='+partition),env,ctx);assert.equal(r.status,200);assert.equal(r.headers.get('Location'),null);assert.equal(r.headers.get('Content-Type'),'application/pdf');assert.equal(r.headers.get('X-Robots-Tag'),host.endsWith('.pages.dev')?'noindex, nofollow':null);assert.deepEqual(Buffer.from(await r.arrayBuffer()),b);await Promise.all(pending.splice(0));}
+ }assert.equal(reads,3,'one cache fill per hostname, not per supplied benchmark query');
+});

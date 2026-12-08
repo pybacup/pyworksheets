@@ -1,0 +1,1078 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PY Maths Cloudflare staging results</title><style>body{font:16px/1.5 system-ui,sans-serif;color:#183b38;background:#f6faf8;margin:28px auto;padding:0 20px;max-width:1500px}h1,h2{color:#125b55}h2{margin-top:40px}.scroll{overflow:auto}table{border-collapse:collapse;background:white;width:100%;font-size:13px}th,td{padding:9px;border:1px solid #d1dedb;text-align:left;white-space:nowrap}th{background:#e0efea}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;padding:16px;border:1px solid #d1dedb}a{color:#125b55}</style><h1>PY Maths — Cloudflare staging verification</h1><p><a href="https://r2-staging.pymaths-staging.pages.dev/">Open staging website</a></p><p>Staging only. Existing pymaths.co.uk and GitHub Pages remain unchanged. Negative percentage changes mean faster Cloudflare timings.</p><h2>Preserved question bank</h2><div class="scroll"><table><thead><tr><th>Bank</th><th>Questions</th><th>Papers</th><th>Years</th><th>Compact</th><th>Working</th><th>Answers</th></tr></thead><tbody><tr><td>A-Level Further Maths / Year 1 / Pure</td><td>72</td><td>8</td><td>2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>72</td><td>72</td><td>72</td></tr><tr><td>GCSE Maths / Higher</td><td>997</td><td>45</td><td>2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>997</td><td>997</td><td>997</td></tr><tr><td>GCSE Maths / Foundation</td><td>1260</td><td>45</td><td>2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>1260</td><td>1260</td><td>1260</td></tr><tr><td>A-Level Maths / Year 1</td><td>197</td><td>16</td><td>2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>197</td><td>197</td><td>197</td></tr><tr><td>A-Level Maths / Year 2</td><td>363</td><td>24</td><td>2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>363</td><td>363</td><td>363</td></tr><tr><td>A-Level Further Maths / Year 2 / Pure</td><td>116</td><td>7</td><td>2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>116</td><td>116</td><td>116</td></tr><tr><td>A-Level Further Maths / Year 1 / Numerical Methods</td><td>60</td><td>8</td><td>2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>60</td><td>60</td><td>60</td></tr><tr><td>A-Level Further Maths / Year 2 / Numerical Methods</td><td>51</td><td>7</td><td>2019, 2020, 2021, 2022, 2023, 2024, 2025</td><td>51</td><td>51</td><td>51</td></tr></tbody></table></div><h2>Identical export workload — all measured timings</h2><p>Three repeats per cell. With only three observations, p95 is the worst observation. These are exploratory measurements, not an SLA. Cold Cloudflare partitions are verified against cache headers; GitHub CDN cold state cannot be controlled.</p><div class="scroll"><table><thead><tr><th>Marks</th><th>Mode</th><th>Answers</th><th>Cache</th><th>GH median ms</th><th>CF median ms</th><th>GH p95 ms</th><th>CF p95 ms</th><th>GH worst ms</th><th>CF worst ms</th><th>Median change</th><th>p95 change</th><th>Worst change</th></tr></thead><tbody><tr><td>20</td><td>Compact</td><td>No</td><td>cold</td><td>320.9</td><td>469.9</td><td>1150.8</td><td>819.0</td><td>1150.8</td><td>819.0</td><td>+46.4%</td><td>-28.8%</td><td>-28.8%</td></tr><tr><td>20</td><td>Compact</td><td>No</td><td>warm</td><td>290.3</td><td>338.6</td><td>348.1</td><td>338.8</td><td>348.1</td><td>338.8</td><td>+16.6%</td><td>-2.7%</td><td>-2.7%</td></tr><tr><td>20</td><td>Compact</td><td>Yes</td><td>cold</td><td>577.4</td><td>879.9</td><td>1093.5</td><td>883.3</td><td>1093.5</td><td>883.3</td><td>+52.4%</td><td>-19.2%</td><td>-19.2%</td></tr><tr><td>20</td><td>Compact</td><td>Yes</td><td>warm</td><td>551.0</td><td>560.4</td><td>554.2</td><td>617.6</td><td>554.2</td><td>617.6</td><td>+1.7%</td><td>+11.4%</td><td>+11.4%</td></tr><tr><td>20</td><td>Working</td><td>No</td><td>cold</td><td>196.1</td><td>339.9</td><td>787.6</td><td>343.7</td><td>787.6</td><td>343.7</td><td>+73.3%</td><td>-56.4%</td><td>-56.4%</td></tr><tr><td>20</td><td>Working</td><td>No</td><td>warm</td><td>196.0</td><td>181.5</td><td>200.6</td><td>222.3</td><td>200.6</td><td>222.3</td><td>-7.4%</td><td>+10.8%</td><td>+10.8%</td></tr><tr><td>20</td><td>Working</td><td>Yes</td><td>cold</td><td>418.6</td><td>690.7</td><td>438.1</td><td>705.8</td><td>438.1</td><td>705.8</td><td>+65.0%</td><td>+61.1%</td><td>+61.1%</td></tr><tr><td>20</td><td>Working</td><td>Yes</td><td>warm</td><td>416.0</td><td>415.5</td><td>437.3</td><td>482.6</td><td>437.3</td><td>482.6</td><td>-0.1%</td><td>+10.4%</td><td>+10.4%</td></tr><tr><td>50</td><td>Compact</td><td>No</td><td>cold</td><td>1300.3</td><td>1346.5</td><td>2936.5</td><td>1417.6</td><td>2936.5</td><td>1417.6</td><td>+3.6%</td><td>-51.7%</td><td>-51.7%</td></tr><tr><td>50</td><td>Compact</td><td>No</td><td>warm</td><td>1266.5</td><td>894.6</td><td>1392.5</td><td>994.9</td><td>1392.5</td><td>994.9</td><td>-29.4%</td><td>-28.6%</td><td>-28.6%</td></tr><tr><td>50</td><td>Compact</td><td>Yes</td><td>cold</td><td>2919.7</td><td>2351.2</td><td>4807.2</td><td>2578.7</td><td>4807.2</td><td>2578.7</td><td>-19.5%</td><td>-46.4%</td><td>-46.4%</td></tr><tr><td>50</td><td>Compact</td><td>Yes</td><td>warm</td><td>2079.7</td><td>1479.0</td><td>2181.1</td><td>1637.8</td><td>2181.1</td><td>1637.8</td><td>-28.9%</td><td>-24.9%</td><td>-24.9%</td></tr><tr><td>50</td><td>Working</td><td>No</td><td>cold</td><td>565.4</td><td>879.6</td><td>2602.3</td><td>1148.6</td><td>2602.3</td><td>1148.6</td><td>+55.6%</td><td>-55.9%</td><td>-55.9%</td></tr><tr><td>50</td><td>Working</td><td>No</td><td>warm</td><td>568.4</td><td>532.3</td><td>583.3</td><td>604.2</td><td>583.3</td><td>604.2</td><td>-6.4%</td><td>+3.6%</td><td>+3.6%</td></tr><tr><td>50</td><td>Working</td><td>Yes</td><td>cold</td><td>1356.1</td><td>1976.9</td><td>1395.0</td><td>2044.7</td><td>1395.0</td><td>2044.7</td><td>+45.8%</td><td>+46.6%</td><td>+46.6%</td></tr><tr><td>50</td><td>Working</td><td>Yes</td><td>warm</td><td>1345.8</td><td>1206.6</td><td>2671.5</td><td>1321.2</td><td>2671.5</td><td>1321.2</td><td>-10.3%</td><td>-50.5%</td><td>-50.5%</td></tr><tr><td>80</td><td>Compact</td><td>No</td><td>cold</td><td>1401.7</td><td>2341.7</td><td>5124.8</td><td>3373.1</td><td>5124.8</td><td>3373.1</td><td>+67.1%</td><td>-34.2%</td><td>-34.2%</td></tr><tr><td>80</td><td>Compact</td><td>No</td><td>warm</td><td>1166.5</td><td>2211.6</td><td>1688.9</td><td>2778.1</td><td>1688.9</td><td>2778.1</td><td>+89.6%</td><td>+64.5%</td><td>+64.5%</td></tr><tr><td>80</td><td>Compact</td><td>Yes</td><td>cold</td><td>1725.0</td><td>4488.6</td><td>4701.1</td><td>4749.3</td><td>4701.1</td><td>4749.3</td><td>+160.2%</td><td>+1.0%</td><td>+1.0%</td></tr><tr><td>80</td><td>Compact</td><td>Yes</td><td>warm</td><td>1694.8</td><td>3427.0</td><td>1719.2</td><td>3713.0</td><td>1719.2</td><td>3713.0</td><td>+102.2%</td><td>+116.0%</td><td>+116.0%</td></tr><tr><td>80</td><td>Working</td><td>No</td><td>cold</td><td>559.4</td><td>1731.6</td><td>3344.5</td><td>1782.7</td><td>3344.5</td><td>1782.7</td><td>+209.5%</td><td>-46.7%</td><td>-46.7%</td></tr><tr><td>80</td><td>Working</td><td>No</td><td>warm</td><td>563.5</td><td>1094.7</td><td>605.2</td><td>1154.6</td><td>605.2</td><td>1154.6</td><td>+94.3%</td><td>+90.8%</td><td>+90.8%</td></tr><tr><td>80</td><td>Working</td><td>Yes</td><td>cold</td><td>1154.6</td><td>3391.2</td><td>1161.7</td><td>3407.9</td><td>1161.7</td><td>3407.9</td><td>+193.7%</td><td>+193.4%</td><td>+193.4%</td></tr><tr><td>80</td><td>Working</td><td>Yes</td><td>warm</td><td>1129.3</td><td>2344.6</td><td>1134.2</td><td>2423.9</td><td>1134.2</td><td>2423.9</td><td>+107.6%</td><td>+113.7%</td><td>+113.7%</td></tr><tr><td>100</td><td>Compact</td><td>No</td><td>cold</td><td>1442.5</td><td>3779.7</td><td>4539.2</td><td>4111.1</td><td>4539.2</td><td>4111.1</td><td>+162.0%</td><td>-9.4%</td><td>-9.4%</td></tr><tr><td>100</td><td>Compact</td><td>No</td><td>warm</td><td>1379.9</td><td>3000.3</td><td>1392.1</td><td>3018.0</td><td>1392.1</td><td>3018.0</td><td>+117.4%</td><td>+116.8%</td><td>+116.8%</td></tr><tr><td>100</td><td>Compact</td><td>Yes</td><td>cold</td><td>2149.3</td><td>5740.6</td><td>8917.8</td><td>5743.3</td><td>8917.8</td><td>5743.3</td><td>+167.1%</td><td>-35.6%</td><td>-35.6%</td></tr><tr><td>100</td><td>Compact</td><td>Yes</td><td>warm</td><td>2090.7</td><td>4701.6</td><td>5780.4</td><td>4874.2</td><td>5780.4</td><td>4874.2</td><td>+124.9%</td><td>-15.7%</td><td>-15.7%</td></tr><tr><td>100</td><td>Working</td><td>No</td><td>cold</td><td>661.4</td><td>1566.6</td><td>3379.0</td><td>1952.3</td><td>3379.0</td><td>1952.3</td><td>+136.9%</td><td>-42.2%</td><td>-42.2%</td></tr><tr><td>100</td><td>Working</td><td>No</td><td>warm</td><td>577.6</td><td>947.2</td><td>640.3</td><td>1089.1</td><td>640.3</td><td>1089.1</td><td>+64.0%</td><td>+70.1%</td><td>+70.1%</td></tr><tr><td>100</td><td>Working</td><td>Yes</td><td>cold</td><td>1282.2</td><td>3180.6</td><td>1311.8</td><td>3322.6</td><td>1311.8</td><td>3322.6</td><td>+148.1%</td><td>+153.3%</td><td>+153.3%</td></tr><tr><td>100</td><td>Working</td><td>Yes</td><td>warm</td><td>2072.4</td><td>1987.0</td><td>2730.1</td><td>2139.5</td><td>2730.1</td><td>2139.5</td><td>-4.1%</td><td>-21.6%</td><td>-21.6%</td></tr><tr><td>200</td><td>Compact</td><td>No</td><td>cold</td><td>2586.6</td><td>4879.4</td><td>9030.2</td><td>5021.1</td><td>9030.2</td><td>5021.1</td><td>+88.6%</td><td>-44.4%</td><td>-44.4%</td></tr><tr><td>200</td><td>Compact</td><td>No</td><td>warm</td><td>2516.5</td><td>3825.0</td><td>2748.6</td><td>3958.9</td><td>2748.6</td><td>3958.9</td><td>+52.0%</td><td>+44.0%</td><td>+44.0%</td></tr><tr><td>200</td><td>Compact</td><td>Yes</td><td>cold</td><td>4275.5</td><td>9227.0</td><td>9618.9</td><td>9743.5</td><td>9618.9</td><td>9743.5</td><td>+115.8%</td><td>+1.3%</td><td>+1.3%</td></tr><tr><td>200</td><td>Compact</td><td>Yes</td><td>warm</td><td>9460.1</td><td>6940.6</td><td>9786.7</td><td>9335.1</td><td>9786.7</td><td>9335.1</td><td>-26.6%</td><td>-4.6%</td><td>-4.6%</td></tr><tr><td>200</td><td>Working</td><td>No</td><td>cold</td><td>1539.6</td><td>3928.3</td><td>8127.9</td><td>4273.2</td><td>8127.9</td><td>4273.2</td><td>+155.2%</td><td>-47.4%</td><td>-47.4%</td></tr><tr><td>200</td><td>Working</td><td>No</td><td>warm</td><td>1449.8</td><td>2494.1</td><td>1583.2</td><td>2538.7</td><td>1583.2</td><td>2538.7</td><td>+72.0%</td><td>+60.4%</td><td>+60.4%</td></tr><tr><td>200</td><td>Working</td><td>Yes</td><td>cold</td><td>4691.1</td><td>8010.1</td><td>8585.2</td><td>8422.5</td><td>8585.2</td><td>8422.5</td><td>+70.8%</td><td>-1.9%</td><td>-1.9%</td></tr><tr><td>200</td><td>Working</td><td>Yes</td><td>warm</td><td>3076.2</td><td>5224.6</td><td>3567.9</td><td>5558.8</td><td>3567.9</td><td>5558.8</td><td>+69.8%</td><td>+55.8%</td><td>+55.8%</td></tr></tbody></table></div><h2>Individual PDF previews</h2><div class="scroll"><table><thead><tr><th>Cache</th><th>GH median ms</th><th>CF median ms</th><th>GH p95 ms</th><th>CF p95 ms</th><th>GH worst ms</th><th>CF worst ms</th><th>Median change</th><th>p95 change</th><th>Worst change</th></tr></thead><tbody><tr><td>cold</td><td>22.8</td><td>100.0</td><td>258.4</td><td>152.5</td><td>966.1</td><td>370.3</td><td>+338.1%</td><td>-41.0%</td><td>-61.7%</td></tr><tr><td>warm</td><td>19.8</td><td>46.1</td><td>33.4</td><td>169.4</td><td>76.2</td><td>199.2</td><td>+132.2%</td><td>+406.9%</td><td>+161.4%</td></tr></tbody></table></div><h2>Concurrent PDF users</h2><div class="scroll"><table><thead><tr><th>Users</th><th>Cache</th><th>Requests</th><th>GH median ms</th><th>CF median ms</th><th>GH p95 ms</th><th>CF p95 ms</th><th>GH worst ms</th><th>CF worst ms</th><th>CF HITs</th><th>Median change</th><th>p95 change</th><th>Worst change</th></tr></thead><tbody><tr><td>1</td><td>cold</td><td>3</td><td>172.1</td><td>147.5</td><td>182.0</td><td>242.5</td><td>182.0</td><td>242.5</td><td>0</td><td>-14.3%</td><td>+33.3%</td><td>+33.3%</td></tr><tr><td>1</td><td>warm</td><td>3</td><td>20.1</td><td>76.5</td><td>21.2</td><td>77.8</td><td>21.2</td><td>77.8</td><td>3</td><td>+281.1%</td><td>+267.0%</td><td>+267.0%</td></tr><tr><td>5</td><td>cold</td><td>15</td><td>30.5</td><td>91.1</td><td>85.1</td><td>211.9</td><td>85.1</td><td>211.9</td><td>12</td><td>+198.3%</td><td>+149.0%</td><td>+149.0%</td></tr><tr><td>5</td><td>warm</td><td>15</td><td>25.8</td><td>70.5</td><td>84.7</td><td>125.7</td><td>84.7</td><td>125.7</td><td>15</td><td>+172.7%</td><td>+48.5%</td><td>+48.5%</td></tr><tr><td>15</td><td>cold</td><td>45</td><td>34.0</td><td>111.1</td><td>126.0</td><td>223.0</td><td>131.2</td><td>403.6</td><td>25</td><td>+226.7%</td><td>+77.0%</td><td>+207.6%</td></tr><tr><td>15</td><td>warm</td><td>45</td><td>49.3</td><td>71.2</td><td>116.5</td><td>376.2</td><td>129.3</td><td>393.1</td><td>45</td><td>+44.5%</td><td>+222.9%</td><td>+203.9%</td></tr><tr><td>30</td><td>cold</td><td>90</td><td>73.7</td><td>106.6</td><td>178.4</td><td>254.5</td><td>191.3</td><td>279.2</td><td>65</td><td>+44.7%</td><td>+42.6%</td><td>+46.0%</td></tr><tr><td>30</td><td>warm</td><td>90</td><td>90.2</td><td>91.9</td><td>152.1</td><td>161.5</td><td>189.7</td><td>190.3</td><td>90</td><td>+1.9%</td><td>+6.2%</td><td>+0.3%</td></tr></tbody></table></div><h2>Cache evidence</h2><pre>{
+  &quot;generationWarmRequests&quot;: 2142,
+  &quot;generationWarmHits&quot;: 2142,
+  &quot;previewWarmRequests&quot;: 72,
+  &quot;previewWarmHits&quot;: 72,
+  &quot;previewColdMisses&quot;: 72,
+  &quot;fullyConfirmedWarm&quot;: true
+}</pre><h2>Three simultaneous 80-mark builds</h2><pre>{
+  &quot;baseline&quot;: {
+    &quot;logicalUsers&quot;: 3,
+    &quot;target&quot;: 80,
+    &quot;wallMs&quot;: 3981.665500000003,
+    &quot;perUserMs&quot;: [
+      3709.399999976158,
+      3584.6999999284744,
+      3633.7999999523163
+    ],
+    &quot;a4&quot;: true
+  },
+  &quot;staging&quot;: {
+    &quot;logicalUsers&quot;: 3,
+    &quot;target&quot;: 80,
+    &quot;wallMs&quot;: 3559.0046999999904,
+    &quot;perUserMs&quot;: [
+      3287.2000000476837,
+      3100.600000023842,
+      3233.2000000476837
+    ],
+    &quot;a4&quot;: true
+  }
+}</pre><h2>Actual runtime telemetry</h2><p>Tail values are actual staging execution data, at integer-ms precision; not a complete billing ledger. Zero means below the reported resolution, not free computation.</p><pre>{
+  &quot;events&quot;: 480,
+  &quot;outcomes&quot;: {
+    &quot;ok&quot;: 480
+  },
+  &quot;cpuMilliseconds&quot;: {
+    &quot;n&quot;: 480,
+    &quot;median&quot;: 1.0,
+    &quot;p95&quot;: 1,
+    &quot;max&quot;: 20
+  },
+  &quot;wallMilliseconds&quot;: {
+    &quot;n&quot;: 480,
+    &quot;median&quot;: 19.5,
+    &quot;p95&quot;: 127,
+    &quot;max&quot;: 250
+  },
+  &quot;colos&quot;: {
+    &quot;LHR&quot;: 480
+  },
+  &quot;scripts&quot;: [
+    &quot;pages-worker--26112365-preview&quot;
+  ],
+  &quot;exceptions&quot;: 0,
+  &quot;cpuTotalMilliseconds&quot;: 340,
+  &quot;above10ms&quot;: [
+    {
+      &quot;cpuTime&quot;: 12,
+      &quot;wallTime&quot;: 18,
+      &quot;path&quot;: &quot;/exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2017-june-q2.pdf&quot;,
+      &quot;outcome&quot;: &quot;ok&quot;
+    },
+    {
+      &quot;cpuTime&quot;: 20,
+      &quot;wallTime&quot;: 76,
+      &quot;path&quot;: &quot;/exams/answers/gcse/higher/p2/edexcel-1ma1-2h-2018-june-q6.pdf&quot;,
+      &quot;outcome&quot;: &quot;ok&quot;
+    }
+  ],
+  &quot;note&quot;: &quot;Live-tail subset; integer-ms precision; not a complete billing ledger.&quot;
+}</pre><h3>Cloudflare Analytics response</h3><pre>{
+  &quot;status&quot;: 200,
+  &quot;data&quot;: {
+    &quot;data&quot;: {
+      &quot;viewer&quot;: {
+        &quot;accounts&quot;: [
+          {
+            &quot;workersInvocationsAdaptive&quot;: []
+          }
+        ]
+      }
+    },
+    &quot;errors&quot;: null
+  }
+}</pre><h2>Dashboard usage and privacy confirmation</h2><p>Read-only dashboard inspection independently confirmed the R2 public development URL is disabled, no custom domain is assigned and Standard/Western Europe is retained. During the recent 30-minute test window the dashboard reported approximately 2.56k Class B operations, zero Class A operations and no errors. Earlier migration traffic is excluded from that window. Pages Metrics with Preview selected still had no data; account-wide Function billing totals remain unconfirmed.</p><p>The live-tail subset covers 480 successful executions, 340 reported CPU-ms in total, median/p95 1 ms and worst 20 ms. Two observations exceeded 10 ms (12 and 20 ms) without failure. Cloudflare documents CPU rollover; these successes do not guarantee Free-plan headroom for every future request. Consider the $5 Paid base for production headroom only after approval; no plan was purchased.</p><pre>{
+  &quot;checkedDate&quot;: &quot;2026-12-07&quot;,
+  &quot;method&quot;: &quot;Read-only signed-in Cloudflare dashboard inspection&quot;,
+  &quot;bucket&quot;: {
+    &quot;name&quot;: &quot;pymaths-pdfs&quot;,
+    &quot;location&quot;: &quot;Western Europe (WEUR)&quot;,
+    &quot;defaultStorageClass&quot;: &quot;Standard&quot;,
+    &quot;publicDevelopmentURL&quot;: &quot;Disabled&quot;,
+    &quot;customDomains&quot;: [],
+    &quot;privacyConfirmed&quot;: true
+  },
+  &quot;r2RecentUsage&quot;: {
+    &quot;window&quot;: &quot;Last 30 minutes, observed at approximately 21:55 GMT&quot;,
+    &quot;classAOperations&quot;: 0,
+    &quot;classBOperationsDisplayed&quot;: &quot;2.56k&quot;,
+    &quot;errors&quot;: &quot;No errors were returned in this time range&quot;,
+    &quot;note&quot;: &quot;Rounded, delayed dashboard totals; not an exact billing ledger. The storage chart has no recent-window sample, not an empty bucket.&quot;
+  },
+  &quot;r2DailyUsage&quot;: {
+    &quot;window&quot;: &quot;Last 24 hours&quot;,
+    &quot;classAOperationsDisplayed&quot;: &quot;9.61k&quot;,
+    &quot;classBOperationsDisplayed&quot;: &quot;51.52k&quot;,
+    &quot;note&quot;: &quot;Includes the original migration and existence probes, not staging alone. Historical 404s must not be counted as staging benchmark failures.&quot;
+  },
+  &quot;pagesPreviewMetrics&quot;: {
+    &quot;window&quot;: &quot;Last 24 hours&quot;,
+    &quot;status&quot;: &quot;No data available&quot;,
+    &quot;note&quot;: &quot;Preview explicitly selected; corroborates the empty Analytics API response. This does not mean no requests occurred.&quot;
+  },
+  &quot;changesMadeThroughDashboard&quot;: false
+}</pre><h2>Regression investigation and recommendation</h2><p><strong>Do not migrate the live domain yet.</strong> All warm PDF requests hit the edge cache, so cache misses do not explain warm regressions. Repeated warm responses report roughly 4–6 ms of Worker cache/header work and no R2 lookup. A targeted follow-up disabled live tailing and alternated ten warmed requests per host for three PDF sizes in Node and Chrome. All bytes matched SHA-256. Cloudflare remained slower, so logging or a failed cache is not the sole explanation.</p><p>In Chrome, median warm downloads ranged from 31.1–46.0 ms on Cloudflare versus 15.1–31.6 ms on GitHub. The tested connections negotiated HTTP/3 and HTTP/2 respectively; Node also showed a difference, so this is not established as an HTTP/3-only problem. The current exporter loads PDFs serially, accumulating per-object latency. For 200-mark working-space papers with answers, median network time rose from 2.22 to 4.42 seconds while non-network processing stayed close (0.82 vs 0.78 seconds). In some 80/100-mark cells browser processing also varied materially; those differences cannot be assigned to Cloudflare server CPU.</p><p>The apparently faster warm 200-mark compact+answers median includes two slow GitHub baseline observations (9.46/9.79 seconds). GitHub also achieved 3.94 seconds in that cell; keep the raw distribution visible. A later approved change could test bounded parallel loading while preserving question order; no such engine change was made here. Physical school iPad/Wi-Fi trials remain necessary.</p><pre>[
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 11690,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 15.293700000000172,
+      &quot;p95&quot;: 48.609100000000126,
+      &quot;min&quot;: 13.498800000000301,
+      &quot;max&quot;: 48.609100000000126
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 14.515800000000127,
+      &quot;p95&quot;: 47.559200000000146,
+      &quot;min&quot;: 11.746100000000297,
+      &quot;max&quot;: 47.559200000000146
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 11690,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 38.924099999999726,
+      &quot;p95&quot;: 92.28459999999995,
+      &quot;min&quot;: 24.610200000000077,
+      &quot;max&quot;: 92.28459999999995
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 37.13749999999982,
+      &quot;p95&quot;: 91.53060000000005,
+      &quot;min&quot;: 23.466699999999946,
+      &quot;max&quot;: 91.53060000000005
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 282100,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 20.652900000000045,
+      &quot;p95&quot;: 47.45739999999978,
+      &quot;min&quot;: 17.14319999999998,
+      &quot;max&quot;: 47.45739999999978
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 13.660300000000007,
+      &quot;p95&quot;: 17.483000000000175,
+      &quot;min&quot;: 11.855399999999918,
+      &quot;max&quot;: 17.483000000000175
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 282100,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 46.2786000000001,
+      &quot;p95&quot;: 102.8415,
+      &quot;min&quot;: 30.065099999999802,
+      &quot;max&quot;: 102.8415
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 40.32139999999981,
+      &quot;p95&quot;: 66.48049999999967,
+      &quot;min&quot;: 21.47069999999985,
+      &quot;max&quot;: 66.48049999999967
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 924524,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 27.897100000000137,
+      &quot;p95&quot;: 42.61340000000018,
+      &quot;min&quot;: 26.73790000000008,
+      &quot;max&quot;: 42.61340000000018
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 13.894099999999526,
+      &quot;p95&quot;: 15.09020000000055,
+      &quot;min&quot;: 12.201799999999821,
+      &quot;max&quot;: 15.09020000000055
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;node&quot;,
+    &quot;key&quot;: &quot;exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 924524,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 50.212900000000445,
+      &quot;p95&quot;: 115.22049999999945,
+      &quot;min&quot;: 38.792099999999664,
+      &quot;max&quot;: 115.22049999999945
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 31.369300000000294,
+      &quot;p95&quot;: 52.99129999999968,
+      &quot;min&quot;: 23.6229000000003,
+      &quot;max&quot;: 52.99129999999968
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: []
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 11690,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 15.100000023841858,
+      &quot;p95&quot;: 17.600000023841858,
+      &quot;min&quot;: 13.600000023841858,
+      &quot;max&quot;: 17.600000023841858
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 14.399999976158142,
+      &quot;p95&quot;: 17.199999928474426,
+      &quot;min&quot;: 13.100000023841858,
+      &quot;max&quot;: 17.199999928474426
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: [
+      &quot;h2&quot;
+    ]
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 11690,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 31.09999990463257,
+      &quot;p95&quot;: 56.39999997615814,
+      &quot;min&quot;: 27.299999952316284,
+      &quot;max&quot;: 56.39999997615814
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 30.299999952316284,
+      &quot;p95&quot;: 55.5,
+      &quot;min&quot;: 26.600000023841858,
+      &quot;max&quot;: 55.5
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: [
+      &quot;h3&quot;
+    ]
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 282100,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 21.800000071525574,
+      &quot;p95&quot;: 23.09999990463257,
+      &quot;min&quot;: 19.399999976158142,
+      &quot;max&quot;: 23.09999990463257
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 15.300000071525574,
+      &quot;p95&quot;: 16.600000023841858,
+      &quot;min&quot;: 13.899999976158142,
+      &quot;max&quot;: 16.600000023841858
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: [
+      &quot;h2&quot;
+    ]
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 282100,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 36.699999928474426,
+      &quot;p95&quot;: 57.60000002384186,
+      &quot;min&quot;: 33.5,
+      &quot;max&quot;: 57.60000002384186
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 28.199999928474426,
+      &quot;p95&quot;: 45,
+      &quot;min&quot;: 24.5,
+      &quot;max&quot;: 45
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: [
+      &quot;h3&quot;
+    ]
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf&quot;,
+    &quot;name&quot;: &quot;github&quot;,
+    &quot;bytes&quot;: 924524,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 31.600000023841858,
+      &quot;p95&quot;: 33.89999997615814,
+      &quot;min&quot;: 29.899999976158142,
+      &quot;max&quot;: 33.89999997615814
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 14.700000047683716,
+      &quot;p95&quot;: 16.40000009536743,
+      &quot;min&quot;: 14,
+      &quot;max&quot;: 16.40000009536743
+    },
+    &quot;cacheHits&quot;: 0,
+    &quot;protocols&quot;: [
+      &quot;h2&quot;
+    ]
+  },
+  {
+    &quot;client&quot;: &quot;chrome&quot;,
+    &quot;key&quot;: &quot;exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf&quot;,
+    &quot;name&quot;: &quot;cloudflare&quot;,
+    &quot;bytes&quot;: 924524,
+    &quot;totalMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 46,
+      &quot;p95&quot;: 71.5,
+      &quot;min&quot;: 40.700000047683716,
+      &quot;max&quot;: 71.5
+    },
+    &quot;ttfbMs&quot;: {
+      &quot;n&quot;: 10,
+      &quot;median&quot;: 26.199999928474426,
+      &quot;p95&quot;: 48.39999997615814,
+      &quot;min&quot;: 21.699999928474426,
+      &quot;max&quot;: 48.39999997615814
+    },
+    &quot;cacheHits&quot;: 10,
+    &quot;protocols&quot;: [
+      &quot;h3&quot;
+    ]
+  }
+]</pre><h2>Functional verification</h2><pre>{
+  &quot;integration&quot;: {
+    &quot;passed&quot;: true,
+    &quot;environment&quot;: &quot;https://r2-staging.pymaths-staging.pages.dev/&quot;,
+    &quot;exports&quot;: 32,
+    &quot;banks&quot;: 8,
+    &quot;existingReleaseUI&quot;: true,
+    &quot;calculatorViewports&quot;: 4,
+    &quot;games&quot;: true,
+    &quot;realGoogleSheets&quot;: true,
+    &quot;workerStats&quot;: null
+  },
+  &quot;materials&quot;: {
+    &quot;passed&quot;: true,
+    &quot;environment&quot;: &quot;https://r2-staging.pymaths-staging.pages.dev/&quot;,
+    &quot;sourceChecks&quot;: [
+      &quot;exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2025.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/pure/mark-schemes/ocr-y410-01-2025-ms.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/pure/answer-booklets/ocr-y410-01-2025-answer-booklet.pdf&quot;,
+      &quot;exams/source/gcse/higher/p3/edexcel-1ma1-3h-2025-june.pdf&quot;,
+      &quot;exams/source/gcse/higher/mark-schemes/p3/edexcel-1ma1-3h-2025-june-ms.pdf&quot;,
+      &quot;exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2025-june.pdf&quot;,
+      &quot;exams/source/gcse/foundation/mark-schemes/p3/edexcel-1ma1-3f-2025-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2025-june.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-1/ocr-mei/mark-schemes/p2/ocr-mei-h630-02-2025-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-1/ocr-mei/answer-booklets/p2/ocr-mei-h630-02-2025-june-answer-booklet.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2025-june.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-2/ocr-mei/mark-schemes/p2/ocr-mei-h640-02-2025-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-2/ocr-mei/answer-booklets/p2/ocr-mei-h640-02-2025-june-answer-booklet.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2024-june.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2024-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2024-june-answer-booklet.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf&quot;,
+      &quot;exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf&quot;,
+      &quot;exams/source/a-level-maths/year-2/ocr-mei/inserts/p3/ocr-mei-h640-03-2025-june-insert.pdf&quot;,
+      &quot;exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf&quot;,
+      &quot;exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2018-june-q3.pdf&quot;,
+      &quot;exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf&quot;,
+      &quot;exams/source/a-level-further-maths/year-1/numerical-methods/corrections/ocr-y414-01-2018-june-correction.pdf&quot;
+    ],
+    &quot;exports&quot;: [
+      {
+        &quot;working&quot;: false,
+        &quot;answers&quot;: false,
+        &quot;file&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-Questions.pdf&quot;,
+        &quot;answerFile&quot;: null,
+        &quot;headings&quot;: [
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks&quot;,
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks&quot;
+        ],
+        &quot;materials&quot;: [
+          &quot;exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf&quot;
+        ],
+        &quot;articleFetchedOnce&quot;: true
+      },
+      {
+        &quot;working&quot;: false,
+        &quot;answers&quot;: true,
+        &quot;file&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers.pdf&quot;,
+        &quot;answerFile&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers-Answers.pdf&quot;,
+        &quot;headings&quot;: [
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks&quot;,
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks&quot;
+        ],
+        &quot;materials&quot;: [
+          &quot;exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf&quot;
+        ],
+        &quot;articleFetchedOnce&quot;: true
+      },
+      {
+        &quot;working&quot;: true,
+        &quot;answers&quot;: false,
+        &quot;file&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Working-Questions.pdf&quot;,
+        &quot;answerFile&quot;: null,
+        &quot;headings&quot;: [
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks&quot;,
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks&quot;
+        ],
+        &quot;materials&quot;: [
+          &quot;exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf&quot;
+        ],
+        &quot;articleFetchedOnce&quot;: true
+      },
+      {
+        &quot;working&quot;: true,
+        &quot;answers&quot;: true,
+        &quot;file&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers.pdf&quot;,
+        &quot;answerFile&quot;: &quot;tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers-Answers.pdf&quot;,
+        &quot;headings&quot;: [
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks&quot;,
+          &quot;OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks&quot;
+        ],
+        &quot;materials&quot;: [
+          &quot;exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf&quot;
+        ],
+        &quot;articleFetchedOnce&quot;: true
+      }
+    ],
+    &quot;errors&quot;: [],
+    &quot;correctionBytesUnchanged&quot;: true,
+    &quot;banks&quot;: 8
+  }
+}</pre><h2>Regression tests and PDF checks</h2><p>231/231 JavaScript tests and 37/37 Python tests passed. All 54 staging sample PDFs passed A4, source-heading and ordering checks. Representative compact, working-space and official-answer pages were rendered and visually inspected.</p><h2>Calculator and navigation</h2><p>All 22 active Calculator keys, exact fraction/decimal arithmetic, BIDMAS, brackets, negative numbers, Ans, errors, keyboard and touch interactions passed against staging. Seven viewport sizes include desktop, iPad portrait/landscape and mobile. The homepage fourth card remains bottom-right on two-column layouts. These are Chrome viewport simulations, not physical Safari/iPad hardware tests.</p><h2>Deployed PDF delivery protocol</h2><p>The largest required PDF (4,121,311 bytes) passed complete SHA-256 verification and 30 concurrent warm suffix-range previews. HEAD, byte-exact 206 ranges, conditional ETag 304 and attachment downloads passed. POST was rejected. Worker source, migration manifest, admin importer and unknown PDFs returned 404.</p><p>Use the r2-staging preview URL above. This separate project has no production deployment or custom domain; its bare project hostname therefore returns 404 by design.</p><h2>Potential costs</h2><p>3.290 GB of Standard R2 fits the shared 10 GB-month allowance; R2 includes 10 million reads monthly and free egress. Above allowance, storage is $0.015/GB-month and reads $0.36/million. Pages Functions Free allows 100,000 daily requests and 10 ms CPU per invocation. Paid starts at $5/month including 10 million requests and 30 million CPU-ms; excess $0.30/million requests and $0.02/million CPU-ms. No paid plan was enabled.</p><p>5,000 worksheets/month at the measured fixture sizes mean approximately 220,000 Function requests for 80-mark papers with answers or 540,000 for 200-mark papers with answers, plus any inserts, previews and retries. Warm cache hits still invoke the Function, but avoid R2 reads. The estimates are not an invoice and assume unused shared allowances.</p><p><a href="https://developers.cloudflare.com/r2/pricing/">R2 pricing</a> · <a href="https://developers.cloudflare.com/workers/platform/pricing/">Workers and Pages Functions pricing</a></p><h2>Investigation flags</h2><pre>{
+  &quot;investigate&quot;: [
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1166.5,
+        &quot;p95&quot;: 1688.9000000953674,
+        &quot;min&quot;: 1147.8999999761581,
+        &quot;max&quot;: 1688.9000000953674
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2211.5999999046326,
+        &quot;p95&quot;: 2778.100000023842,
+        &quot;min&quot;: 1619.1000000238419,
+        &quot;max&quot;: 2778.100000023842
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 89.59279896310609,
+        &quot;p95&quot;: 64.49168096790635,
+        &quot;max&quot;: 64.49168096790635
+      },
+      &quot;medianRatio&quot;: 1.895927989631061,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1725,
+        &quot;p95&quot;: 4701.100000023842,
+        &quot;min&quot;: 1615.6999999284744,
+        &quot;max&quot;: 4701.100000023842
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 4488.600000023842,
+        &quot;p95&quot;: 4749.300000071526,
+        &quot;min&quot;: 4420.899999976158,
+        &quot;max&quot;: 4749.300000071526
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 160.20869565355605,
+        &quot;p95&quot;: 1.0252919539562926,
+        &quot;max&quot;: 1.0252919539562926
+      },
+      &quot;medianRatio&quot;: 2.6020869565355604,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1694.7999999523163,
+        &quot;p95&quot;: 1719.1999999284744,
+        &quot;min&quot;: 1632,
+        &quot;max&quot;: 1719.1999999284744
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3427,
+        &quot;p95&quot;: 3713,
+        &quot;min&quot;: 3203.2000000476837,
+        &quot;max&quot;: 3713
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 102.20675006469317,
+        &quot;p95&quot;: 115.97254537892482,
+        &quot;max&quot;: 115.97254537892482
+      },
+      &quot;medianRatio&quot;: 2.0220675006469317,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 559.3999999761581,
+        &quot;p95&quot;: 3344.5,
+        &quot;min&quot;: 537.4000000953674,
+        &quot;max&quot;: 3344.5
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1731.6000000238419,
+        &quot;p95&quot;: 1782.7000000476837,
+        &quot;min&quot;: 1701,
+        &quot;max&quot;: 1782.7000000476837
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 209.54594209825586,
+        &quot;p95&quot;: -46.697563161976866,
+        &quot;max&quot;: -46.697563161976866
+      },
+      &quot;medianRatio&quot;: 3.0954594209825586,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1154.6000000238419,
+        &quot;p95&quot;: 1161.7000000476837,
+        &quot;min&quot;: 1097.5,
+        &quot;max&quot;: 1161.7000000476837
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3391.1999999284744,
+        &quot;p95&quot;: 3407.899999976158,
+        &quot;min&quot;: 3258.600000023842,
+        &quot;max&quot;: 3407.899999976158
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 193.71210807712177,
+        &quot;p95&quot;: 193.35456656936177,
+        &quot;max&quot;: 193.35456656936177
+      },
+      &quot;medianRatio&quot;: 2.9371210807712176,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 80,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1129.2999999523163,
+        &quot;p95&quot;: 1134.2000000476837,
+        &quot;min&quot;: 1113.5,
+        &quot;max&quot;: 1134.2000000476837
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2344.600000023842,
+        &quot;p95&quot;: 2423.899999976158,
+        &quot;min&quot;: 2200.399999976158,
+        &quot;max&quot;: 2423.899999976158
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 107.61533694526172,
+        &quot;p95&quot;: 113.71010402700169,
+        &quot;max&quot;: 113.71010402700169
+      },
+      &quot;medianRatio&quot;: 2.076153369452617,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 100,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1442.5,
+        &quot;p95&quot;: 4539.200000047684,
+        &quot;min&quot;: 1371.3999999761581,
+        &quot;max&quot;: 4539.200000047684
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3779.7000000476837,
+        &quot;p95&quot;: 4111.100000023842,
+        &quot;min&quot;: 3732.5,
+        &quot;max&quot;: 4111.100000023842
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 162.02426343484808,
+        &quot;p95&quot;: -9.431177300390921,
+        &quot;max&quot;: -9.431177300390921
+      },
+      &quot;medianRatio&quot;: 2.620242634348481,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 100,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1379.8999999761581,
+        &quot;p95&quot;: 1392.0999999046326,
+        &quot;min&quot;: 1306.2999999523163,
+        &quot;max&quot;: 1392.0999999046326
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3000.2999999523163,
+        &quot;p95&quot;: 3018,
+        &quot;min&quot;: 2982.7000000476837,
+        &quot;max&quot;: 3018
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 117.42879918864811,
+        &quot;p95&quot;: 116.79477050547746,
+        &quot;max&quot;: 116.79477050547746
+      },
+      &quot;medianRatio&quot;: 2.174287991886481,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 100,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2149.2999999523163,
+        &quot;p95&quot;: 8917.799999952316,
+        &quot;min&quot;: 2021.5,
+        &quot;max&quot;: 8917.799999952316
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 5740.599999904633,
+        &quot;p95&quot;: 5743.299999952316,
+        &quot;min&quot;: 5687.899999976158,
+        &quot;max&quot;: 5743.299999952316
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 167.0916112237469,
+        &quot;p95&quot;: -35.5973446367599,
+        &quot;max&quot;: -35.5973446367599
+      },
+      &quot;medianRatio&quot;: 2.6709161122374687,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 100,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2090.6999999284744,
+        &quot;p95&quot;: 5780.399999976158,
+        &quot;min&quot;: 2044,
+        &quot;max&quot;: 5780.399999976158
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 4701.600000023842,
+        &quot;p95&quot;: 4874.200000047684,
+        &quot;min&quot;: 4518.199999928474,
+        &quot;max&quot;: 4874.200000047684
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 124.88161860547615,
+        &quot;p95&quot;: -15.677115769362192,
+        &quot;max&quot;: -15.677115769362192
+      },
+      &quot;medianRatio&quot;: 2.2488161860547615,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 100,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1282.2000000476837,
+        &quot;p95&quot;: 1311.7999999523163,
+        &quot;min&quot;: 1264.1000000238419,
+        &quot;max&quot;: 1311.7999999523163
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3180.600000023842,
+        &quot;p95&quot;: 3322.600000023842,
+        &quot;min&quot;: 3165.2000000476837,
+        &quot;max&quot;: 3322.600000023842
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 148.05802526170322,
+        &quot;p95&quot;: 153.28556183447307,
+        &quot;max&quot;: 153.28556183447307
+      },
+      &quot;medianRatio&quot;: 2.480580252617032,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2586.600000023842,
+        &quot;p95&quot;: 9030.200000047684,
+        &quot;min&quot;: 2489.2000000476837,
+        &quot;max&quot;: 9030.200000047684
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 4879.400000095367,
+        &quot;p95&quot;: 5021.099999904633,
+        &quot;min&quot;: 4780.200000047684,
+        &quot;max&quot;: 5021.099999904633
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 88.64145983338715,
+        &quot;p95&quot;: -44.39658036501829,
+        &quot;max&quot;: -44.39658036501829
+      },
+      &quot;medianRatio&quot;: 1.8864145983338714,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2516.5,
+        &quot;p95&quot;: 2748.5999999046326,
+        &quot;min&quot;: 2427.100000023842,
+        &quot;max&quot;: 2748.5999999046326
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3825,
+        &quot;p95&quot;: 3958.899999976158,
+        &quot;min&quot;: 3811.899999976158,
+        &quot;max&quot;: 3958.899999976158
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 51.99682098152196,
+        &quot;p95&quot;: 44.033326061031765,
+        &quot;max&quot;: 44.033326061031765
+      },
+      &quot;medianRatio&quot;: 1.5199682098152196,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: false,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 4275.5,
+        &quot;p95&quot;: 9618.899999976158,
+        &quot;min&quot;: 4129.699999928474,
+        &quot;max&quot;: 9618.899999976158
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 9227,
+        &quot;p95&quot;: 9743.5,
+        &quot;min&quot;: 9164.099999904633,
+        &quot;max&quot;: 9743.5
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 115.81101625540873,
+        &quot;p95&quot;: 1.2953664142901027,
+        &quot;max&quot;: 1.2953664142901027
+      },
+      &quot;medianRatio&quot;: 2.1581101625540873,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1539.6000000238419,
+        &quot;p95&quot;: 8127.900000095367,
+        &quot;min&quot;: 1406.1999999284744,
+        &quot;max&quot;: 8127.900000095367
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3928.2999999523163,
+        &quot;p95&quot;: 4273.200000047684,
+        &quot;min&quot;: 3900.4000000953674,
+        &quot;max&quot;: 4273.200000047684
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 155.15068848346866,
+        &quot;p95&quot;: -47.425534270875076,
+        &quot;max&quot;: -47.425534270875076
+      },
+      &quot;medianRatio&quot;: 2.5515068848346867,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: false,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 1449.7999999523163,
+        &quot;p95&quot;: 1583.2000000476837,
+        &quot;min&quot;: 1382.6999999284744,
+        &quot;max&quot;: 1583.2000000476837
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 2494.100000023842,
+        &quot;p95&quot;: 2538.7000000476837,
+        &quot;min&quot;: 2486.7000000476837,
+        &quot;max&quot;: 2538.7000000476837
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 72.03062492108377,
+        &quot;p95&quot;: 60.35245073087555,
+        &quot;max&quot;: 60.35245073087555
+      },
+      &quot;medianRatio&quot;: 1.7203062492108376,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;cold&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 4691.099999904633,
+        &quot;p95&quot;: 8585.200000047684,
+        &quot;min&quot;: 3128.5,
+        &quot;max&quot;: 8585.200000047684
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 8010.099999904633,
+        &quot;p95&quot;: 8422.5,
+        &quot;min&quot;: 7531.200000047684,
+        &quot;max&quot;: 8422.5
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 70.75099656940746,
+        &quot;p95&quot;: -1.895121838125845,
+        &quot;max&quot;: -1.895121838125845
+      },
+      &quot;medianRatio&quot;: 1.7075099656940746,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;target&quot;: 200,
+      &quot;working&quot;: true,
+      &quot;answers&quot;: true,
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 3076.2000000476837,
+        &quot;p95&quot;: 3567.899999976158,
+        &quot;min&quot;: 3011.100000023842,
+        &quot;max&quot;: 3567.899999976158
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 5224.600000023842,
+        &quot;p95&quot;: 5558.800000071526,
+        &quot;min&quot;: 5003,
+        &quot;max&quot;: 5558.800000071526
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 69.83941226002393,
+        &quot;p95&quot;: 55.80033072980384,
+        &quot;max&quot;: 55.80033072980384
+      },
+      &quot;medianRatio&quot;: 1.6983941226002393,
+      &quot;investigate&quot;: true
+    }
+  ],
+  &quot;previewWarnings&quot;: [
+    {
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 72,
+        &quot;median&quot;: 19.84060000000045,
+        &quot;p95&quot;: 33.42789999999991,
+        &quot;min&quot;: 13.107700000000023,
+        &quot;max&quot;: 76.2016000000001
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 72,
+        &quot;median&quot;: 46.0626000000002,
+        &quot;p95&quot;: 169.4359999999997,
+        &quot;min&quot;: 25.9991,
+        &quot;max&quot;: 199.22830000000067
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 132.1633418344161,
+        &quot;p95&quot;: 406.87000978224825,
+        &quot;max&quot;: 161.44897220005933
+      },
+      &quot;stagingTTFB&quot;: {
+        &quot;n&quot;: 72,
+        &quot;median&quot;: 25.513100000000122,
+        &quot;p95&quot;: 43.88810000000012,
+        &quot;min&quot;: 21.822400000000926,
+        &quot;max&quot;: 119.46679999999992
+      },
+      &quot;investigate&quot;: true
+    }
+  ],
+  &quot;concurrencyWarnings&quot;: [
+    {
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;logicalUsers&quot;: 1,
+      &quot;requests&quot;: 3,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 20.075499999977183,
+        &quot;p95&quot;: 21.213300000003073,
+        &quot;min&quot;: 19.12369999999646,
+        &quot;max&quot;: 21.213300000003073
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 3,
+        &quot;median&quot;: 76.49869999999646,
+        &quot;p95&quot;: 77.8466999999946,
+        &quot;min&quot;: 66.64750000002095,
+        &quot;max&quot;: 77.8466999999946
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 281.0550173100715,
+        &quot;p95&quot;: 266.9711926007897,
+        &quot;max&quot;: 266.9711926007897
+      },
+      &quot;baselineWallMs&quot;: 60.71450000000186,
+      &quot;stagingWallMs&quot;: 221.1636999999755,
+      &quot;stagingCacheHits&quot;: 3,
+      &quot;investigate&quot;: true
+    },
+    {
+      &quot;phase&quot;: &quot;warm&quot;,
+      &quot;logicalUsers&quot;: 15,
+      &quot;requests&quot;: 45,
+      &quot;baseline&quot;: {
+        &quot;n&quot;: 45,
+        &quot;median&quot;: 49.2846000000136,
+        &quot;p95&quot;: 116.51449999999022,
+        &quot;min&quot;: 20.394100000034086,
+        &quot;max&quot;: 129.3405999999959
+      },
+      &quot;staging&quot;: {
+        &quot;n&quot;: 45,
+        &quot;median&quot;: 71.24030000000494,
+        &quot;p95&quot;: 376.1721999999718,
+        &quot;min&quot;: 32.21950000000652,
+        &quot;max&quot;: 393.1125999999931
+      },
+      &quot;percentDifference&quot;: {
+        &quot;median&quot;: 44.548804291777316,
+        &quot;p95&quot;: 222.854408678751,
+        &quot;max&quot;: 203.9359644226218
+      },
+      &quot;baselineWallMs&quot;: 243.289700000023,
+      &quot;stagingWallMs&quot;: 544.8800000000047,
+      &quot;stagingCacheHits&quot;: 45,
+      &quot;investigate&quot;: true
+    }
+  ]
+}</pre><h2>Limits and unchanged production</h2><ul><li>Single computer and UK/LHR connection; logical concurrency, not independent physical iPads.</li><li>Three generation repeats per cell: p95 equals worst observed sample, not a production SLA.</li><li>GitHub CDN cold state cannot be forced; Cloudflare cold partitions deliberately bypass this Worker cache.</li><li>Tail captures a subset at integer-ms precision; Analytics returned no rows, so account-wide billable totals are not confirmed.</li><li>No billing plan, DNS, GitHub Pages, repository main or R2 public-access settings changed.</li></ul></html>

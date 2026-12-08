@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-12-07",
+  "milestone": "R2 examination PDF copy and independent verification completed",
+  "evidenceSource": "User-supplied successful migration output; no remote verification rerun by the agent",
+  "bucket": "pymaths-pdfs",
+  "storageClass": "Standard",
+  "location": "Western Europe",
+  "publicAccess": "Disabled (reported by user)",
+  "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+  "questions": 3116,
+  "individualPDFReferences": 9348,
+  "objects": 9755,
+  "bytes": 3289545141,
+  "bulkUpload": { "success": true, "processed": 9755, "uploaded-verified": 9734, "skipped-verified": 21, "fullPass": true },
+  "independentVerification": { "success": true, "processed": 9755, "existing-verified": 9755, "fullPass": true },
+  "localAndGitHubOriginalsPreserved": true,
+  "websiteCutover": false,
+  "cloudflareStagingDeployed": false
+}

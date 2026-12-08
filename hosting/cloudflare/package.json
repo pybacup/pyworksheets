@@ -1,0 +1,12 @@
+{
+  "name": "pymaths-cloudflare-tools",
+  "private": true,
+  "version": "1.0.0-rc.1",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node ../../tools/r2/build-pages.cjs",
+    "build:production": "node ../../tools/r2/build-pages.cjs ../../tmp/cloudflare-pages/production/site --production",
+    "deploy:production": "wrangler --cwd production pages deploy ../../../tmp/cloudflare-pages/production/site --project-name pymaths-production --branch main"
+  },
+  "devDependencies": { "wrangler": "4.171.0", "miniflare": "4.20260730.0" }
+}

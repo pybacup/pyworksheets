@@ -1,0 +1,13 @@
+{
+  "name": "pymaths-staging",
+  "pages_build_output_dir": "../../tmp/cloudflare-pages/site",
+  "compatibility_date": "2026-07-30",
+  "r2_buckets": [{ "binding": "EXAM_PDFS", "bucket_name": "pymaths-pdfs" }],
+  "vars": { "PY_ENV": "staging", "PDF_CACHE_NAMESPACE": "verified-v1", "ENABLE_BENCHMARKS": "true" },
+  "env": {
+    "preview": {
+      "r2_buckets": [{ "binding": "EXAM_PDFS", "bucket_name": "pymaths-pdfs" }],
+      "vars": { "PY_ENV": "staging", "PDF_CACHE_NAMESPACE": "verified-v1", "ENABLE_BENCHMARKS": "true" }
+    }
+  }
+}

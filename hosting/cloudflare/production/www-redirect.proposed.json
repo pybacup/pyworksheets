@@ -1,0 +1,21 @@
+{
+  "status": "PROPOSED ONLY — not applied",
+  "description": "Preserve the existing www-to-apex website canonicalisation; leave all /exams/ requests on their original host for same-origin PDF delivery.",
+  "requires": "Explicit migration approval, www Pages domain active with valid TLS, www DNS proxied, and review of existing zone HTTP rules",
+  "phase": "http_request_dynamic_redirect",
+  "rule": {
+    "action": "redirect",
+    "expression": "(http.host eq \"www.pymaths.co.uk\" and not starts_with(http.request.uri.path, \"/exams/\"))",
+    "action_parameters": {
+      "from_value": {
+        "status_code": 302,
+        "target_url": { "expression": "concat(\"https://pymaths.co.uk\", http.request.uri.path)" },
+        "preserve_query_string": true
+      }
+    },
+    "enabled": true,
+    "description": "PY Maths www website canonicalisation — reversible cutover"
+  },
+  "after_stability": "Change 302 to the existing 301 behaviour only after verification and approval. Never redirect /exams/ PDF requests between hosts.",
+  "rollback": "Disable only this newly created rule; restore the five saved GitHub DNS records as DNS only. Do not delete unrelated rules."
+}

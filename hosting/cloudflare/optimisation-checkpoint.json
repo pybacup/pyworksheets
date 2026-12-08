@@ -1,0 +1,10 @@
+{
+  "verified": true,
+  "files": 60,
+  "checkpointManifestSHA256": "b50fe5da85dad143cd0a3629669113b947118fd958a843651001d26c6cba3453",
+  "originalDeployment": "0b4a4047-344d-4d2f-be8c-8867c754135f",
+  "originalURL": "https://0b4a4047.pymaths-staging.pages.dev/",
+  "localBundle": "tmp/cloudflare-pages/checkpoints/2026-12-08-before-optimisation/site",
+  "note": "Keep the ignored local checkpoint. It restores the original staging bundle without Git commits or touching DNS. Cloudflare may expire old remote deployments; the local copy remains restorable.",
+  "restoreCommand": "node tmp/cloudflare-tools/node_modules/wrangler/bin/wrangler.js --cwd hosting/cloudflare pages deploy ../../tmp/cloudflare-pages/checkpoints/2026-12-08-before-optimisation/site --project-name pymaths-staging --branch r2-staging --commit-dirty=true"
+}

@@ -1,0 +1,4971 @@
+{
+  "generatedAt": "2026-12-07T21:56:55.121633+00:00",
+  "stagingURL": "https://r2-staging.pymaths-staging.pages.dev/",
+  "deployment": "0b4a4047-344d-4d2f-be8c-8867c754135f",
+  "gitHEAD": "aa6cf4fd6b693877ae0b8179fbc03d6606eb9653",
+  "build": {
+    "stagingOnly": true,
+    "output": "C:\\Users\\pybac\\Documents\\pyworksheets\\tmp\\cloudflare-pages\\site",
+    "files": 55,
+    "totalBytes": 7547156,
+    "pdfFiles": 0,
+    "r2Objects": 9755,
+    "r2Bytes": 3289545141,
+    "questionCount": 3116,
+    "manifestSHA256": "8dd3007578f59ce395775ec22f62cb2d1508a9ce6757037483f64f8f8fb0fdb4",
+    "indexSHA256": "bf6b26af39ddc211208c791b582d5be6806dcbd0fdfc22d0e9f7389fe518ac6c",
+    "workerBytes": 1520726,
+    "staticFiles": [
+      {
+        "path": "assets/calculator.css",
+        "size": 8181,
+        "sha256": "c350605a8e73b3beb92313b19d28a74a474c4923299c05e8a1b4f121fd8848ad"
+      },
+      {
+        "path": "assets/calculator.js",
+        "size": 4814,
+        "sha256": "7942a5a95d6562f474e8496f85547f332d3085b8c9b501f1737324ecada9254e"
+      },
+      {
+        "path": "assets/equivalent-match-core.js",
+        "size": 2965,
+        "sha256": "1fb5a5a7ba644115248ec0f0ac8e280bddc3738d08afa9476606c8301981251e"
+      },
+      {
+        "path": "assets/equivalent-match.css",
+        "size": 755,
+        "sha256": "50b2343ad957ffaddc9eff97c7d634efb106a9459a09d2815060c99efe9719ca"
+      },
+      {
+        "path": "assets/equivalent-match.js",
+        "size": 6256,
+        "sha256": "1a07048cb0f9a5c92b2c595e00bc24850aedb3a5b5b0b1692a7396997a70d072"
+      },
+      {
+        "path": "assets/exams/browse.js",
+        "size": 16531,
+        "sha256": "93d4eefcd94d0183c443410a38b69e626735e3afc8b375ce1417fc018ba08920"
+      },
+      {
+        "path": "assets/exams/core.js",
+        "size": 5858,
+        "sha256": "2da6e2578d59da9403089d612fc0c44662e2890776dc254ab494b7ce1d9a3412"
+      },
+      {
+        "path": "assets/exams/exams.css",
+        "size": 16898,
+        "sha256": "a34e63c3d86bc6446656f335eb23cf75d9b766e37231b9bbe1d9028765cb56a0"
+      },
+      {
+        "path": "assets/exams/multiselect.js",
+        "size": 4091,
+        "sha256": "42d0a498262b4465d6ca98f1186bc4eb63dc6df04fe14a152626cf86d0e9781a"
+      },
+      {
+        "path": "assets/exams/practice.js",
+        "size": 7562,
+        "sha256": "d109695929e2d460ac067a9e4bebcbc7dc67a5002292b59cb88dd33450e05404"
+      },
+      {
+        "path": "assets/exams/selection.js",
+        "size": 4569,
+        "sha256": "e15b0dafcd6914f66a9e68f245f5bf459ca99cbd6b4c8772a798d851ef8308ab"
+      },
+      {
+        "path": "assets/exams/shared.js",
+        "size": 1699,
+        "sha256": "35b676e22108e6cc75655acb856575e13b42579615367f7e40d1586b9696eaf3"
+      },
+      {
+        "path": "assets/favicon.svg",
+        "size": 347,
+        "sha256": "b89564b3342508035d11e709f60bbdf92fabfa9f466e06ea9ed17b8bcd7345a6"
+      },
+      {
+        "path": "assets/fraction-frenzy-core.js",
+        "size": 6427,
+        "sha256": "66435726030a0578046316d053eebc7d01d909d7c313b30a9451bc4e38f9ae70"
+      },
+      {
+        "path": "assets/fraction-frenzy.css",
+        "size": 9721,
+        "sha256": "589bfd311604747aa212ee4fc31b3c271fd11476c846fbcec9cb694e2bff2503"
+      },
+      {
+        "path": "assets/fraction-frenzy.js",
+        "size": 8618,
+        "sha256": "f0007f052edae05ab49e0689d363ffabb725242c06e4f68f8eb72b50dbcdf8c8"
+      },
+      {
+        "path": "assets/games-catalogue.css",
+        "size": 2625,
+        "sha256": "721f755b27508138c92eb5461c17d2e04583fe2347c6376ac2721cc5d9517690"
+      },
+      {
+        "path": "assets/games-catalogue.js",
+        "size": 1914,
+        "sha256": "82116186bd6e3745b58f250043be620a02eff749bafc4e971b714dd846a54d06"
+      },
+      {
+        "path": "assets/landing.css",
+        "size": 7495,
+        "sha256": "efe2d24e0ac32df9f5722a5580b942b2d73dfc82426b28b1a87740b11e5fe6d4"
+      },
+      {
+        "path": "assets/negative-blaster-core.js",
+        "size": 5671,
+        "sha256": "1e3229bb7a85ddefcc022d2ae89cfe915843f58e46845ddb88bc0b54de9cbc69"
+      },
+      {
+        "path": "assets/negative-blaster.css",
+        "size": 7398,
+        "sha256": "0efc7c437223650c6128cd0eaa5d49834bc549fb8fd800dcc1a11f86313df909"
+      },
+      {
+        "path": "assets/negative-blaster.js",
+        "size": 11423,
+        "sha256": "bf2ea8e2384ba7bc4e8a20fdcad33dcda1d6d42ec81c29376fefc5414fd43aa4"
+      },
+      {
+        "path": "assets/py-maths-logo-teal-amber.png",
+        "size": 505705,
+        "sha256": "fbe8c3eb113dda61f635ded6db7877222171bf9bc8091a507eede49a21b2db2b"
+      },
+      {
+        "path": "assets/py-maths-logo.png",
+        "size": 1096294,
+        "sha256": "3b2a7a99059a86479264c96515e95e897d54b3436061185b2668e5266290e6f8"
+      },
+      {
+        "path": "assets/standard-form-core.js",
+        "size": 4348,
+        "sha256": "48ce7e0feb98214027c4d07174ed97a75b899ce71967118f5abd064f3acd99b6"
+      },
+      {
+        "path": "assets/standard-form-match.css",
+        "size": 6558,
+        "sha256": "0e0d1e9d9c250e2f231534444d241d17555756b583f319a0dc23768ad7d85c7d"
+      },
+      {
+        "path": "assets/standard-form-match.js",
+        "size": 6006,
+        "sha256": "afd7cf2590865288082a94acf35d197454a0c86b02d8ab54b53b7a016ebf3cd8"
+      },
+      {
+        "path": "assets/vendor/README.md",
+        "size": 291,
+        "sha256": "e642643cf875fbe05750685b9abd1b60fbb14f7d27106d77c2d9a98020e60fb4"
+      },
+      {
+        "path": "assets/vendor/pdf-lib/LICENSE.md",
+        "size": 1070,
+        "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+      },
+      {
+        "path": "assets/vendor/pdf-lib/pdf-lib.min.js",
+        "size": 525099,
+        "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+      },
+      {
+        "path": "assets/worksheets-theme.css",
+        "size": 1967,
+        "sha256": "97cff190f41ac66d57c4afa4f85a99599e1f616edc4788935d6eacc16d1635d4"
+      },
+      {
+        "path": "calculator.html",
+        "size": 2141,
+        "sha256": "bfa31f55782cb1e997f32d65c88b5f2f0ce3f4c32293888452c4d54e6f0a075a"
+      },
+      {
+        "path": "exams/data/exam-index.json",
+        "size": 3586277,
+        "sha256": "bf6b26af39ddc211208c791b582d5be6806dcbd0fdfc22d0e9f7389fe518ac6c"
+      },
+      {
+        "path": "fell-results/app.js",
+        "size": 7506,
+        "sha256": "98a3a57fae0bd3f218763c16c4ee4bbaf8fc8b598716405f79919dae3ee47751"
+      },
+      {
+        "path": "fell-results/data/races.json",
+        "size": 351,
+        "sha256": "95d029a81b92a85742d9ab7f59174db60cabddcabd8a1cc9609a710458380493"
+      },
+      {
+        "path": "fell-results/data/results/pike-fell/2026.json",
+        "size": 11123,
+        "sha256": "93945726f92f3047f9306e1f26ba1fa8975cfc9bae039c6fb009a61c36972d03"
+      },
+      {
+        "path": "fell-results/index.html",
+        "size": 1784,
+        "sha256": "449d0800bbebd955e9ec742c7456eff6ed7f83275a4dd1853c57779da30ded31"
+      },
+      {
+        "path": "fell-results/race.html",
+        "size": 741,
+        "sha256": "f958cd8a4838f185a1763324cfdbc3513c27cf6ad9a101d5580629bc4dffbbf5"
+      },
+      {
+        "path": "fell-results/styles.css",
+        "size": 5451,
+        "sha256": "e7ea869327fdfc6a4d4ed8c7650600b24187aab7fb10ab34583cd3112c1b2d92"
+      },
+      {
+        "path": "fraction-frenzy.html",
+        "size": 5792,
+        "sha256": "f7fb438b3d0e5d940c21d8c0ee4d2a5956fd5f45c688dcecaf5673ad3c38f7f9"
+      },
+      {
+        "path": "games.html",
+        "size": 7407,
+        "sha256": "2fcdffa24feaad8a664639fa8159ccfe6a2264e7a42d83245034d40800f89994"
+      },
+      {
+        "path": "games/equivalent-fraction-match.html",
+        "size": 4431,
+        "sha256": "319299927656312fef62c1a4acf5395ee765f506793a439a6a7c775eebde3535"
+      },
+      {
+        "path": "games/equivalent-ratio-match.html",
+        "size": 4227,
+        "sha256": "7eb6bfd9175e2fb9c631fed6f5a0dcbcedfa68fe9f6a02effcd8d853543cf869"
+      },
+      {
+        "path": "games/factor-frenzy.html",
+        "size": 26001,
+        "sha256": "e609fa8eec95973ae86d01e8824b85e2a3f920896480800e5f494fb05d3c1c94"
+      },
+      {
+        "path": "games/standard-form-rush.html",
+        "size": 20170,
+        "sha256": "67182776cb5fa3004f34aa297c7df5b44154d0dad2a8d0fa934efcf6aa08146d"
+      },
+      {
+        "path": "index.html",
+        "size": 4398,
+        "sha256": "f9a9b7dd027a84e774a08f1ab7917f9ca9041df741e4379f31ab60f8c29616e2"
+      },
+      {
+        "path": "negative-blaster.html",
+        "size": 5531,
+        "sha256": "907e53cb3b74e2f9c55a8589c1f67a4709253536390436a3c301118db51f6c4e"
+      },
+      {
+        "path": "pyexams.html",
+        "size": 8217,
+        "sha256": "aa960eb6d59df099874538ef979bbc3ef12bc306db2a7547e8e6ae1906fd892e"
+      },
+      {
+        "path": "standard-form-match.html",
+        "size": 4177,
+        "sha256": "70906577a540fd1e9904bc8b87ae624197d2ae68b26ed1a2f89a2d1f2c21120e"
+      },
+      {
+        "path": "worksheets.html",
+        "size": 31161,
+        "sha256": "bb62a760d5e46d554426c232691a87a9c169fa12468e24f8c0a06258f58a567c"
+      },
+      {
+        "path": "_worker.js",
+        "size": 1520726,
+        "sha256": "fef1852edd2ab29d4f3a69ac6618ef3f3cfa5687f0786d7c325725efc26b9630"
+      },
+      {
+        "path": "_routes.json",
+        "size": 128,
+        "sha256": "23671fe41ebbd38f8125b4693064ff51384a14c6f5ee08d836bd25e19e61fb1f"
+      },
+      {
+        "path": "_headers",
+        "size": 125,
+        "sha256": "f536c9c2fe93b54e3fb3547af9fe55a09de2b414b02caf5115b61b8297c9b2d7"
+      },
+      {
+        "path": "robots.txt",
+        "size": 26,
+        "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+      },
+      {
+        "path": "404.html",
+        "size": 109,
+        "sha256": "7ed9f52d9b9d35a892091043c2c7a83908e7148c66edceb5ae85742ea86ed0e1"
+      }
+    ]
+  },
+  "banks": [
+    [
+      "A-Level Further Maths / Year 1 / Pure",
+      72,
+      8,
+      "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      72,
+      72,
+      72
+    ],
+    [
+      "GCSE Maths / Higher",
+      997,
+      45,
+      "2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      997,
+      997,
+      997
+    ],
+    [
+      "GCSE Maths / Foundation",
+      1260,
+      45,
+      "2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      1260,
+      1260,
+      1260
+    ],
+    [
+      "A-Level Maths / Year 1",
+      197,
+      16,
+      "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      197,
+      197,
+      197
+    ],
+    [
+      "A-Level Maths / Year 2",
+      363,
+      24,
+      "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      363,
+      363,
+      363
+    ],
+    [
+      "A-Level Further Maths / Year 2 / Pure",
+      116,
+      7,
+      "2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      116,
+      116,
+      116
+    ],
+    [
+      "A-Level Further Maths / Year 1 / Numerical Methods",
+      60,
+      8,
+      "2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      60,
+      60,
+      60
+    ],
+    [
+      "A-Level Further Maths / Year 2 / Numerical Methods",
+      51,
+      7,
+      "2019, 2020, 2021, 2022, 2023, 2024, 2025",
+      51,
+      51,
+      51
+    ]
+  ],
+  "benchmarks": {
+    "baseline": "https://pymaths.co.uk/",
+    "staging": "https://r2-staging.pymaths-staging.pages.dev/",
+    "rows": [
+      {
+        "target": 20,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 320.89999997615814,
+          "p95": 1150.8000000715256,
+          "min": 270.7000000476837,
+          "max": 1150.8000000715256
+        },
+        "staging": {
+          "n": 3,
+          "median": 469.89999997615814,
+          "p95": 819,
+          "min": 466.60000002384186,
+          "max": 819
+        },
+        "percentDifference": {
+          "median": 46.43191025586483,
+          "p95": -28.832116792744458,
+          "max": -28.832116792744458
+        },
+        "medianRatio": 1.4643191025586482,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 290.3000000715256,
+          "p95": 348.10000002384186,
+          "min": 236.70000004768372,
+          "max": 348.10000002384186
+        },
+        "staging": {
+          "n": 3,
+          "median": 338.59999990463257,
+          "p95": 338.7999999523163,
+          "min": 311.39999997615814,
+          "max": 338.7999999523163
+        },
+        "percentDifference": {
+          "median": 16.637960668689836,
+          "p95": -2.67164609907745,
+          "max": -2.67164609907745
+        },
+        "medianRatio": 1.1663796066868983,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 577.3999999761581,
+          "p95": 1093.5,
+          "min": 546.6999999284744,
+          "max": 1093.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 879.8999999761581,
+          "p95": 883.3000000715256,
+          "min": 800.2000000476837,
+          "max": 883.3000000715256
+        },
+        "percentDifference": {
+          "median": 52.39002424878607,
+          "p95": -19.222679463052074,
+          "max": -19.222679463052074
+        },
+        "medianRatio": 1.5239002424878607,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 551,
+          "p95": 554.2000000476837,
+          "min": 532.1000000238419,
+          "max": 554.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 560.3999999761581,
+          "p95": 617.6000000238419,
+          "min": 560,
+          "max": 617.6000000238419
+        },
+        "percentDifference": {
+          "median": 1.705989106380788,
+          "p95": 11.439913383382022,
+          "max": 11.439913383382022
+        },
+        "medianRatio": 1.0170598910638078,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 196.09999990463257,
+          "p95": 787.6000000238419,
+          "min": 176.5,
+          "max": 787.6000000238419
+        },
+        "staging": {
+          "n": 3,
+          "median": 339.89999997615814,
+          "p95": 343.6999999284744,
+          "min": 320.7999999523163,
+          "max": 343.6999999284744
+        },
+        "percentDifference": {
+          "median": 73.32993377942807,
+          "p95": -56.36109701395758,
+          "max": -56.36109701395758
+        },
+        "medianRatio": 1.7332993377942807,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 196,
+          "p95": 200.60000002384186,
+          "min": 185.70000004768372,
+          "max": 200.60000002384186
+        },
+        "staging": {
+          "n": 3,
+          "median": 181.5,
+          "p95": 222.30000007152557,
+          "min": 179,
+          "max": 222.30000007152557
+        },
+        "percentDifference": {
+          "median": -7.3979591836734695,
+          "p95": 10.817547380411073,
+          "max": 10.817547380411073
+        },
+        "medianRatio": 0.9260204081632653,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 418.60000002384186,
+          "p95": 438.10000002384186,
+          "min": 408.10000002384186,
+          "max": 438.10000002384186
+        },
+        "staging": {
+          "n": 3,
+          "median": 690.7000000476837,
+          "p95": 705.7999999523163,
+          "min": 673.2000000476837,
+          "max": 705.7999999523163
+        },
+        "percentDifference": {
+          "median": 65.00238891742572,
+          "p95": 61.10477058066787,
+          "max": 61.10477058066787
+        },
+        "medianRatio": 1.6500238891742571,
+        "investigate": false
+      },
+      {
+        "target": 20,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 416,
+          "p95": 437.3000000715256,
+          "min": 401.2999999523163,
+          "max": 437.3000000715256
+        },
+        "staging": {
+          "n": 3,
+          "median": 415.5,
+          "p95": 482.59999990463257,
+          "min": 397.7999999523163,
+          "max": 482.59999990463257
+        },
+        "percentDifference": {
+          "median": -0.1201923076923077,
+          "p95": 10.359021227006092,
+          "max": 10.359021227006092
+        },
+        "medianRatio": 0.9987980769230769,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1300.3000000715256,
+          "p95": 2936.5,
+          "min": 1289.6000000238419,
+          "max": 2936.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 1346.5,
+          "p95": 1417.5999999046326,
+          "min": 1253,
+          "max": 1417.5999999046326
+        },
+        "percentDifference": {
+          "median": 3.553026219021234,
+          "p95": -51.72484250282198,
+          "max": -51.72484250282198
+        },
+        "medianRatio": 1.0355302621902123,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1266.5,
+          "p95": 1392.5,
+          "min": 1250.5999999046326,
+          "max": 1392.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 894.6000000238419,
+          "p95": 994.9000000953674,
+          "min": 821.5,
+          "max": 994.9000000953674
+        },
+        "percentDifference": {
+          "median": -29.364390049440043,
+          "p95": -28.552962291176485,
+          "max": -28.552962291176485
+        },
+        "medianRatio": 0.7063560995055995,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 2919.6999999284744,
+          "p95": 4807.199999928474,
+          "min": 2034.5999999046326,
+          "max": 4807.199999928474
+        },
+        "staging": {
+          "n": 3,
+          "median": 2351.2000000476837,
+          "p95": 2578.6999999284744,
+          "min": 2336.5,
+          "max": 2578.6999999284744
+        },
+        "percentDifference": {
+          "median": -19.471178542135068,
+          "p95": -46.35754701350386,
+          "max": -46.35754701350386
+        },
+        "medianRatio": 0.8052882145786493,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2079.6999999284744,
+          "p95": 2181.100000023842,
+          "min": 2064.100000023842,
+          "max": 2181.100000023842
+        },
+        "staging": {
+          "n": 3,
+          "median": 1479,
+          "p95": 1637.7999999523163,
+          "min": 1465.7999999523163,
+          "max": 1637.7999999523163
+        },
+        "percentDifference": {
+          "median": -28.883973647599838,
+          "p95": -24.909449363421515,
+          "max": -24.909449363421515
+        },
+        "medianRatio": 0.7111602635240016,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 565.3999999761581,
+          "p95": 2602.2999999523163,
+          "min": 547.2999999523163,
+          "max": 2602.2999999523163
+        },
+        "staging": {
+          "n": 3,
+          "median": 879.5999999046326,
+          "p95": 1148.5999999046326,
+          "min": 861.4000000953674,
+          "max": 1148.5999999046326
+        },
+        "percentDifference": {
+          "median": 55.57127696174808,
+          "p95": -55.86212197188337,
+          "max": -55.86212197188337
+        },
+        "medianRatio": 1.5557127696174808,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 568.3999999761581,
+          "p95": 583.3000000715256,
+          "min": 563.1000000238419,
+          "max": 583.3000000715256
+        },
+        "staging": {
+          "n": 3,
+          "median": 532.3000000715256,
+          "p95": 604.2000000476837,
+          "min": 519.2000000476837,
+          "max": 604.2000000476837
+        },
+        "percentDifference": {
+          "median": -6.351161137604997,
+          "p95": 3.583061884724042,
+          "max": 3.583061884724042
+        },
+        "medianRatio": 0.93648838862395,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1356.1000000238419,
+          "p95": 1395,
+          "min": 1125.3999999761581,
+          "max": 1395
+        },
+        "staging": {
+          "n": 3,
+          "median": 1976.8999999761581,
+          "p95": 2044.7000000476837,
+          "min": 1821.4000000953674,
+          "max": 2044.7000000476837
+        },
+        "percentDifference": {
+          "median": 45.778334926731205,
+          "p95": 46.57347670592715,
+          "max": 46.57347670592715
+        },
+        "medianRatio": 1.457783349267312,
+        "investigate": false
+      },
+      {
+        "target": 50,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1345.8000000715256,
+          "p95": 2671.5,
+          "min": 1209.7999999523163,
+          "max": 2671.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 1206.6000000238419,
+          "p95": 1321.2000000476837,
+          "min": 1165.1999999284744,
+          "max": 1321.2000000476837
+        },
+        "percentDifference": {
+          "median": -10.343290239284116,
+          "p95": -50.54463784212301,
+          "max": -50.54463784212301
+        },
+        "medianRatio": 0.8965670976071588,
+        "investigate": false
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1401.7000000476837,
+          "p95": 5124.800000071526,
+          "min": 1187.1000000238419,
+          "max": 5124.800000071526
+        },
+        "staging": {
+          "n": 3,
+          "median": 2341.7000000476837,
+          "p95": 3373.0999999046326,
+          "min": 2177.2000000476837,
+          "max": 3373.0999999046326
+        },
+        "percentDifference": {
+          "median": 67.06142540971838,
+          "p95": -34.18084608457784,
+          "max": -34.18084608457784
+        },
+        "medianRatio": 1.6706142540971838,
+        "investigate": false
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1166.5,
+          "p95": 1688.9000000953674,
+          "min": 1147.8999999761581,
+          "max": 1688.9000000953674
+        },
+        "staging": {
+          "n": 3,
+          "median": 2211.5999999046326,
+          "p95": 2778.100000023842,
+          "min": 1619.1000000238419,
+          "max": 2778.100000023842
+        },
+        "percentDifference": {
+          "median": 89.59279896310609,
+          "p95": 64.49168096790635,
+          "max": 64.49168096790635
+        },
+        "medianRatio": 1.895927989631061,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1725,
+          "p95": 4701.100000023842,
+          "min": 1615.6999999284744,
+          "max": 4701.100000023842
+        },
+        "staging": {
+          "n": 3,
+          "median": 4488.600000023842,
+          "p95": 4749.300000071526,
+          "min": 4420.899999976158,
+          "max": 4749.300000071526
+        },
+        "percentDifference": {
+          "median": 160.20869565355605,
+          "p95": 1.0252919539562926,
+          "max": 1.0252919539562926
+        },
+        "medianRatio": 2.6020869565355604,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1694.7999999523163,
+          "p95": 1719.1999999284744,
+          "min": 1632,
+          "max": 1719.1999999284744
+        },
+        "staging": {
+          "n": 3,
+          "median": 3427,
+          "p95": 3713,
+          "min": 3203.2000000476837,
+          "max": 3713
+        },
+        "percentDifference": {
+          "median": 102.20675006469317,
+          "p95": 115.97254537892482,
+          "max": 115.97254537892482
+        },
+        "medianRatio": 2.0220675006469317,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 559.3999999761581,
+          "p95": 3344.5,
+          "min": 537.4000000953674,
+          "max": 3344.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 1731.6000000238419,
+          "p95": 1782.7000000476837,
+          "min": 1701,
+          "max": 1782.7000000476837
+        },
+        "percentDifference": {
+          "median": 209.54594209825586,
+          "p95": -46.697563161976866,
+          "max": -46.697563161976866
+        },
+        "medianRatio": 3.0954594209825586,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 563.5,
+          "p95": 605.2000000476837,
+          "min": 539.8000000715256,
+          "max": 605.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 1094.7000000476837,
+          "p95": 1154.6000000238419,
+          "min": 1088.3000000715256,
+          "max": 1154.6000000238419
+        },
+        "percentDifference": {
+          "median": 94.26796806524999,
+          "p95": 90.77990745751337,
+          "max": 90.77990745751337
+        },
+        "medianRatio": 1.9426796806525,
+        "investigate": false
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1154.6000000238419,
+          "p95": 1161.7000000476837,
+          "min": 1097.5,
+          "max": 1161.7000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 3391.1999999284744,
+          "p95": 3407.899999976158,
+          "min": 3258.600000023842,
+          "max": 3407.899999976158
+        },
+        "percentDifference": {
+          "median": 193.71210807712177,
+          "p95": 193.35456656936177,
+          "max": 193.35456656936177
+        },
+        "medianRatio": 2.9371210807712176,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1129.2999999523163,
+          "p95": 1134.2000000476837,
+          "min": 1113.5,
+          "max": 1134.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 2344.600000023842,
+          "p95": 2423.899999976158,
+          "min": 2200.399999976158,
+          "max": 2423.899999976158
+        },
+        "percentDifference": {
+          "median": 107.61533694526172,
+          "p95": 113.71010402700169,
+          "max": 113.71010402700169
+        },
+        "medianRatio": 2.076153369452617,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1442.5,
+          "p95": 4539.200000047684,
+          "min": 1371.3999999761581,
+          "max": 4539.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 3779.7000000476837,
+          "p95": 4111.100000023842,
+          "min": 3732.5,
+          "max": 4111.100000023842
+        },
+        "percentDifference": {
+          "median": 162.02426343484808,
+          "p95": -9.431177300390921,
+          "max": -9.431177300390921
+        },
+        "medianRatio": 2.620242634348481,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1379.8999999761581,
+          "p95": 1392.0999999046326,
+          "min": 1306.2999999523163,
+          "max": 1392.0999999046326
+        },
+        "staging": {
+          "n": 3,
+          "median": 3000.2999999523163,
+          "p95": 3018,
+          "min": 2982.7000000476837,
+          "max": 3018
+        },
+        "percentDifference": {
+          "median": 117.42879918864811,
+          "p95": 116.79477050547746,
+          "max": 116.79477050547746
+        },
+        "medianRatio": 2.174287991886481,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 2149.2999999523163,
+          "p95": 8917.799999952316,
+          "min": 2021.5,
+          "max": 8917.799999952316
+        },
+        "staging": {
+          "n": 3,
+          "median": 5740.599999904633,
+          "p95": 5743.299999952316,
+          "min": 5687.899999976158,
+          "max": 5743.299999952316
+        },
+        "percentDifference": {
+          "median": 167.0916112237469,
+          "p95": -35.5973446367599,
+          "max": -35.5973446367599
+        },
+        "medianRatio": 2.6709161122374687,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2090.6999999284744,
+          "p95": 5780.399999976158,
+          "min": 2044,
+          "max": 5780.399999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 4701.600000023842,
+          "p95": 4874.200000047684,
+          "min": 4518.199999928474,
+          "max": 4874.200000047684
+        },
+        "percentDifference": {
+          "median": 124.88161860547615,
+          "p95": -15.677115769362192,
+          "max": -15.677115769362192
+        },
+        "medianRatio": 2.2488161860547615,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 661.4000000953674,
+          "p95": 3379,
+          "min": 617.6999999284744,
+          "max": 3379
+        },
+        "staging": {
+          "n": 3,
+          "median": 1566.6000000238419,
+          "p95": 1952.2999999523163,
+          "min": 1556.1999999284744,
+          "max": 1952.2999999523163
+        },
+        "percentDifference": {
+          "median": 136.8612034771626,
+          "p95": -42.22255105201787,
+          "max": -42.22255105201787
+        },
+        "medianRatio": 2.3686120347716257,
+        "investigate": false
+      },
+      {
+        "target": 100,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 577.6000000238419,
+          "p95": 640.2999999523163,
+          "min": 576.5,
+          "max": 640.2999999523163
+        },
+        "staging": {
+          "n": 3,
+          "median": 947.2000000476837,
+          "p95": 1089.1000000238419,
+          "min": 926.9000000953674,
+          "max": 1089.1000000238419
+        },
+        "percentDifference": {
+          "median": 63.98891966907647,
+          "p95": 70.09214432374638,
+          "max": 70.09214432374638
+        },
+        "medianRatio": 1.6398891966907647,
+        "investigate": false
+      },
+      {
+        "target": 100,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1282.2000000476837,
+          "p95": 1311.7999999523163,
+          "min": 1264.1000000238419,
+          "max": 1311.7999999523163
+        },
+        "staging": {
+          "n": 3,
+          "median": 3180.600000023842,
+          "p95": 3322.600000023842,
+          "min": 3165.2000000476837,
+          "max": 3322.600000023842
+        },
+        "percentDifference": {
+          "median": 148.05802526170322,
+          "p95": 153.28556183447307,
+          "max": 153.28556183447307
+        },
+        "medianRatio": 2.480580252617032,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2072.399999976158,
+          "p95": 2730.100000023842,
+          "min": 1256.2000000476837,
+          "max": 2730.100000023842
+        },
+        "staging": {
+          "n": 3,
+          "median": 1987,
+          "p95": 2139.5,
+          "min": 1982.8999999761581,
+          "max": 2139.5
+        },
+        "percentDifference": {
+          "median": -4.120826094245349,
+          "p95": -21.632907220200146,
+          "max": -21.632907220200146
+        },
+        "medianRatio": 0.9587917390575466,
+        "investigate": false
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 2586.600000023842,
+          "p95": 9030.200000047684,
+          "min": 2489.2000000476837,
+          "max": 9030.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 4879.400000095367,
+          "p95": 5021.099999904633,
+          "min": 4780.200000047684,
+          "max": 5021.099999904633
+        },
+        "percentDifference": {
+          "median": 88.64145983338715,
+          "p95": -44.39658036501829,
+          "max": -44.39658036501829
+        },
+        "medianRatio": 1.8864145983338714,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2516.5,
+          "p95": 2748.5999999046326,
+          "min": 2427.100000023842,
+          "max": 2748.5999999046326
+        },
+        "staging": {
+          "n": 3,
+          "median": 3825,
+          "p95": 3958.899999976158,
+          "min": 3811.899999976158,
+          "max": 3958.899999976158
+        },
+        "percentDifference": {
+          "median": 51.99682098152196,
+          "p95": 44.033326061031765,
+          "max": 44.033326061031765
+        },
+        "medianRatio": 1.5199682098152196,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 4275.5,
+          "p95": 9618.899999976158,
+          "min": 4129.699999928474,
+          "max": 9618.899999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 9227,
+          "p95": 9743.5,
+          "min": 9164.099999904633,
+          "max": 9743.5
+        },
+        "percentDifference": {
+          "median": 115.81101625540873,
+          "p95": 1.2953664142901027,
+          "max": 1.2953664142901027
+        },
+        "medianRatio": 2.1581101625540873,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 9460.100000023842,
+          "p95": 9786.699999928474,
+          "min": 3940.7999999523163,
+          "max": 9786.699999928474
+        },
+        "staging": {
+          "n": 3,
+          "median": 6940.600000023842,
+          "p95": 9335.100000023842,
+          "min": 6614.300000071526,
+          "max": 9335.100000023842
+        },
+        "percentDifference": {
+          "median": -26.632910857111977,
+          "p95": -4.61442569924421,
+          "max": -4.61442569924421
+        },
+        "medianRatio": 0.7336708914288802,
+        "investigate": false
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1539.6000000238419,
+          "p95": 8127.900000095367,
+          "min": 1406.1999999284744,
+          "max": 8127.900000095367
+        },
+        "staging": {
+          "n": 3,
+          "median": 3928.2999999523163,
+          "p95": 4273.200000047684,
+          "min": 3900.4000000953674,
+          "max": 4273.200000047684
+        },
+        "percentDifference": {
+          "median": 155.15068848346866,
+          "p95": -47.425534270875076,
+          "max": -47.425534270875076
+        },
+        "medianRatio": 2.5515068848346867,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1449.7999999523163,
+          "p95": 1583.2000000476837,
+          "min": 1382.6999999284744,
+          "max": 1583.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 2494.100000023842,
+          "p95": 2538.7000000476837,
+          "min": 2486.7000000476837,
+          "max": 2538.7000000476837
+        },
+        "percentDifference": {
+          "median": 72.03062492108377,
+          "p95": 60.35245073087555,
+          "max": 60.35245073087555
+        },
+        "medianRatio": 1.7203062492108376,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 4691.099999904633,
+          "p95": 8585.200000047684,
+          "min": 3128.5,
+          "max": 8585.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 8010.099999904633,
+          "p95": 8422.5,
+          "min": 7531.200000047684,
+          "max": 8422.5
+        },
+        "percentDifference": {
+          "median": 70.75099656940746,
+          "p95": -1.895121838125845,
+          "max": -1.895121838125845
+        },
+        "medianRatio": 1.7075099656940746,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 3076.2000000476837,
+          "p95": 3567.899999976158,
+          "min": 3011.100000023842,
+          "max": 3567.899999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 5224.600000023842,
+          "p95": 5558.800000071526,
+          "min": 5003,
+          "max": 5558.800000071526
+        },
+        "percentDifference": {
+          "median": 69.83941226002393,
+          "p95": 55.80033072980384,
+          "max": 55.80033072980384
+        },
+        "medianRatio": 1.6983941226002393,
+        "investigate": true
+      }
+    ],
+    "previews": [
+      {
+        "phase": "cold",
+        "baseline": {
+          "n": 72,
+          "median": 22.829100000000835,
+          "p95": 258.35299999999995,
+          "min": 14.368599999999788,
+          "max": 966.0692999999992
+        },
+        "staging": {
+          "n": 72,
+          "median": 100.02520000000004,
+          "p95": 152.51929999999993,
+          "min": 75.60560000000078,
+          "max": 370.2776
+        },
+        "percentDifference": {
+          "median": 338.147802585281,
+          "p95": -40.96476526303161,
+          "max": -61.671735143638216
+        },
+        "stagingTTFB": {
+          "n": 72,
+          "median": 89.23269999999866,
+          "p95": 126.44159999999988,
+          "min": 69.49589999999989,
+          "max": 349.90649999999994
+        },
+        "investigate": false
+      },
+      {
+        "phase": "warm",
+        "baseline": {
+          "n": 72,
+          "median": 19.84060000000045,
+          "p95": 33.42789999999991,
+          "min": 13.107700000000023,
+          "max": 76.2016000000001
+        },
+        "staging": {
+          "n": 72,
+          "median": 46.0626000000002,
+          "p95": 169.4359999999997,
+          "min": 25.9991,
+          "max": 199.22830000000067
+        },
+        "percentDifference": {
+          "median": 132.1633418344161,
+          "p95": 406.87000978224825,
+          "max": 161.44897220005933
+        },
+        "stagingTTFB": {
+          "n": 72,
+          "median": 25.513100000000122,
+          "p95": 43.88810000000012,
+          "min": 21.822400000000926,
+          "max": 119.46679999999992
+        },
+        "investigate": true
+      }
+    ],
+    "concurrency": [
+      {
+        "phase": "cold",
+        "logicalUsers": 1,
+        "requests": 3,
+        "baseline": {
+          "n": 3,
+          "median": 172.09370000002673,
+          "p95": 182.01339999999618,
+          "min": 119.00380000000587,
+          "max": 182.01339999999618
+        },
+        "staging": {
+          "n": 3,
+          "median": 147.50969999999506,
+          "p95": 242.54910000000382,
+          "min": 103.13280000002123,
+          "max": 242.54910000000382
+        },
+        "percentDifference": {
+          "median": -14.285241121567987,
+          "p95": 33.258924892347984,
+          "max": 33.258924892347984
+        },
+        "baselineWallMs": 473.5202000000281,
+        "stagingWallMs": 493.5891999999876,
+        "stagingCacheHits": 0,
+        "investigate": false
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 1,
+        "requests": 3,
+        "baseline": {
+          "n": 3,
+          "median": 20.075499999977183,
+          "p95": 21.213300000003073,
+          "min": 19.12369999999646,
+          "max": 21.213300000003073
+        },
+        "staging": {
+          "n": 3,
+          "median": 76.49869999999646,
+          "p95": 77.8466999999946,
+          "min": 66.64750000002095,
+          "max": 77.8466999999946
+        },
+        "percentDifference": {
+          "median": 281.0550173100715,
+          "p95": 266.9711926007897,
+          "max": 266.9711926007897
+        },
+        "baselineWallMs": 60.71450000000186,
+        "stagingWallMs": 221.1636999999755,
+        "stagingCacheHits": 3,
+        "investigate": true
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 5,
+        "requests": 15,
+        "baseline": {
+          "n": 15,
+          "median": 30.543599999975413,
+          "p95": 85.09570000000531,
+          "min": 18.418899999989662,
+          "max": 85.09570000000531
+        },
+        "staging": {
+          "n": 15,
+          "median": 91.12030000000959,
+          "p95": 211.8918999999878,
+          "min": 36.930899999977555,
+          "max": 211.8918999999878
+        },
+        "percentDifference": {
+          "median": 198.32861876164873,
+          "p95": 149.0042387570401,
+          "max": 149.0042387570401
+        },
+        "baselineWallMs": 150.85080000001471,
+        "stagingWallMs": 389.8498000000254,
+        "stagingCacheHits": 12,
+        "investigate": false
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 5,
+        "requests": 15,
+        "baseline": {
+          "n": 15,
+          "median": 25.84580000001006,
+          "p95": 84.66120000003139,
+          "min": 17.803399999975227,
+          "max": 84.66120000003139
+        },
+        "staging": {
+          "n": 15,
+          "median": 70.47989999997662,
+          "p95": 125.73680000001332,
+          "min": 33.478599999973085,
+          "max": 125.73680000001332
+        },
+        "percentDifference": {
+          "median": 172.69382259380322,
+          "p95": 48.517620822722456,
+          "max": 48.517620822722456
+        },
+        "baselineWallMs": 132.73509999999078,
+        "stagingWallMs": 269.1702000000514,
+        "stagingCacheHits": 15,
+        "investigate": false
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 15,
+        "requests": 45,
+        "baseline": {
+          "n": 45,
+          "median": 34.01480000000447,
+          "p95": 126.00329999998212,
+          "min": 19.746099999989383,
+          "max": 131.20079999999143
+        },
+        "staging": {
+          "n": 45,
+          "median": 111.12719999998808,
+          "p95": 223.01030000002356,
+          "min": 39.39369999995688,
+          "max": 403.56609999999637
+        },
+        "percentDifference": {
+          "median": 226.70249420832542,
+          "p95": 76.98766619608789,
+          "max": 207.5942372302781
+        },
+        "baselineWallMs": 196.6031999999541,
+        "stagingWallMs": 579.8398999999627,
+        "stagingCacheHits": 25,
+        "investigate": false
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 15,
+        "requests": 45,
+        "baseline": {
+          "n": 45,
+          "median": 49.2846000000136,
+          "p95": 116.51449999999022,
+          "min": 20.394100000034086,
+          "max": 129.3405999999959
+        },
+        "staging": {
+          "n": 45,
+          "median": 71.24030000000494,
+          "p95": 376.1721999999718,
+          "min": 32.21950000000652,
+          "max": 393.1125999999931
+        },
+        "percentDifference": {
+          "median": 44.548804291777316,
+          "p95": 222.854408678751,
+          "max": 203.9359644226218
+        },
+        "baselineWallMs": 243.289700000023,
+        "stagingWallMs": 544.8800000000047,
+        "stagingCacheHits": 45,
+        "investigate": true
+      },
+      {
+        "phase": "cold",
+        "logicalUsers": 30,
+        "requests": 90,
+        "baseline": {
+          "n": 90,
+          "median": 73.68499999999767,
+          "p95": 178.4493000000366,
+          "min": 25.371500000008382,
+          "max": 191.25110000005225
+        },
+        "staging": {
+          "n": 90,
+          "median": 106.60450000001583,
+          "p95": 254.45260000001872,
+          "min": 42.336499999975786,
+          "max": 279.1982999999891
+        },
+        "percentDifference": {
+          "median": 44.6759856144659,
+          "p95": 42.590976820848574,
+          "max": 45.9851995622053
+        },
+        "baselineWallMs": 356.0577999999514,
+        "stagingWallMs": 479.91600000002654,
+        "stagingCacheHits": 65,
+        "investigate": false
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 30,
+        "requests": 90,
+        "baseline": {
+          "n": 90,
+          "median": 90.24640000000363,
+          "p95": 152.1021999999648,
+          "min": 24.73420000000624,
+          "max": 189.6821999999811
+        },
+        "staging": {
+          "n": 90,
+          "median": 91.92029999999795,
+          "p95": 161.46400000003632,
+          "min": 36.68959999998333,
+          "max": 190.31579999998212
+        },
+        "percentDifference": {
+          "median": 1.8548108290128489,
+          "p95": 6.15494055975107,
+          "max": 0.33403239734729334
+        },
+        "baselineWallMs": 355.76640000002226,
+        "stagingWallMs": 372.201699999976,
+        "stagingCacheHits": 90,
+        "investigate": false
+      }
+    ],
+    "investigate": [
+      {
+        "target": 80,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1166.5,
+          "p95": 1688.9000000953674,
+          "min": 1147.8999999761581,
+          "max": 1688.9000000953674
+        },
+        "staging": {
+          "n": 3,
+          "median": 2211.5999999046326,
+          "p95": 2778.100000023842,
+          "min": 1619.1000000238419,
+          "max": 2778.100000023842
+        },
+        "percentDifference": {
+          "median": 89.59279896310609,
+          "p95": 64.49168096790635,
+          "max": 64.49168096790635
+        },
+        "medianRatio": 1.895927989631061,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1725,
+          "p95": 4701.100000023842,
+          "min": 1615.6999999284744,
+          "max": 4701.100000023842
+        },
+        "staging": {
+          "n": 3,
+          "median": 4488.600000023842,
+          "p95": 4749.300000071526,
+          "min": 4420.899999976158,
+          "max": 4749.300000071526
+        },
+        "percentDifference": {
+          "median": 160.20869565355605,
+          "p95": 1.0252919539562926,
+          "max": 1.0252919539562926
+        },
+        "medianRatio": 2.6020869565355604,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1694.7999999523163,
+          "p95": 1719.1999999284744,
+          "min": 1632,
+          "max": 1719.1999999284744
+        },
+        "staging": {
+          "n": 3,
+          "median": 3427,
+          "p95": 3713,
+          "min": 3203.2000000476837,
+          "max": 3713
+        },
+        "percentDifference": {
+          "median": 102.20675006469317,
+          "p95": 115.97254537892482,
+          "max": 115.97254537892482
+        },
+        "medianRatio": 2.0220675006469317,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 559.3999999761581,
+          "p95": 3344.5,
+          "min": 537.4000000953674,
+          "max": 3344.5
+        },
+        "staging": {
+          "n": 3,
+          "median": 1731.6000000238419,
+          "p95": 1782.7000000476837,
+          "min": 1701,
+          "max": 1782.7000000476837
+        },
+        "percentDifference": {
+          "median": 209.54594209825586,
+          "p95": -46.697563161976866,
+          "max": -46.697563161976866
+        },
+        "medianRatio": 3.0954594209825586,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1154.6000000238419,
+          "p95": 1161.7000000476837,
+          "min": 1097.5,
+          "max": 1161.7000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 3391.1999999284744,
+          "p95": 3407.899999976158,
+          "min": 3258.600000023842,
+          "max": 3407.899999976158
+        },
+        "percentDifference": {
+          "median": 193.71210807712177,
+          "p95": 193.35456656936177,
+          "max": 193.35456656936177
+        },
+        "medianRatio": 2.9371210807712176,
+        "investigate": true
+      },
+      {
+        "target": 80,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1129.2999999523163,
+          "p95": 1134.2000000476837,
+          "min": 1113.5,
+          "max": 1134.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 2344.600000023842,
+          "p95": 2423.899999976158,
+          "min": 2200.399999976158,
+          "max": 2423.899999976158
+        },
+        "percentDifference": {
+          "median": 107.61533694526172,
+          "p95": 113.71010402700169,
+          "max": 113.71010402700169
+        },
+        "medianRatio": 2.076153369452617,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1442.5,
+          "p95": 4539.200000047684,
+          "min": 1371.3999999761581,
+          "max": 4539.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 3779.7000000476837,
+          "p95": 4111.100000023842,
+          "min": 3732.5,
+          "max": 4111.100000023842
+        },
+        "percentDifference": {
+          "median": 162.02426343484808,
+          "p95": -9.431177300390921,
+          "max": -9.431177300390921
+        },
+        "medianRatio": 2.620242634348481,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1379.8999999761581,
+          "p95": 1392.0999999046326,
+          "min": 1306.2999999523163,
+          "max": 1392.0999999046326
+        },
+        "staging": {
+          "n": 3,
+          "median": 3000.2999999523163,
+          "p95": 3018,
+          "min": 2982.7000000476837,
+          "max": 3018
+        },
+        "percentDifference": {
+          "median": 117.42879918864811,
+          "p95": 116.79477050547746,
+          "max": 116.79477050547746
+        },
+        "medianRatio": 2.174287991886481,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 2149.2999999523163,
+          "p95": 8917.799999952316,
+          "min": 2021.5,
+          "max": 8917.799999952316
+        },
+        "staging": {
+          "n": 3,
+          "median": 5740.599999904633,
+          "p95": 5743.299999952316,
+          "min": 5687.899999976158,
+          "max": 5743.299999952316
+        },
+        "percentDifference": {
+          "median": 167.0916112237469,
+          "p95": -35.5973446367599,
+          "max": -35.5973446367599
+        },
+        "medianRatio": 2.6709161122374687,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": false,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2090.6999999284744,
+          "p95": 5780.399999976158,
+          "min": 2044,
+          "max": 5780.399999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 4701.600000023842,
+          "p95": 4874.200000047684,
+          "min": 4518.199999928474,
+          "max": 4874.200000047684
+        },
+        "percentDifference": {
+          "median": 124.88161860547615,
+          "p95": -15.677115769362192,
+          "max": -15.677115769362192
+        },
+        "medianRatio": 2.2488161860547615,
+        "investigate": true
+      },
+      {
+        "target": 100,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1282.2000000476837,
+          "p95": 1311.7999999523163,
+          "min": 1264.1000000238419,
+          "max": 1311.7999999523163
+        },
+        "staging": {
+          "n": 3,
+          "median": 3180.600000023842,
+          "p95": 3322.600000023842,
+          "min": 3165.2000000476837,
+          "max": 3322.600000023842
+        },
+        "percentDifference": {
+          "median": 148.05802526170322,
+          "p95": 153.28556183447307,
+          "max": 153.28556183447307
+        },
+        "medianRatio": 2.480580252617032,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 2586.600000023842,
+          "p95": 9030.200000047684,
+          "min": 2489.2000000476837,
+          "max": 9030.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 4879.400000095367,
+          "p95": 5021.099999904633,
+          "min": 4780.200000047684,
+          "max": 5021.099999904633
+        },
+        "percentDifference": {
+          "median": 88.64145983338715,
+          "p95": -44.39658036501829,
+          "max": -44.39658036501829
+        },
+        "medianRatio": 1.8864145983338714,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 2516.5,
+          "p95": 2748.5999999046326,
+          "min": 2427.100000023842,
+          "max": 2748.5999999046326
+        },
+        "staging": {
+          "n": 3,
+          "median": 3825,
+          "p95": 3958.899999976158,
+          "min": 3811.899999976158,
+          "max": 3958.899999976158
+        },
+        "percentDifference": {
+          "median": 51.99682098152196,
+          "p95": 44.033326061031765,
+          "max": 44.033326061031765
+        },
+        "medianRatio": 1.5199682098152196,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": false,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 4275.5,
+          "p95": 9618.899999976158,
+          "min": 4129.699999928474,
+          "max": 9618.899999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 9227,
+          "p95": 9743.5,
+          "min": 9164.099999904633,
+          "max": 9743.5
+        },
+        "percentDifference": {
+          "median": 115.81101625540873,
+          "p95": 1.2953664142901027,
+          "max": 1.2953664142901027
+        },
+        "medianRatio": 2.1581101625540873,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": false,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 1539.6000000238419,
+          "p95": 8127.900000095367,
+          "min": 1406.1999999284744,
+          "max": 8127.900000095367
+        },
+        "staging": {
+          "n": 3,
+          "median": 3928.2999999523163,
+          "p95": 4273.200000047684,
+          "min": 3900.4000000953674,
+          "max": 4273.200000047684
+        },
+        "percentDifference": {
+          "median": 155.15068848346866,
+          "p95": -47.425534270875076,
+          "max": -47.425534270875076
+        },
+        "medianRatio": 2.5515068848346867,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": false,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 1449.7999999523163,
+          "p95": 1583.2000000476837,
+          "min": 1382.6999999284744,
+          "max": 1583.2000000476837
+        },
+        "staging": {
+          "n": 3,
+          "median": 2494.100000023842,
+          "p95": 2538.7000000476837,
+          "min": 2486.7000000476837,
+          "max": 2538.7000000476837
+        },
+        "percentDifference": {
+          "median": 72.03062492108377,
+          "p95": 60.35245073087555,
+          "max": 60.35245073087555
+        },
+        "medianRatio": 1.7203062492108376,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": true,
+        "phase": "cold",
+        "baseline": {
+          "n": 3,
+          "median": 4691.099999904633,
+          "p95": 8585.200000047684,
+          "min": 3128.5,
+          "max": 8585.200000047684
+        },
+        "staging": {
+          "n": 3,
+          "median": 8010.099999904633,
+          "p95": 8422.5,
+          "min": 7531.200000047684,
+          "max": 8422.5
+        },
+        "percentDifference": {
+          "median": 70.75099656940746,
+          "p95": -1.895121838125845,
+          "max": -1.895121838125845
+        },
+        "medianRatio": 1.7075099656940746,
+        "investigate": true
+      },
+      {
+        "target": 200,
+        "working": true,
+        "answers": true,
+        "phase": "warm",
+        "baseline": {
+          "n": 3,
+          "median": 3076.2000000476837,
+          "p95": 3567.899999976158,
+          "min": 3011.100000023842,
+          "max": 3567.899999976158
+        },
+        "staging": {
+          "n": 3,
+          "median": 5224.600000023842,
+          "p95": 5558.800000071526,
+          "min": 5003,
+          "max": 5558.800000071526
+        },
+        "percentDifference": {
+          "median": 69.83941226002393,
+          "p95": 55.80033072980384,
+          "max": 55.80033072980384
+        },
+        "medianRatio": 1.6983941226002393,
+        "investigate": true
+      }
+    ],
+    "previewWarnings": [
+      {
+        "phase": "warm",
+        "baseline": {
+          "n": 72,
+          "median": 19.84060000000045,
+          "p95": 33.42789999999991,
+          "min": 13.107700000000023,
+          "max": 76.2016000000001
+        },
+        "staging": {
+          "n": 72,
+          "median": 46.0626000000002,
+          "p95": 169.4359999999997,
+          "min": 25.9991,
+          "max": 199.22830000000067
+        },
+        "percentDifference": {
+          "median": 132.1633418344161,
+          "p95": 406.87000978224825,
+          "max": 161.44897220005933
+        },
+        "stagingTTFB": {
+          "n": 72,
+          "median": 25.513100000000122,
+          "p95": 43.88810000000012,
+          "min": 21.822400000000926,
+          "max": 119.46679999999992
+        },
+        "investigate": true
+      }
+    ],
+    "concurrencyWarnings": [
+      {
+        "phase": "warm",
+        "logicalUsers": 1,
+        "requests": 3,
+        "baseline": {
+          "n": 3,
+          "median": 20.075499999977183,
+          "p95": 21.213300000003073,
+          "min": 19.12369999999646,
+          "max": 21.213300000003073
+        },
+        "staging": {
+          "n": 3,
+          "median": 76.49869999999646,
+          "p95": 77.8466999999946,
+          "min": 66.64750000002095,
+          "max": 77.8466999999946
+        },
+        "percentDifference": {
+          "median": 281.0550173100715,
+          "p95": 266.9711926007897,
+          "max": 266.9711926007897
+        },
+        "baselineWallMs": 60.71450000000186,
+        "stagingWallMs": 221.1636999999755,
+        "stagingCacheHits": 3,
+        "investigate": true
+      },
+      {
+        "phase": "warm",
+        "logicalUsers": 15,
+        "requests": 45,
+        "baseline": {
+          "n": 45,
+          "median": 49.2846000000136,
+          "p95": 116.51449999999022,
+          "min": 20.394100000034086,
+          "max": 129.3405999999959
+        },
+        "staging": {
+          "n": 45,
+          "median": 71.24030000000494,
+          "p95": 376.1721999999718,
+          "min": 32.21950000000652,
+          "max": 393.1125999999931
+        },
+        "percentDifference": {
+          "median": 44.548804291777316,
+          "p95": 222.854408678751,
+          "max": 203.9359644226218
+        },
+        "baselineWallMs": 243.289700000023,
+        "stagingWallMs": 544.8800000000047,
+        "stagingCacheHits": 45,
+        "investigate": true
+      }
+    ],
+    "cacheEvidence": {
+      "generationWarmRequests": 2142,
+      "generationWarmHits": 2142,
+      "previewWarmRequests": 72,
+      "previewWarmHits": 72,
+      "previewColdMisses": 72,
+      "fullyConfirmedWarm": true
+    },
+    "concurrentPaperBuilds": {
+      "baseline": {
+        "logicalUsers": 3,
+        "target": 80,
+        "wallMs": 3981.665500000003,
+        "perUserMs": [
+          3709.399999976158,
+          3584.6999999284744,
+          3633.7999999523163
+        ],
+        "a4": true
+      },
+      "staging": {
+        "logicalUsers": 3,
+        "target": 80,
+        "wallMs": 3559.0046999999904,
+        "perUserMs": [
+          3287.2000000476837,
+          3100.600000023842,
+          3233.2000000476837
+        ],
+        "a4": true
+      }
+    },
+    "acceptance": "Investigate generation >20% AND >1 second, warm preview/concurrent p95 >25% AND >50 ms, all errors and unconfirmed warm HITs. GitHub CDN cold is not controlled; small samples are not an SLA."
+  },
+  "stagingSummary": {
+    "previewColdMs": {
+      "n": 72,
+      "median": 100.02520000000004,
+      "p95": 152.51929999999993,
+      "min": 75.60560000000078,
+      "max": 370.2776
+    },
+    "previewWarmMs": {
+      "n": 72,
+      "median": 46.0626000000002,
+      "p95": 169.4359999999997,
+      "min": 25.9991,
+      "max": 199.22830000000067
+    },
+    "generationCases": 120,
+    "sourceBytesTransferred": 1863098232
+  },
+  "baselineSummary": {
+    "previewColdMs": {
+      "n": 72,
+      "median": 22.829100000000835,
+      "p95": 258.35299999999995,
+      "min": 14.368599999999788,
+      "max": 966.0692999999992
+    },
+    "previewWarmMs": {
+      "n": 72,
+      "median": 19.84060000000045,
+      "p95": 33.42789999999991,
+      "min": 13.107700000000023,
+      "max": 76.2016000000001
+    },
+    "generationCases": 120,
+    "sourceBytesTransferred": 1863098232
+  },
+  "integration": {
+    "passed": true,
+    "environment": "https://r2-staging.pymaths-staging.pages.dev/",
+    "exports": 32,
+    "banks": 8,
+    "existingReleaseUI": true,
+    "calculatorViewports": 4,
+    "games": true,
+    "realGoogleSheets": true,
+    "workerStats": null
+  },
+  "materials": {
+    "passed": true,
+    "environment": "https://r2-staging.pymaths-staging.pages.dev/",
+    "sourceChecks": [
+      "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2025.pdf",
+      "exams/source/a-level-further-maths/year-1/pure/mark-schemes/ocr-y410-01-2025-ms.pdf",
+      "exams/source/a-level-further-maths/year-1/pure/answer-booklets/ocr-y410-01-2025-answer-booklet.pdf",
+      "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2025-june.pdf",
+      "exams/source/gcse/higher/mark-schemes/p3/edexcel-1ma1-3h-2025-june-ms.pdf",
+      "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2025-june.pdf",
+      "exams/source/gcse/foundation/mark-schemes/p3/edexcel-1ma1-3f-2025-june-ms.pdf",
+      "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2025-june.pdf",
+      "exams/source/a-level-maths/year-1/ocr-mei/mark-schemes/p2/ocr-mei-h630-02-2025-june-ms.pdf",
+      "exams/source/a-level-maths/year-1/ocr-mei/answer-booklets/p2/ocr-mei-h630-02-2025-june-answer-booklet.pdf",
+      "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2025-june.pdf",
+      "exams/source/a-level-maths/year-2/ocr-mei/mark-schemes/p2/ocr-mei-h640-02-2025-june-ms.pdf",
+      "exams/source/a-level-maths/year-2/ocr-mei/answer-booklets/p2/ocr-mei-h640-02-2025-june-answer-booklet.pdf",
+      "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2024-june.pdf",
+      "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2024-june-ms.pdf",
+      "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2024-june-answer-booklet.pdf",
+      "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+      "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+      "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+      "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+      "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+      "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+      "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf",
+      "exams/source/a-level-maths/year-2/ocr-mei/inserts/p3/ocr-mei-h640-03-2025-june-insert.pdf",
+      "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+      "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2018-june-q3.pdf",
+      "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+      "exams/source/a-level-further-maths/year-1/numerical-methods/corrections/ocr-y414-01-2018-june-correction.pdf"
+    ],
+    "exports": [
+      {
+        "working": false,
+        "answers": false,
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-Questions.pdf",
+        "answerFile": null,
+        "headings": [
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks",
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks"
+        ],
+        "materials": [
+          "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+        ],
+        "articleFetchedOnce": true
+      },
+      {
+        "working": false,
+        "answers": true,
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers.pdf",
+        "answerFile": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers-Answers.pdf",
+        "headings": [
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks",
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks"
+        ],
+        "materials": [
+          "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+        ],
+        "articleFetchedOnce": true
+      },
+      {
+        "working": true,
+        "answers": false,
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-Questions.pdf",
+        "answerFile": null,
+        "headings": [
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks",
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks"
+        ],
+        "materials": [
+          "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+        ],
+        "articleFetchedOnce": true
+      },
+      {
+        "working": true,
+        "answers": true,
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers.pdf",
+        "answerFile": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers-Answers.pdf",
+        "headings": [
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 12 \u00b7 7 marks",
+          "OCR MEI \u00b7 A-Level Maths \u00b7 H640/03 \u00b7 June 2025 \u00b7 Question 13 \u00b7 3 marks"
+        ],
+        "materials": [
+          "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+        ],
+        "articleFetchedOnce": true
+      }
+    ],
+    "errors": [],
+    "correctionBytesUnchanged": true,
+    "banks": 8
+  },
+  "pdfVerification": {
+    "passed": true,
+    "pdfs": 54,
+    "results": [
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Compact.pdf",
+        "pages": 14,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Compact-With-Answers.pdf",
+        "pages": 14,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Compact-With-Answers-Answers.pdf",
+        "pages": 6,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Working.pdf",
+        "pages": 21,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Working-With-Answers.pdf",
+        "pages": 21,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Higher-Noncalculator-Working-With-Answers-Answers.pdf",
+        "pages": 6,
+        "a4": true,
+        "sourceHeadings": 21,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Compact.pdf",
+        "pages": 9,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Compact-With-Answers.pdf",
+        "pages": 9,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Compact-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Working.pdf",
+        "pages": 14,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Working-With-Answers.pdf",
+        "pages": 14,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\GCSE-Foundation-Working-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Compact.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Compact-With-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Compact-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Working.pdf",
+        "pages": 17,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Working-With-Answers.pdf",
+        "pages": 17,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-1-Working-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 10,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Compact.pdf",
+        "pages": 11,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Compact-With-Answers.pdf",
+        "pages": 11,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Compact-With-Answers-Answers.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Working.pdf",
+        "pages": 25,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Working-With-Answers.pdf",
+        "pages": 25,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Maths-Year-2-Working-With-Answers-Answers.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 13,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Compact.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Compact-With-Answers.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Compact-With-Answers-Answers.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Working.pdf",
+        "pages": 17,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Working-With-Answers.pdf",
+        "pages": 17,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-1-Pure-Working-With-Answers-Answers.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 8,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Compact.pdf",
+        "pages": 2,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Compact-With-Answers.pdf",
+        "pages": 2,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Compact-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Working.pdf",
+        "pages": 18,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Working-With-Answers.pdf",
+        "pages": 18,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Further-Year-2-Pure-Working-With-Answers-Answers.pdf",
+        "pages": 4,
+        "a4": true,
+        "sourceHeadings": 9,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Compact.pdf",
+        "pages": 7,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Compact-With-Answers.pdf",
+        "pages": 7,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Compact-With-Answers-Answers.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Working.pdf",
+        "pages": 18,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Working-With-Answers.pdf",
+        "pages": 18,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-1-Working-With-Answers-Answers.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 6,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Compact.pdf",
+        "pages": 8,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Compact-With-Answers.pdf",
+        "pages": 8,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Compact-With-Answers-Answers.pdf",
+        "pages": 6,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Working.pdf",
+        "pages": 20,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Working-With-Answers.pdf",
+        "pages": 20,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-integration\\pdf\\Numerical-Methods-Year-2-Working-With-Answers-Answers.pdf",
+        "pages": 6,
+        "a4": true,
+        "sourceHeadings": 7,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-Questions.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers.pdf",
+        "pages": 3,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers-Answers.pdf",
+        "pages": 1,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-Questions.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers.pdf",
+        "pages": 5,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      },
+      {
+        "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers-Answers.pdf",
+        "pages": 1,
+        "a4": true,
+        "sourceHeadings": 2,
+        "ordered": true
+      }
+    ]
+  },
+  "account": {
+    "checkedAt": "2026-12-07T21:48:32.129Z",
+    "project": {
+      "name": "pymaths-staging",
+      "subdomain": "pymaths-staging.pages.dev",
+      "domains": [
+        "pymaths-staging.pages.dev"
+      ],
+      "productionBranch": "staging-main",
+      "previewBindings": {
+        "EXAM_PDFS": {
+          "name": "pymaths-pdfs"
+        }
+      },
+      "latest": {
+        "name": "deploy",
+        "started_on": null,
+        "ended_on": "2026-12-07T21:36:18.690932Z",
+        "status": "success"
+      }
+    },
+    "bucket": {
+      "status": 403,
+      "data": {
+        "success": false,
+        "errors": [
+          {
+            "code": 10000,
+            "message": "Authentication error",
+            "documentation_url": "https://developers.cloudflare.com/api/resources/r2"
+          }
+        ],
+        "messages": [],
+        "result": null
+      }
+    },
+    "bucketPublic": {
+      "status": 403,
+      "data": {
+        "success": false,
+        "errors": [
+          {
+            "code": 10000,
+            "message": "Authentication error",
+            "documentation_url": "https://developers.cloudflare.com/api/resources/r2"
+          }
+        ],
+        "messages": [],
+        "result": null
+      }
+    },
+    "analytics": {
+      "status": 200,
+      "data": {
+        "data": {
+          "viewer": {
+            "accounts": [
+              {
+                "workersInvocationsAdaptive": []
+              }
+            ]
+          }
+        },
+        "errors": null
+      }
+    }
+  },
+  "tail": {
+    "events": 480,
+    "outcomes": {
+      "ok": 480
+    },
+    "cpuMilliseconds": {
+      "n": 480,
+      "median": 1.0,
+      "p95": 1,
+      "max": 20
+    },
+    "wallMilliseconds": {
+      "n": 480,
+      "median": 19.5,
+      "p95": 127,
+      "max": 250
+    },
+    "colos": {
+      "LHR": 480
+    },
+    "scripts": [
+      "pages-worker--26112365-preview"
+    ],
+    "exceptions": 0,
+    "cpuTotalMilliseconds": 340,
+    "above10ms": [
+      {
+        "cpuTime": 12,
+        "wallTime": 18,
+        "path": "/exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2017-june-q2.pdf",
+        "outcome": "ok"
+      },
+      {
+        "cpuTime": 20,
+        "wallTime": 76,
+        "path": "/exams/answers/gcse/higher/p2/edexcel-1ma1-2h-2018-june-q6.pdf",
+        "outcome": "ok"
+      }
+    ],
+    "note": "Live-tail subset; integer-ms precision; not a complete billing ledger."
+  },
+  "investigation": {
+    "passed": true,
+    "startedAfterMainRun": true,
+    "liveTailDisabled": true,
+    "method": "10 alternating host pairs per key/client; both warmed; browser cache disabled; byte hashes checked; three PDF sizes. Targeted follow-up, not replacement baseline.",
+    "rows": [
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 13.889399999999796,
+        "ttfbMs": 13.0007999999998,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 32.60219999999981,
+        "ttfbMs": 27.5954999999999,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9b80e444137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 92.28459999999995,
+        "ttfbMs": 91.53060000000005,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=8.00, r2;dur=0.00, pdf;dur=8.00",
+        "ray": "a666b9b86f66b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 15.293700000000172,
+        "ttfbMs": 14.515800000000127,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 48.609100000000126,
+        "ttfbMs": 47.559200000000146,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 24.610200000000077,
+        "ttfbMs": 23.466699999999946,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9b9287c4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 48.88599999999997,
+        "ttfbMs": 47.90819999999985,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9b95a67b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 17.67179999999962,
+        "ttfbMs": 16.835999999999785,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14.13630000000012,
+        "ttfbMs": 12.102499999999964,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 38.924099999999726,
+        "ttfbMs": 37.13749999999982,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00",
+        "ray": "a666b9b9d9da4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 55.858400000000074,
+        "ttfbMs": 54.89760000000024,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9ba1cc6b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14.088999999999942,
+        "ttfbMs": 13.690099999999802,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 16.244000000000142,
+        "ttfbMs": 15.440100000000257,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 25.863900000000285,
+        "ttfbMs": 25.540200000000368,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9baabb94137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 32.131099999999606,
+        "ttfbMs": 31.648899999999685,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9baceddb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14.179699999999684,
+        "ttfbMs": 12.433399999999892,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 13.498800000000301,
+        "ttfbMs": 11.746100000000297,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 35.8431999999998,
+        "ttfbMs": 35.55199999999968,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9bb2cd64137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 62.26330000000007,
+        "ttfbMs": 61.9713999999999,
+        "bytes": 11690,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9bb58f7b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 15.364199999999983,
+        "ttfbMs": 14.81269999999995,
+        "bytes": 11690,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 47.45739999999978,
+        "ttfbMs": 12.50669999999991,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 38.210199999999986,
+        "ttfbMs": 25.54860000000008,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9bdea9a4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 102.8415,
+        "ttfbMs": 65.01350000000002,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=7.00, r2;dur=0.00, pdf;dur=7.00",
+        "ray": "a666b9be2b2eb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 27.741399999999885,
+        "ttfbMs": 16.10570000000007,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 20.652900000000045,
+        "ttfbMs": 14.462199999999939,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 35.83480000000009,
+        "ttfbMs": 34.11239999999998,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00",
+        "ray": "a666b9bf1d9c4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 91.0003999999999,
+        "ttfbMs": 66.48049999999967,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00",
+        "ray": "a666b9bf5f29b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 25.4041000000002,
+        "ttfbMs": 11.855399999999918,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 17.569400000000314,
+        "ttfbMs": 12.393500000000131,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 34.03930000000037,
+        "ttfbMs": 27.54430000000002,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9c0283d4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 51.31739999999991,
+        "ttfbMs": 44.766399999999976,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00",
+        "ray": "a666b9c05b0bb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 17.14319999999998,
+        "ttfbMs": 13.272500000000036,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 22.994700000000194,
+        "ttfbMs": 17.483000000000175,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 30.065099999999802,
+        "ttfbMs": 21.47069999999985,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9c0f9df4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 61.697799999999916,
+        "ttfbMs": 53.2805000000003,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9c12d1cb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 17.64350000000013,
+        "ttfbMs": 13.660300000000007,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 19.640699999999924,
+        "ttfbMs": 14.087199999999939,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 45.72550000000001,
+        "ttfbMs": 40.32139999999981,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9c1cb704137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 46.2786000000001,
+        "ttfbMs": 36.252899999999954,
+        "bytes": 282100,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9c20ff4b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 18.86259999999993,
+        "ttfbMs": 12.842000000000098,
+        "bytes": 282100,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 42.61340000000018,
+        "ttfbMs": 14.673600000000079,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 115.22049999999945,
+        "ttfbMs": 25.54529999999977,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9c5ac994137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 81.33439999999973,
+        "ttfbMs": 52.99129999999968,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9c66d83b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 30.022899999999936,
+        "ttfbMs": 15.09020000000055,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 28.250200000000405,
+        "ttfbMs": 14.074900000000525,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 54.944800000000214,
+        "ttfbMs": 38.01230000000032,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9c748da4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 50.212900000000445,
+        "ttfbMs": 35.01580000000013,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9c7996bb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 27.109300000000076,
+        "ttfbMs": 13.182400000000598,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 30.759100000000217,
+        "ttfbMs": 14.582999999999629,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 59.897500000000036,
+        "ttfbMs": 45.13879999999972,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00",
+        "ray": "a666b9c84b224137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 49.075700000000325,
+        "ttfbMs": 31.369300000000294,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00",
+        "ray": "a666b9c8accdb84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 26.73790000000008,
+        "ttfbMs": 12.201799999999821,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 27.897100000000137,
+        "ttfbMs": 13.894099999999526,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 47.61909999999989,
+        "ttfbMs": 28.891499999999724,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=7.00, r2;dur=0.00, pdf;dur=7.00",
+        "ray": "a666b9c95d604137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 49.167199999999866,
+        "ttfbMs": 29.502700000000004,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00",
+        "ray": "a666b9c99fd3b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 26.814900000000307,
+        "ttfbMs": 12.376199999999699,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 27.50170000000071,
+        "ttfbMs": 13.174300000000585,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 38.792099999999664,
+        "ttfbMs": 23.6229000000003,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00",
+        "ray": "a666b9ca4f7e4137-LHR"
+      },
+      {
+        "client": "node",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 44.776199999999335,
+        "ttfbMs": 28.61290000000008,
+        "bytes": 924524,
+        "cache": "HIT",
+        "serverTiming": "cache;dur=7.00, r2;dur=0.00, pdf;dur=7.00",
+        "ray": "a666b9ca8b00b84d-LHR"
+      },
+      {
+        "client": "node",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 27.650900000000547,
+        "ttfbMs": 12.628499999999804,
+        "bytes": 924524,
+        "cache": null,
+        "serverTiming": null,
+        "ray": null
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 16.300000071525574,
+        "ttfbMs": 14.900000095367432,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 29.700000047683716,
+        "ttfbMs": 28.399999976158142,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9cbaeb224ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 31.09999990463257,
+        "ttfbMs": 30.299999952316284,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9cbdec224ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 17.600000023841858,
+        "ttfbMs": 17.199999928474426,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 15.700000047683716,
+        "ttfbMs": 14.399999976158142,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 27.299999952316284,
+        "ttfbMs": 26.600000023841858,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9cc4f0824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 28,
+        "ttfbMs": 27.40000009536743,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9cc7f2024ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14.5,
+        "ttfbMs": 14.199999928474426,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 15.100000023841858,
+        "ttfbMs": 14.600000023841858,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 45.60000002384186,
+        "ttfbMs": 44.800000071525574,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9ccdf5724ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 49.5,
+        "ttfbMs": 48.799999952316284,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9cd2f7024ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14,
+        "ttfbMs": 13.600000023841858,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 13.600000023841858,
+        "ttfbMs": 13.100000023841858,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 43.10000002384186,
+        "ttfbMs": 42.700000047683716,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9cdafbe24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 56.39999997615814,
+        "ttfbMs": 55.5,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9cdeff824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 15.600000023841858,
+        "ttfbMs": 14.699999928474426,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 13.900000095367432,
+        "ttfbMs": 13.300000071525574,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 29.199999928474426,
+        "ttfbMs": 28.799999952316284,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9ce885f24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 29.600000023841858,
+        "ttfbMs": 29.200000047683716,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9ceb87424ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "totalMs": 14.599999904632568,
+        "ttfbMs": 14,
+        "bytes": 11690,
+        "sha256": "2a60d4dce98347251146e743d67f543f2a3720514340b3357fe534aa2d223646",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 21.800000071525574,
+        "ttfbMs": 14.700000047683716,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 36.39999997615814,
+        "ttfbMs": 28.199999928474426,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9cfb8ee24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 49,
+        "ttfbMs": 42.10000002384186,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=6.00, r2;dur=0.00, pdf;dur=6.00, cfExtPri",
+        "ray": "a666b9cfe90e24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 23,
+        "ttfbMs": 15.5,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 21.299999952316284,
+        "ttfbMs": 15.299999952316284,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 57.60000002384186,
+        "ttfbMs": 45,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d0894d24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 37.699999928474426,
+        "ttfbMs": 26.799999952316284,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9d1098c24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 21.200000047683716,
+        "ttfbMs": 15.300000071525574,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 23.09999990463257,
+        "ttfbMs": 15.799999952316284,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 34.40000009536743,
+        "ttfbMs": 24.5,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d199c824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 36.699999928474426,
+        "ttfbMs": 29.5,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=5.00, r2;dur=0.00, pdf;dur=5.00, cfExtPri",
+        "ray": "a666b9d1c9d824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 20.600000023841858,
+        "ttfbMs": 14.199999928474426,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 22.600000023841858,
+        "ttfbMs": 16.600000023841858,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 34.10000002384186,
+        "ttfbMs": 26.299999952316284,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d25a0824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 33.5,
+        "ttfbMs": 27.800000071525574,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d28a1924ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 19.399999976158142,
+        "ttfbMs": 13.899999976158142,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 22.5,
+        "ttfbMs": 15.600000023841858,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 35.199999928474426,
+        "ttfbMs": 27.100000023841858,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d30a7524ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 48.700000047683716,
+        "ttfbMs": 43.10000002384186,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d34a8824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "totalMs": 20.600000023841858,
+        "ttfbMs": 14.199999928474426,
+        "bytes": 282100,
+        "sha256": "dcd8ac2c913d10798b23b14c734728b820b4e23e358ab196bdc34e2af1089a90",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 31.600000023841858,
+        "ttfbMs": 14,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 48.10000002384186,
+        "ttfbMs": 23,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d4bb1324ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 46,
+        "ttfbMs": 26.5,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00, cfExtPri",
+        "ray": "a666b9d50b4024ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 33.300000071525574,
+        "ttfbMs": 16.40000009536743,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 33.89999997615814,
+        "ttfbMs": 14.700000047683716,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 44.299999952316284,
+        "ttfbMs": 26.199999928474426,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00, cfExtPri",
+        "ray": "a666b9d5cb7a24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 71.5,
+        "ttfbMs": 48.39999997615814,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00, cfExtPri",
+        "ray": "a666b9d60b8a24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 32.700000047683716,
+        "ttfbMs": 15.399999976158142,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 32.700000047683716,
+        "ttfbMs": 14.400000095367432,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 46.39999997615814,
+        "ttfbMs": 27.899999976158142,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=3.00, r2;dur=0.00, pdf;dur=3.00, cfExtPri",
+        "ray": "a666b9d6ebda24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 47.39999997615814,
+        "ttfbMs": 25.399999976158142,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d73bfa24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 30.299999952316284,
+        "ttfbMs": 14.100000023841858,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 30.600000023841858,
+        "ttfbMs": 14.699999928474426,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 42.5,
+        "ttfbMs": 21.699999928474426,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=2.00, r2;dur=0.00, pdf;dur=2.00, cfExtPri",
+        "ray": "a666b9d7ec7324ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 44.799999952316284,
+        "ttfbMs": 25.299999952316284,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d83ca624ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 29.899999976158142,
+        "ttfbMs": 14.599999904632568,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 31.59999990463257,
+        "ttfbMs": 15.5,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 45.200000047683716,
+        "ttfbMs": 27.100000023841858,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=4.00, r2;dur=0.00, pdf;dur=4.00, cfExtPri",
+        "ray": "a666b9d8ecef24ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "cloudflare",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 40.700000047683716,
+        "ttfbMs": 23.899999976158142,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": "HIT",
+        "serverTiming": "cache;dur=2.00, r2;dur=0.00, pdf;dur=2.00, cfExtPri",
+        "ray": "a666b9d93d1824ec-LHR",
+        "protocol": "h3"
+      },
+      {
+        "client": "chrome",
+        "name": "github",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "totalMs": 30.399999976158142,
+        "ttfbMs": 15.199999928474426,
+        "bytes": 924524,
+        "sha256": "e1fc9e9087c4121225fa54b9823f2b0d8b0482b3e86f818e1613fe8be6c9f8f3",
+        "cache": null,
+        "serverTiming": null,
+        "ray": null,
+        "protocol": "h2"
+      }
+    ],
+    "summary": [
+      {
+        "client": "node",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "name": "github",
+        "bytes": 11690,
+        "totalMs": {
+          "n": 10,
+          "median": 15.293700000000172,
+          "p95": 48.609100000000126,
+          "min": 13.498800000000301,
+          "max": 48.609100000000126
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 14.515800000000127,
+          "p95": 47.559200000000146,
+          "min": 11.746100000000297,
+          "max": 47.559200000000146
+        },
+        "cacheHits": 0,
+        "protocols": []
+      },
+      {
+        "client": "node",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "name": "cloudflare",
+        "bytes": 11690,
+        "totalMs": {
+          "n": 10,
+          "median": 38.924099999999726,
+          "p95": 92.28459999999995,
+          "min": 24.610200000000077,
+          "max": 92.28459999999995
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 37.13749999999982,
+          "p95": 91.53060000000005,
+          "min": 23.466699999999946,
+          "max": 91.53060000000005
+        },
+        "cacheHits": 10,
+        "protocols": []
+      },
+      {
+        "client": "node",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "name": "github",
+        "bytes": 282100,
+        "totalMs": {
+          "n": 10,
+          "median": 20.652900000000045,
+          "p95": 47.45739999999978,
+          "min": 17.14319999999998,
+          "max": 47.45739999999978
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 13.660300000000007,
+          "p95": 17.483000000000175,
+          "min": 11.855399999999918,
+          "max": 17.483000000000175
+        },
+        "cacheHits": 0,
+        "protocols": []
+      },
+      {
+        "client": "node",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "name": "cloudflare",
+        "bytes": 282100,
+        "totalMs": {
+          "n": 10,
+          "median": 46.2786000000001,
+          "p95": 102.8415,
+          "min": 30.065099999999802,
+          "max": 102.8415
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 40.32139999999981,
+          "p95": 66.48049999999967,
+          "min": 21.47069999999985,
+          "max": 66.48049999999967
+        },
+        "cacheHits": 10,
+        "protocols": []
+      },
+      {
+        "client": "node",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "name": "github",
+        "bytes": 924524,
+        "totalMs": {
+          "n": 10,
+          "median": 27.897100000000137,
+          "p95": 42.61340000000018,
+          "min": 26.73790000000008,
+          "max": 42.61340000000018
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 13.894099999999526,
+          "p95": 15.09020000000055,
+          "min": 12.201799999999821,
+          "max": 15.09020000000055
+        },
+        "cacheHits": 0,
+        "protocols": []
+      },
+      {
+        "client": "node",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "name": "cloudflare",
+        "bytes": 924524,
+        "totalMs": {
+          "n": 10,
+          "median": 50.212900000000445,
+          "p95": 115.22049999999945,
+          "min": 38.792099999999664,
+          "max": 115.22049999999945
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 31.369300000000294,
+          "p95": 52.99129999999968,
+          "min": 23.6229000000003,
+          "max": 52.99129999999968
+        },
+        "cacheHits": 10,
+        "protocols": []
+      },
+      {
+        "client": "chrome",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "name": "github",
+        "bytes": 11690,
+        "totalMs": {
+          "n": 10,
+          "median": 15.100000023841858,
+          "p95": 17.600000023841858,
+          "min": 13.600000023841858,
+          "max": 17.600000023841858
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 14.399999976158142,
+          "p95": 17.199999928474426,
+          "min": 13.100000023841858,
+          "max": 17.199999928474426
+        },
+        "cacheHits": 0,
+        "protocols": [
+          "h2"
+        ]
+      },
+      {
+        "client": "chrome",
+        "key": "exams/answers/gcse/foundation/p3/edexcel-1ma1-3f-2025-june-q30.pdf",
+        "name": "cloudflare",
+        "bytes": 11690,
+        "totalMs": {
+          "n": 10,
+          "median": 31.09999990463257,
+          "p95": 56.39999997615814,
+          "min": 27.299999952316284,
+          "max": 56.39999997615814
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 30.299999952316284,
+          "p95": 55.5,
+          "min": 26.600000023841858,
+          "max": 55.5
+        },
+        "cacheHits": 10,
+        "protocols": [
+          "h3"
+        ]
+      },
+      {
+        "client": "chrome",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "name": "github",
+        "bytes": 282100,
+        "totalMs": {
+          "n": 10,
+          "median": 21.800000071525574,
+          "p95": 23.09999990463257,
+          "min": 19.399999976158142,
+          "max": 23.09999990463257
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 15.300000071525574,
+          "p95": 16.600000023841858,
+          "min": 13.899999976158142,
+          "max": 16.600000023841858
+        },
+        "cacheHits": 0,
+        "protocols": [
+          "h2"
+        ]
+      },
+      {
+        "client": "chrome",
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p2/working-space/ocr-mei-h640-02-2025-june-q17.pdf",
+        "name": "cloudflare",
+        "bytes": 282100,
+        "totalMs": {
+          "n": 10,
+          "median": 36.699999928474426,
+          "p95": 57.60000002384186,
+          "min": 33.5,
+          "max": 57.60000002384186
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 28.199999928474426,
+          "p95": 45,
+          "min": 24.5,
+          "max": 45
+        },
+        "cacheHits": 10,
+        "protocols": [
+          "h3"
+        ]
+      },
+      {
+        "client": "chrome",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "name": "github",
+        "bytes": 924524,
+        "totalMs": {
+          "n": 10,
+          "median": 31.600000023841858,
+          "p95": 33.89999997615814,
+          "min": 29.899999976158142,
+          "max": 33.89999997615814
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 14.700000047683716,
+          "p95": 16.40000009536743,
+          "min": 14,
+          "max": 16.40000009536743
+        },
+        "cacheHits": 0,
+        "protocols": [
+          "h2"
+        ]
+      },
+      {
+        "client": "chrome",
+        "key": "exams/questions/gcse/higher/p3/edexcel-1ma1-3h-2025-june-q23.pdf",
+        "name": "cloudflare",
+        "bytes": 924524,
+        "totalMs": {
+          "n": 10,
+          "median": 46,
+          "p95": 71.5,
+          "min": 40.700000047683716,
+          "max": 71.5
+        },
+        "ttfbMs": {
+          "n": 10,
+          "median": 26.199999928474426,
+          "p95": 48.39999997615814,
+          "min": 21.699999928474426,
+          "max": 48.39999997615814
+        },
+        "cacheHits": 10,
+        "protocols": [
+          "h3"
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "javascript": 231,
+    "python": 37,
+    "stagingPDFs": 54
+  },
+  "recommendation": "Keep staging available for review; do not switch the live domain yet. Investigate bounded parallel PDF loading before migration approval. No exporter or UI changes have been made.",
+  "limitations": [
+    "Single computer and UK/LHR connection; logical concurrency, not independent physical iPads.",
+    "Three generation repeats per cell: p95 equals worst observed sample, not a production SLA.",
+    "GitHub CDN cold state cannot be forced; Cloudflare cold partitions deliberately bypass this Worker cache.",
+    "Tail captures a subset at integer-ms precision; Analytics returned no rows, so account-wide billable totals are not confirmed.",
+    "No billing plan, DNS, GitHub Pages, repository main or R2 public-access settings changed."
+  ],
+  "observedMainBenchmarkRequests": 4734,
+  "dashboard": {
+    "checkedDate": "2026-12-07",
+    "method": "Read-only signed-in Cloudflare dashboard inspection",
+    "bucket": {
+      "name": "pymaths-pdfs",
+      "location": "Western Europe (WEUR)",
+      "defaultStorageClass": "Standard",
+      "publicDevelopmentURL": "Disabled",
+      "customDomains": [],
+      "privacyConfirmed": true
+    },
+    "r2RecentUsage": {
+      "window": "Last 30 minutes, observed at approximately 21:55 GMT",
+      "classAOperations": 0,
+      "classBOperationsDisplayed": "2.56k",
+      "errors": "No errors were returned in this time range",
+      "note": "Rounded, delayed dashboard totals; not an exact billing ledger. The storage chart has no recent-window sample, not an empty bucket."
+    },
+    "r2DailyUsage": {
+      "window": "Last 24 hours",
+      "classAOperationsDisplayed": "9.61k",
+      "classBOperationsDisplayed": "51.52k",
+      "note": "Includes the original migration and existence probes, not staging alone. Historical 404s must not be counted as staging benchmark failures."
+    },
+    "pagesPreviewMetrics": {
+      "window": "Last 24 hours",
+      "status": "No data available",
+      "note": "Preview explicitly selected; corroborates the empty Analytics API response. This does not mean no requests occurred."
+    },
+    "changesMadeThroughDashboard": false
+  },
+  "calculator": {
+    "errors": [],
+    "testedActions": [
+      "(",
+      ")",
+      "+",
+      ".",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "AC",
+      "Ans",
+      "DEL",
+      "EXE",
+      "FORMAT",
+      "\u00d7",
+      "\u00f7",
+      "\u2212"
+    ],
+    "layouts": [
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "pageHeight": 1000,
+        "overflowX": false,
+        "calcX": 330,
+        "calcWidth": 780,
+        "minKeyWidth": 51.328125,
+        "minKeyHeight": 44
+      },
+      {
+        "name": "ipad-portrait",
+        "width": 820,
+        "height": 1180,
+        "pageHeight": 1180,
+        "overflowX": false,
+        "calcX": 180,
+        "calcWidth": 460,
+        "minKeyWidth": 61.328125,
+        "minKeyHeight": 54.75
+      },
+      {
+        "name": "ipad-portrait-small",
+        "width": 768,
+        "height": 1024,
+        "pageHeight": 1024,
+        "overflowX": false,
+        "calcX": 154,
+        "calcWidth": 460,
+        "minKeyWidth": 65.65625,
+        "minKeyHeight": 44
+      },
+      {
+        "name": "ipad-landscape",
+        "width": 1024,
+        "height": 768,
+        "pageHeight": 768,
+        "overflowX": false,
+        "calcX": 122,
+        "calcWidth": 780,
+        "minKeyWidth": 54.328125,
+        "minKeyHeight": 44
+      },
+      {
+        "name": "ipad-landscape-short",
+        "width": 1024,
+        "height": 600,
+        "pageHeight": 600,
+        "overflowX": false,
+        "calcX": 122,
+        "calcWidth": 780,
+        "minKeyWidth": 54.328125,
+        "minKeyHeight": 44
+      },
+      {
+        "name": "mobile",
+        "width": 390,
+        "height": 844,
+        "pageHeight": 844,
+        "overflowX": false,
+        "calcX": 8,
+        "calcWidth": 374,
+        "minKeyWidth": 55.65625,
+        "minKeyHeight": 44
+      },
+      {
+        "name": "mobile-small",
+        "width": 320,
+        "height": 720,
+        "pageHeight": 720,
+        "overflowX": false,
+        "calcX": 8,
+        "calcWidth": 304,
+        "minKeyWidth": 44,
+        "minKeyHeight": 44
+      }
+    ],
+    "navigation": [
+      {
+        "page": "index.html",
+        "widths": [
+          1440,
+          820,
+          390,
+          320
+        ]
+      },
+      {
+        "page": "worksheets.html",
+        "widths": [
+          1440,
+          820,
+          390,
+          320
+        ]
+      },
+      {
+        "page": "games.html",
+        "widths": [
+          1440,
+          820,
+          390,
+          320
+        ]
+      },
+      {
+        "page": "pyexams.html",
+        "widths": [
+          1440,
+          820,
+          390,
+          320
+        ]
+      }
+    ],
+    "screenshots": [
+      "calculator-desktop.png",
+      "calculator-ipad-portrait.png",
+      "calculator-ipad-portrait-small.png",
+      "calculator-ipad-landscape.png",
+      "calculator-ipad-landscape-short.png",
+      "calculator-mobile.png",
+      "calculator-mobile-small.png",
+      "homepage-desktop.png",
+      "homepage-ipad-portrait.png",
+      "homepage-ipad-landscape.png",
+      "homepage-mobile.png",
+      "homepage-mobile-small.png"
+    ],
+    "worksheetRegression": {
+      "realGoogleSheets": true,
+      "loadedRows": 48,
+      "firstResource": "Box Plots\tDrawing Box Plots\t\ud83d\udcc4 PDF\t\u2713 Answers\t\u2605 Examples\t6",
+      "search": true
+    },
+    "gamesRegression": {
+      "cards": 7,
+      "topicFilters": true
+    },
+    "examIndex": {
+      "exactMatch": true,
+      "questions": 3116,
+      "pdfReferences": 9348
+    },
+    "examsRegression": {
+      "filteredCount": 311,
+      "selectAll": true,
+      "deduplication": true,
+      "exportDialog": true
+    },
+    "passed": true
+  },
+  "httpVerification": {
+    "base": "https://r2-staging.pymaths-staging.pages.dev/",
+    "key": "exams/source/a-level-maths/year-2/ocr-mei/answer-booklets/p1/ocr-mei-h640-01-2020-november-answer-booklet.pdf",
+    "checks": [
+      {
+        "path": "_worker.js",
+        "status": 404
+      },
+      {
+        "path": "tools/r2/pdf-manifest.json",
+        "status": 404
+      },
+      {
+        "path": "admin-tools/PYExamsImporter.html",
+        "status": 404
+      },
+      {
+        "path": "exams/questions/not-in-manifest.pdf",
+        "status": 404
+      }
+    ],
+    "passed": true,
+    "largestPDFBytes": 4121311,
+    "concurrentWarmRangeRequests": 30,
+    "sha256Verified": true,
+    "noRedirects": true,
+    "head": true,
+    "etag304": true,
+    "download": true,
+    "writeRejected": true
+  }
+}

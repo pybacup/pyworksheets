@@ -1,0 +1,17 @@
+{
+  "name": "pymaths-pdf-comparison",
+  "account_id": "0d16d15c2ac84d3c844c720648e8c22c",
+  "main": "../../../tmp/cloudflare-pages/worker-comparison/worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../../../tmp/cloudflare-pages/worker-comparison/site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/exams/questions/*", "/exams/answers/*", "/exams/source/*"]
+  },
+  "r2_buckets": [{"binding": "EXAM_PDFS", "bucket_name": "pymaths-pdfs"}],
+  "vars": {"PY_ENV": "staging", "PDF_CACHE_NAMESPACE": "verified-v1", "ENABLE_BENCHMARKS": "true", "PDF_INNER_CACHE": "off"},
+  "observability": {"enabled": true, "head_sampling_rate": 0.1, "traces": {"enabled": true, "head_sampling_rate": 0.1}},
+  "cache": {"enabled": true}
+}

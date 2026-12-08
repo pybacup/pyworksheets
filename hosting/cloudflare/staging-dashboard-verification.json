@@ -1,0 +1,31 @@
+{
+  "checkedDate": "2026-12-07",
+  "method": "Read-only signed-in Cloudflare dashboard inspection",
+  "bucket": {
+    "name": "pymaths-pdfs",
+    "location": "Western Europe (WEUR)",
+    "defaultStorageClass": "Standard",
+    "publicDevelopmentURL": "Disabled",
+    "customDomains": [],
+    "privacyConfirmed": true
+  },
+  "r2RecentUsage": {
+    "window": "Last 30 minutes, observed at approximately 21:55 GMT",
+    "classAOperations": 0,
+    "classBOperationsDisplayed": "2.56k",
+    "errors": "No errors were returned in this time range",
+    "note": "Rounded, delayed dashboard totals; not an exact billing ledger. The storage chart has no recent-window sample, not an empty bucket."
+  },
+  "r2DailyUsage": {
+    "window": "Last 24 hours",
+    "classAOperationsDisplayed": "9.61k",
+    "classBOperationsDisplayed": "51.52k",
+    "note": "Includes the original migration and existence probes, not staging alone. Historical 404s must not be counted as staging benchmark failures."
+  },
+  "pagesPreviewMetrics": {
+    "window": "Last 24 hours",
+    "status": "No data available",
+    "note": "Preview explicitly selected; corroborates the empty Analytics API response. This does not mean no requests occurred."
+  },
+  "changesMadeThroughDashboard": false
+}

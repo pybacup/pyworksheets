@@ -1,0 +1,38 @@
+PY Maths – Cloudflare Private-R2 Migration Candidate
+Version/tag: pymaths-cloudflare-v1.0.0-rc.1
+Status: local release checkpoint only; not published, not live on the custom domains.
+
+Preserves PY Worksheets, PY Games, PY Exams v1.1 and PY Calculator v0.1.
+Preserves all eight exam banks, 3,116 questions, 160 papers and 9,348 individual
+question PDF variants. All 9,755 public PDF resources (3,289,545,141 bytes) have
+been independently checked against their original SHA-256 hashes through the
+private R2 binding, with no retries or mismatches in the final inventory check.
+
+Recommended architecture: Cloudflare Pages static assets plus PDF-only Pages
+Functions, private pymaths-pdfs R2 binding, same-origin streamed delivery,
+24-hour edge cache, one-hour browser PDF cache, native byte ranges and bounded
+four-request client prefetching. PDF assembly/order, official answers, reading
+inserts and corrections are preserved. Batch and extra buffer-cache experiments
+are not enabled in the production candidate.
+
+Prepared production bundle contains no PDFs, admin tools, development reports or
+test scripts. Production benchmark partitions are disabled. Live custom domains
+can be indexed; pages.dev copies remain noindex. Direct PDFs work on apex/www.
+The separate proposed www website canonicalisation leaves /exams/ on its own host.
+
+See migration-plan.html and migration-readiness.json for final 200-mark timings,
+regression results, complete PDF verification, DNS backup, explicit approval
+gates, future update procedure, costs and rollback details.
+
+Known limitations: the root cause of the historical intermittent Failed to fetch
+was not captured conclusively. Clean final checks passed; this is not a guarantee
+against future client/network interruption. Some cold and warm modes remain
+slower than GitHub. Custom-domain TLS and redirects await the approved cutover.
+DNS rollback restores the current GitHub site, where Calculator is not published.
+
+Neither existing stable PY Exams release/tag has been changed. No DNS, paid plan,
+GitHub Pages setting, remote main push or custom-domain attachment has occurred.
+Resolve the exact local checkpoint with:
+git rev-parse pymaths-cloudflare-v1.0.0-rc.1^{commit}
+
+Publish a stable hosting release only after custom-domain verification and approval.
