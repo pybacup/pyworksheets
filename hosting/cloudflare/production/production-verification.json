@@ -1,0 +1,960 @@
+{
+  "recordedAt": "2026-12-08T21:16:54.755Z",
+  "applicationCommit": "46300744fd2fda6ff577da9313d46697bc68bc90",
+  "releaseCandidate": "pymaths-cloudflare-v1.0.0-rc.1",
+  "stableRelease": "pymaths-cloudflare-v1.0.0 (draft)",
+  "productionDeployment": {
+    "name": "pymaths-production",
+    "domains": [
+      "pymaths-production.pages.dev",
+      "pymaths.co.uk",
+      "www.pymaths.co.uk"
+    ],
+    "latestDeployment": "4f569ee8-faf1-4e2d-b0e4-0d17b722868f",
+    "stage": {
+      "name": "deploy",
+      "started_on": null,
+      "ended_on": "2026-12-08T20:34:13.609729Z",
+      "status": "success"
+    },
+    "trigger": {
+      "type": "ad_hoc",
+      "metadata": {
+        "branch": "main",
+        "commit_hash": "46300744fd2fda6ff577da9313d46697bc68bc90",
+        "commit_message": "Prepare verified Cloudflare Pages and private R2 migration",
+        "commit_dirty": false
+      }
+    },
+    "bindings": {
+      "EXAM_PDFS": {
+        "name": "pymaths-pdfs"
+      }
+    }
+  },
+  "liveHashConfirmation": [
+    {
+      "key": "index.html",
+      "sha256": "f9a9b7dd027a84e774a08f1ab7917f9ca9041df741e4379f31ab60f8c29616e2",
+      "bytes": 4398
+    },
+    {
+      "key": "calculator.html",
+      "sha256": "bfa31f55782cb1e997f32d65c88b5f2f0ce3f4c32293888452c4d54e6f0a075a",
+      "bytes": 2141
+    },
+    {
+      "key": "exams/data/exam-index.json",
+      "sha256": "bf6b26af39ddc211208c791b582d5be6806dcbd0fdfc22d0e9f7389fe518ac6c",
+      "bytes": 3586277
+    }
+  ],
+  "counts": {
+    "questions": 3116,
+    "papers": 160,
+    "individualReferences": 9348,
+    "publicPDFObjects": 9755,
+    "pdfBytes": 3289545141
+  },
+  "verification": {
+    "preDns": {
+      "base": "https://pymaths-production.pages.dev/",
+      "checkedAt": "2026-12-08T20:35:02.643Z",
+      "passed": true,
+      "staticFiles": 51,
+      "variants": 3
+    },
+    "liveIntegration": {
+      "passed": true,
+      "environment": "https://pymaths.co.uk/",
+      "exports": 32,
+      "banks": 8,
+      "existingReleaseUI": true,
+      "calculatorViewports": 4,
+      "games": true,
+      "realGoogleSheets": true,
+      "workerStats": null
+    },
+    "materials": {
+      "passed": true,
+      "environment": "https://pymaths.co.uk/",
+      "sourceChecks": [
+        "exams/source/a-level-further-maths/year-1/pure/ocr-y410-01-2025.pdf",
+        "exams/source/a-level-further-maths/year-1/pure/mark-schemes/ocr-y410-01-2025-ms.pdf",
+        "exams/source/a-level-further-maths/year-1/pure/answer-booklets/ocr-y410-01-2025-answer-booklet.pdf",
+        "exams/source/gcse/higher/p3/edexcel-1ma1-3h-2025-june.pdf",
+        "exams/source/gcse/higher/mark-schemes/p3/edexcel-1ma1-3h-2025-june-ms.pdf",
+        "exams/source/gcse/foundation/p3/edexcel-1ma1-3f-2025-june.pdf",
+        "exams/source/gcse/foundation/mark-schemes/p3/edexcel-1ma1-3f-2025-june-ms.pdf",
+        "exams/source/a-level-maths/year-1/ocr-mei/p2/ocr-mei-h630-02-2025-june.pdf",
+        "exams/source/a-level-maths/year-1/ocr-mei/mark-schemes/p2/ocr-mei-h630-02-2025-june-ms.pdf",
+        "exams/source/a-level-maths/year-1/ocr-mei/answer-booklets/p2/ocr-mei-h630-02-2025-june-answer-booklet.pdf",
+        "exams/source/a-level-maths/year-2/ocr-mei/p2/ocr-mei-h640-02-2025-june.pdf",
+        "exams/source/a-level-maths/year-2/ocr-mei/mark-schemes/p2/ocr-mei-h640-02-2025-june-ms.pdf",
+        "exams/source/a-level-maths/year-2/ocr-mei/answer-booklets/p2/ocr-mei-h640-02-2025-june-answer-booklet.pdf",
+        "exams/source/a-level-further-maths/year-2/pure/ocr-y420-01-2024-june.pdf",
+        "exams/source/a-level-further-maths/year-2/pure/mark-schemes/ocr-y420-01-2024-june-ms.pdf",
+        "exams/source/a-level-further-maths/year-2/pure/answer-booklets/ocr-y420-01-2024-june-answer-booklet.pdf",
+        "exams/source/a-level-further-maths/year-1/numerical-methods/ocr-y414-01-2025-june.pdf",
+        "exams/source/a-level-further-maths/year-1/numerical-methods/mark-schemes/ocr-y414-01-2025-june-ms.pdf",
+        "exams/source/a-level-further-maths/year-1/numerical-methods/answer-booklets/ocr-y414-01-2025-june-answer-booklet.pdf",
+        "exams/source/a-level-further-maths/year-2/numerical-methods/ocr-y434-01-2025-june.pdf",
+        "exams/source/a-level-further-maths/year-2/numerical-methods/mark-schemes/ocr-y434-01-2025-june-ms.pdf",
+        "exams/source/a-level-further-maths/year-2/numerical-methods/answer-booklets/ocr-y434-01-2025-june-answer-booklet.pdf",
+        "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf",
+        "exams/source/a-level-maths/year-2/ocr-mei/inserts/p3/ocr-mei-h640-03-2025-june-insert.pdf",
+        "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+        "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2018-june-q3.pdf",
+        "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+        "exams/source/a-level-further-maths/year-1/numerical-methods/corrections/ocr-y414-01-2018-june-correction.pdf"
+      ],
+      "exports": [
+        {
+          "working": false,
+          "answers": false,
+          "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-Questions.pdf",
+          "answerFile": null,
+          "headings": [
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 12 · 7 marks",
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 13 · 3 marks"
+          ],
+          "materials": [
+            "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+          ],
+          "articleFetchedOnce": true
+        },
+        {
+          "working": false,
+          "answers": true,
+          "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers.pdf",
+          "answerFile": "tmp\\cloudflare-pages\\staging-materials\\Insert-Compact-With-Answers-Answers.pdf",
+          "headings": [
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 12 · 7 marks",
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 13 · 3 marks"
+          ],
+          "materials": [
+            "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+          ],
+          "articleFetchedOnce": true
+        },
+        {
+          "working": true,
+          "answers": false,
+          "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-Questions.pdf",
+          "answerFile": null,
+          "headings": [
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 12 · 7 marks",
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 13 · 3 marks"
+          ],
+          "materials": [
+            "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+          ],
+          "articleFetchedOnce": true
+        },
+        {
+          "working": true,
+          "answers": true,
+          "file": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers.pdf",
+          "answerFile": "tmp\\cloudflare-pages\\staging-materials\\Insert-Working-With-Answers-Answers.pdf",
+          "headings": [
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 12 · 7 marks",
+            "OCR MEI · A-Level Maths · H640/03 · June 2025 · Question 13 · 3 marks"
+          ],
+          "materials": [
+            "exams/questions/a-level-maths/year-2/ocr-mei/p3/inserts/ocr-mei-h640-03-2025-june-insert.pdf"
+          ],
+          "articleFetchedOnce": true
+        }
+      ],
+      "errors": [],
+      "correctionBytesUnchanged": true,
+      "banks": 8
+    },
+    "preview": {
+      "passed": true,
+      "url": "https://pymaths.co.uk/exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2025-june-q1.pdf",
+      "title": "",
+      "responses": [
+        {
+          "url": "https://pymaths.co.uk/exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2025-june-q1.pdf",
+          "status": 200,
+          "type": "application/pdf"
+        },
+        {
+          "url": "https://pymaths.co.uk/exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2025-june-q1.pdf",
+          "status": 200
+        }
+      ]
+    },
+    "livePaths": {
+      "passed": true,
+      "verified": 9755,
+      "errors": [],
+      "previousFailures": [
+        {
+          "key": "exams/answers/gcse/higher/p1/edexcel-1ma1-1h-2022-june-q14.pdf",
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "fullBodyHashes": "All 9755 objects verified from unchanged private R2 in preflight on 2026-12-08 (production-preflight/pdf-verification.json). Current production sweep used HEAD size/type/integrity metadata; it was not represented as hashing all response bodies.",
+    "pdfReview": {
+      "passed": true,
+      "pdfs": 54
+    },
+    "normalTests": {
+      "javascript": 242,
+      "python": 37,
+      "additionalFocusedCloudflare": 25,
+      "allPassed": true,
+      "note": "Completed preflight against the exact deployed checkpoint; no code changes since. Live browser suites rerun after cutover."
+    }
+  },
+  "performance": {
+    "method": "Paired current production/custom-domain and same-release pages.dev control. C4, browser HTTP cache disabled; one first-observation build then three warm builds per mode. Production cache partitions disabled, so first observation is not claimed to be forced cold. n=3 p95 equals worst; one UK desktop, not independent iPads.",
+    "rows": [
+      {
+        "name": "production",
+        "target": 80,
+        "working": false,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 3004.7999999523163,
+          "p95": 3146.100000023842,
+          "min": 2144.5,
+          "max": 3146.100000023842
+        },
+        "pdfRequests": 66,
+        "outerHits": 66,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1827.8999999761581,
+          "p95": 2002.5,
+          "min": 1760.2999999523163,
+          "max": 2002.5
+        },
+        "pairedMedianPercent": 64.38536024900208,
+        "historicalGithub": {
+          "n": 3,
+          "median": 1166.5,
+          "p95": 1688.9000000953674,
+          "worst": 1688.9000000953674
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 1594.1000000238419,
+          "p95": 1916.6000000238419,
+          "worst": 1916.6000000238419
+        }
+      },
+      {
+        "name": "production",
+        "target": 80,
+        "working": false,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 2380.5,
+          "p95": 2680.399999976158,
+          "min": 1659.8999999761581,
+          "max": 2680.399999976158
+        },
+        "pdfRequests": 132,
+        "outerHits": 132,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1913.8999999761581,
+          "p95": 2972.7000000476837,
+          "min": 1817,
+          "max": 2972.7000000476837
+        },
+        "pairedMedianPercent": 24.379539162425125,
+        "historicalGithub": {
+          "n": 3,
+          "median": 1694.7999999523163,
+          "p95": 1719.1999999284744,
+          "worst": 1719.1999999284744
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 2080,
+          "p95": 2660,
+          "worst": 2660
+        }
+      },
+      {
+        "name": "production",
+        "target": 80,
+        "working": true,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 625.8999999761581,
+          "p95": 992.3000000715256,
+          "min": 447.2000000476837,
+          "max": 992.3000000715256
+        },
+        "pdfRequests": 66,
+        "outerHits": 66,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 651.5,
+          "p95": 889.8999999761581,
+          "min": 597.3999999761581,
+          "max": 889.8999999761581
+        },
+        "pairedMedianPercent": -3.9293937104899257,
+        "historicalGithub": {
+          "n": 3,
+          "median": 563.5,
+          "p95": 605.2000000476837,
+          "worst": 605.2000000476837
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 538.7999999523163,
+          "p95": 717.6999999284744,
+          "worst": 717.6999999284744
+        }
+      },
+      {
+        "name": "production",
+        "target": 80,
+        "working": true,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 1125.7999999523163,
+          "p95": 1275,
+          "min": 1092.3999999761581,
+          "max": 1275
+        },
+        "pdfRequests": 132,
+        "outerHits": 132,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1172,
+          "p95": 1194.4000000953674,
+          "min": 809.2999999523163,
+          "max": 1194.4000000953674
+        },
+        "pairedMedianPercent": -3.941979526252881,
+        "historicalGithub": {
+          "n": 3,
+          "median": 1129.2999999523163,
+          "p95": 1134.2000000476837,
+          "worst": 1134.2000000476837
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 1152.5999999046326,
+          "p95": 1265.8000000715256,
+          "worst": 1265.8000000715256
+        }
+      },
+      {
+        "name": "production",
+        "target": 100,
+        "working": false,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 1517.8999999761581,
+          "p95": 1890.8000000715256,
+          "min": 1450.5,
+          "max": 1890.8000000715256
+        },
+        "pdfRequests": 72,
+        "outerHits": 72,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1924.6000000238419,
+          "p95": 2178.1999999284744,
+          "min": 1700.1999999284744,
+          "max": 2178.1999999284744
+        },
+        "pairedMedianPercent": -21.13166372454772,
+        "historicalGithub": {
+          "n": 3,
+          "median": 1379.8999999761581,
+          "p95": 1392.0999999046326,
+          "worst": 1392.0999999046326
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 1789.1000000238419,
+          "p95": 1821.7999999523163,
+          "worst": 1821.7999999523163
+        }
+      },
+      {
+        "name": "production",
+        "target": 100,
+        "working": false,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 4289.5,
+          "p95": 8849.899999976158,
+          "min": 2677.9000000953674,
+          "max": 8849.899999976158
+        },
+        "pdfRequests": 144,
+        "outerHits": 144,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 3737.7999999523163,
+          "p95": 4290.200000047684,
+          "min": 3519.7999999523163,
+          "max": 4290.200000047684
+        },
+        "pairedMedianPercent": 14.760019264131884,
+        "historicalGithub": {
+          "n": 3,
+          "median": 2090.6999999284744,
+          "p95": 5780.399999976158,
+          "worst": 5780.399999976158
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 2580.600000023842,
+          "p95": 2644,
+          "worst": 2644
+        }
+      },
+      {
+        "name": "production",
+        "target": 100,
+        "working": true,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 1439,
+          "p95": 1648.8000000715256,
+          "min": 1158.6000000238419,
+          "max": 1648.8000000715256
+        },
+        "pdfRequests": 72,
+        "outerHits": 72,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1333.5999999046326,
+          "p95": 1739.2999999523163,
+          "min": 1167.1000000238419,
+          "max": 1739.2999999523163
+        },
+        "pairedMedianPercent": 7.903419323853078,
+        "historicalGithub": {
+          "n": 3,
+          "median": 577.6000000238419,
+          "p95": 640.2999999523163,
+          "worst": 640.2999999523163
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 637.1999999284744,
+          "p95": 763.7999999523163,
+          "worst": 763.7999999523163
+        }
+      },
+      {
+        "name": "production",
+        "target": 100,
+        "working": true,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 2992.100000023842,
+          "p95": 3173.2000000476837,
+          "min": 2877.7000000476837,
+          "max": 3173.2000000476837
+        },
+        "pdfRequests": 144,
+        "outerHits": 144,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 4875.700000047684,
+          "p95": 6615.399999976158,
+          "min": 4438.200000047684,
+          "max": 6615.399999976158
+        },
+        "pairedMedianPercent": -38.63240150143407,
+        "historicalGithub": {
+          "n": 3,
+          "median": 2072.399999976158,
+          "p95": 2730.100000023842,
+          "worst": 2730.100000023842
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 1648,
+          "p95": 1993.1999999284744,
+          "worst": 1993.1999999284744
+        }
+      },
+      {
+        "name": "production",
+        "target": 200,
+        "working": false,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 6395.600000023842,
+          "p95": 7302.700000047684,
+          "min": 4672.899999976158,
+          "max": 7302.700000047684
+        },
+        "pdfRequests": 162,
+        "outerHits": 162,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 7296.5,
+          "p95": 8774.299999952316,
+          "min": 5402.199999928474,
+          "max": 8774.299999952316
+        },
+        "pairedMedianPercent": -12.347015692128526,
+        "historicalGithub": {
+          "n": 3,
+          "median": 2516.5,
+          "p95": 2748.5999999046326,
+          "worst": 2748.5999999046326
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 3229.2999999523163,
+          "p95": 3387,
+          "worst": 3387
+        }
+      },
+      {
+        "name": "production",
+        "target": 200,
+        "working": false,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 13128.200000047684,
+          "p95": 13876,
+          "min": 6752,
+          "max": 13876
+        },
+        "pdfRequests": 324,
+        "outerHits": 324,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 6534.700000047684,
+          "p95": 12237.899999976158,
+          "min": 5352.300000071526,
+          "max": 12237.899999976158
+        },
+        "pairedMedianPercent": 100.89981177333138,
+        "historicalGithub": {
+          "n": 3,
+          "median": 9460.100000023842,
+          "p95": 9786.699999928474,
+          "worst": 9786.699999928474
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 4998.599999904633,
+          "p95": 5499.599999904633,
+          "worst": 5499.599999904633
+        }
+      },
+      {
+        "name": "production",
+        "target": 200,
+        "working": true,
+        "answers": false,
+        "timeMs": {
+          "n": 3,
+          "median": 1835.2999999523163,
+          "p95": 1963.6999999284744,
+          "min": 1405.5,
+          "max": 1963.6999999284744
+        },
+        "pdfRequests": 162,
+        "outerHits": 162,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 1755.6999999284744,
+          "p95": 1782.2999999523163,
+          "min": 1016.6000000238419,
+          "max": 1782.2999999523163
+        },
+        "pairedMedianPercent": 4.533804182211343,
+        "historicalGithub": {
+          "n": 3,
+          "median": 1449.7999999523163,
+          "p95": 1583.2000000476837,
+          "worst": 1583.2000000476837
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 1549.6000000238419,
+          "p95": 1802.6000000238419,
+          "worst": 1802.6000000238419
+        }
+      },
+      {
+        "name": "production",
+        "target": 200,
+        "working": true,
+        "answers": true,
+        "timeMs": {
+          "n": 3,
+          "median": 4025.5999999046326,
+          "p95": 4333,
+          "min": 3621.6999999284744,
+          "max": 4333
+        },
+        "pdfRequests": 324,
+        "outerHits": 324,
+        "functionHits": 0,
+        "pairedControl": {
+          "n": 3,
+          "median": 3293.2999999523163,
+          "p95": 3538.7999999523163,
+          "min": 2949.100000023842,
+          "max": 3538.7999999523163
+        },
+        "pairedMedianPercent": 22.23605501967385,
+        "historicalGithub": {
+          "n": 3,
+          "median": 3076.2000000476837,
+          "p95": 3567.899999976158,
+          "worst": 3567.899999976158
+        },
+        "historicalOptimised": {
+          "n": 3,
+          "median": 3587.399999976158,
+          "p95": 3682.899999976158,
+          "worst": 3682.899999976158
+        }
+      }
+    ],
+    "concurrent": {
+      "previewUsers": 15,
+      "previewRequests": 45,
+      "previewLatencyMs": {
+        "n": 45,
+        "median": 102.94680000000005,
+        "p95": 348.50079999999997,
+        "min": 32.100799999999936,
+        "max": 480.7175
+      },
+      "simultaneous80MarkBuildsWithAnswers": [
+        {
+          "ms": 4528.800000071526,
+          "a4": true,
+          "paperBytes": 19330931,
+          "answerBytes": 4773626
+        },
+        {
+          "ms": 4916,
+          "a4": true,
+          "paperBytes": 19330931,
+          "answerBytes": 4773625
+        },
+        {
+          "ms": 11264.900000095367,
+          "a4": true,
+          "paperBytes": 19330931,
+          "answerBytes": 4773625
+        }
+      ]
+    },
+    "isolated200": [
+      {
+        "name": "production",
+        "repeat": 0,
+        "ms": 7987.600000023842,
+        "protocols": [
+          "h3"
+        ]
+      },
+      {
+        "name": "control",
+        "repeat": 0,
+        "ms": 7266.5,
+        "protocols": [
+          "h3"
+        ]
+      },
+      {
+        "name": "control",
+        "repeat": 1,
+        "ms": 5338.600000023842,
+        "protocols": [
+          "h3"
+        ]
+      },
+      {
+        "name": "production",
+        "repeat": 1,
+        "ms": 4507.299999952316,
+        "protocols": [
+          "h3"
+        ]
+      }
+    ],
+    "investigation": "Long-session 200-mark compact+answers median 13.13 s vs paired control 6.53 s. All production requests were outer-CDN HIT. Fresh isolated browsers with pre-build GC returned production 7.99/4.51 s vs control 7.27/5.34 s over HTTP/3. This does not establish one root cause: client/session state and network variability remain possible. No persistent endpoint failure or consistently reproduced production-only regression was established. No application/config changes made to hide slower results.",
+    "cache": "Production outer CF-Cache-Status HIT and Age demonstrate CDN reuse. X-PY-PDF-Cache and Server-Timing may be cached fill-time headers, so are not current invocation/read evidence. No forced cache purge; first observations are not guaranteed cold.",
+    "limits": "One UK desktop, n=3 warm timing runs per mode (p95=maximum); logical concurrent users, not independent physical iPads. Historical GitHub measurements used a different session/time and are not a controlled before/after experiment."
+  },
+  "monitoring": {
+    "tail": {
+      "events": 4283,
+      "outcomes": {
+        "ok": 4281,
+        "canceled": 2
+      },
+      "cpuMilliseconds": {
+        "n": 4283,
+        "median": 1,
+        "p95": 3,
+        "max": 16
+      },
+      "wallMilliseconds": {
+        "n": 4283,
+        "median": 85,
+        "p95": 193,
+        "max": 669
+      },
+      "colos": {
+        "LHR": 4283
+      },
+      "scripts": [
+        "pages-worker--26197948-production"
+      ],
+      "exceptions": 0,
+      "cpuTotalMilliseconds": 7209,
+      "above10ms": [
+        {
+          "cpuTime": 11,
+          "wallTime": 85,
+          "path": "/exams/questions/gcse/foundation/p1/edexcel-1ma1-1f-2020-november-q7.pdf",
+          "outcome": "ok"
+        },
+        {
+          "cpuTime": 15,
+          "wallTime": 102,
+          "path": "/exams/questions/gcse/foundation/working/p2/edexcel-1ma1-2f-2023-june-q13.pdf",
+          "outcome": "ok"
+        },
+        {
+          "cpuTime": 13,
+          "wallTime": 81,
+          "path": "/exams/questions/gcse/higher/working/p1/edexcel-1ma1-1h-2018-june-q13.pdf",
+          "outcome": "ok"
+        },
+        {
+          "cpuTime": 13,
+          "wallTime": 80,
+          "path": "/exams/questions/gcse/higher/working/p3/edexcel-1ma1-3h-2025-june-q3.pdf",
+          "outcome": "ok"
+        },
+        {
+          "cpuTime": 16,
+          "wallTime": 223,
+          "path": "/exams/source/a-level-maths/year-2/ocr-mei/inserts/p3/ocr-mei-h640-03-2024-june-insert.pdf",
+          "outcome": "ok"
+        }
+      ],
+      "note": "Live-tail subset; integer-ms precision; not a complete billing ledger.",
+      "httpStatuses": {
+        "200": 4283
+      }
+    },
+    "analyticsAt": "2026-12-08T21:08:46.253Z",
+    "accountGroupedRequests": 62025,
+    "analyticsErrors": 0,
+    "note": "Account-wide adaptive analytics includes staging/comparison work and unidentified groups; not production-only billing or exact real-time quota. 3 clientDisconnected outcomes in daily groups. Tail has two canceled outcomes with HTTP 200; no exceptions. Five sampled successful requests exceeded nominal 10 ms CPU.",
+    "networkIncident": "One 30-second HEAD timeout during the all-path sweep. Paused; 12 follow-up probes all 200 including 6 exact body SHA-256 matches across production/control. Resumed only unfinished paths; all 9755 passed. Cause remains uncertain. Monitoring covered this migration session, not a 24-hour guarantee."
+  },
+  "r2": {
+    "binding": "EXAM_PDFS -> pymaths-pdfs",
+    "publicAccess": "Disabled, confirmed in authenticated dashboard after migration.",
+    "observedAt": "2026-12-08T21:08Z",
+    "bucketSizeGB": 3.29,
+    "classAMonthApprox": 9620,
+    "classBMonthApprox": 93610,
+    "originalsPreserved": true,
+    "note": "Wrangler OAuth cannot read R2 public-domain settings (403); privacy confirmation came from the authenticated bucket dashboard, not the failed API request."
+  },
+  "rollback": {
+    "githubEnabled": true,
+    "health": {
+      "passed": true,
+      "status": 200,
+      "ip": "185.199.108.153",
+      "tlsAuthorized": true,
+      "server": "GitHub.com",
+      "bytes": 3665,
+      "ms": 83.9474
+    },
+    "plan": "../../../hosting/cloudflare/production/migration-plan.html",
+    "procedure": [
+      "For app-only recovery, redeploy the exact verified local release ZIP using the existing production project/config. Preserve private R2.",
+      "For hosting rollback, disable only the new www redirect rule; restore the four apex DNS-only A records 185.199.108.153 / .109.153 / .110.153 / .111.153 and www DNS-only CNAME pybacup.github.io from pre-dns/dns-backup.bind.txt.",
+      "Keep GitHub Pages/custom-domain settings enabled. Keep Pages domain associations for cached clients while DNS converges. Recheck normal TLS and real-host HTTPS; do not bypass certificate errors.",
+      "Do not modify nameservers, email records, bucket contents, source files or release tags. GitHub fallback is the prior deployment and lacks the new Calculator; it is not byte-identical to this release."
+    ]
+  },
+  "githubPages": {
+    "checkedAt": "2026-12-08T21:14:19.120Z",
+    "settings": {
+      "url": "https://api.github.com/repos/pybacup/pyworksheets/pages",
+      "status": "errored",
+      "cname": "pymaths.co.uk",
+      "custom_404": false,
+      "html_url": "https://pymaths.co.uk/",
+      "build_type": "legacy",
+      "source": {
+        "branch": "main",
+        "path": "/"
+      },
+      "public": true,
+      "protected_domain_state": null,
+      "pending_domain_unverified_at": null,
+      "https_certificate": {
+        "state": "approved",
+        "description": "The certificate has been approved.",
+        "domains": [
+          "pymaths.co.uk",
+          "www.pymaths.co.uk"
+        ],
+        "expires_at": "2027-02-15"
+      },
+      "https_enforced": true
+    },
+    "workflows": [
+      {
+        "id": 360872141,
+        "node_id": "W_kwDOUfXnK84VgnjN",
+        "name": "pages-build-deployment",
+        "path": "dynamic/pages/pages-build-deployment",
+        "state": "active",
+        "created_at": "2026-09-17T21:53:47.000+01:00",
+        "updated_at": "2026-09-17T21:53:47.000+01:00",
+        "url": "https://api.github.com/repos/pybacup/pyworksheets/actions/workflows/360872141",
+        "html_url": "https://github.com/pybacup/pyworksheets/actions/workflows/pages/pages-build-deployment",
+        "badge_url": "https://github.com/pybacup/pyworksheets/actions/workflows/pages/pages-build-deployment/badge.svg"
+      }
+    ],
+    "runs": [
+      {
+        "id": 47877616894,
+        "sha": "aa6cf4fd6b693877ae0b8179fbc03d6606eb9653",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 47874658648,
+        "sha": "4c67427091582197f3aa88a99bbf404ace498b51",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 47870740346,
+        "sha": "4c67427091582197f3aa88a99bbf404ace498b51",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 47215311715,
+        "sha": "a9bd685afded188a98f8b65830b41af6f6174e72",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47167083794,
+        "sha": "6882f08c24bcabf76fdac96c4392619117ced9eb",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46955010919,
+        "sha": "5a2c546ea6639d27cc992ff0f566d649930904b5",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46952273643,
+        "sha": "cfde628f9e8d3384ef40a5d85f0f18a405614d49",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46378491306,
+        "sha": "fc186d7b5850ff5d13b6fb167ffb7e3a75598098",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46371515222,
+        "sha": "c9df9cf934603e8201e77adffdcb0bc5a2a4b4a7",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46185205600,
+        "sha": "bbab88524c80d810b2a13bcfba5c2b01b28f8f5c",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46123126599,
+        "sha": "817d0c3912b3c0123f6a042b47bb935cb1bf5ff4",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46075762755,
+        "sha": "936ae26de3db4844fd36cd5a40e3e37d68b2db58",
+        "event": "dynamic",
+        "branch": "main",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "main": "aa6cf4fd6b693877ae0b8179fbc03d6606eb9653",
+    "note": "Settings unchanged. Protect the retained rollback publishing source before merging main; do not assume source-branch changes are build-free."
+  },
+  "restrictions": "No deployment, DNS, Pages setting, Calculator or main changes during release finalisation."
+}

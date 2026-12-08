@@ -1,0 +1,55 @@
+PY Maths — Cloudflare Production v1.0.0
+Prepared stable tag: pymaths-cloudflare-v1.0.0
+Status: draft release; not published automatically by this finalisation.
+Application commit: 46300744fd2fda6ff577da9313d46697bc68bc90
+Approved RC: pymaths-cloudflare-v1.0.0-rc.1 (same application commit)
+Production deployment: 4f569ee8-faf1-4e2d-b0e4-0d17b722868f
+Production URLs: https://pymaths.co.uk/ and https://www.pymaths.co.uk/
+Calculator: https://pymaths.co.uk/calculator.html
+
+Cloudflare Pages static website and PDF-only Pages Functions, private R2 binding,
+same-origin streamed PDF delivery, edge/browser caching, native byte ranges and
+bounded four-request client fetching. 55-file, 7.55 MB website bundle; no PDFs,
+admin tools or development reports in the deployment.
+
+Preserves Worksheets, seven Games, PY Exams v1.1 and Calculator v0.1 unchanged.
+All eight examination banks, 3,116 questions, 160 papers, 9,348 individual PDF
+variants and 9,755 total public PDF objects (3,289,545,141 bytes) remain available.
+Official sources, answers, working space, reading inserts and corrections retained.
+Both stable PY Exams release tags are preserved.
+
+Verification: Cloudflare deployment metadata confirms the exact commit; live
+homepage, Calculator and question-index hashes match the reviewed release.
+Preflight full R2 response SHA-256 verification covered all 9,755 objects.
+Post-cutover live availability/size/type/integrity-metadata sweep covered all
+9,755 paths; this HEAD sweep is not a second full-response hash verification.
+All eight banks x four export modes passed on the live domain; 54 generated PDFs
+passed A4/source-heading/order checks. Official insert/correction checks passed.
+Worksheets real Sheets loading/search, Games responsive pages and Calculator's
+22 active keys, arithmetic, keyboard/touch and responsive targets passed.
+Exact unchanged checkpoint regression: 242 JavaScript, 37 Python and 25 additional
+focused Cloudflare tests passed. Live integration suites rerun after cutover.
+
+Performance and limitations are recorded fully in production-verification.json
+and operations.html. Warm compact median seconds, without/with answers:
+80 marks 3.00 / 2.38; 100 marks 1.52 / 4.29; 200 marks 6.40 / 13.13.
+Fresh-browser follow-up for 200 marks + answers: production 7.99 and 4.51 s,
+identical pages.dev control 7.27 and 5.34 s, HTTP/3. Preserve the slower long-session
+results; no claim of universally faster performance. One isolated 30-second HEAD
+timeout remains unexplained; follow-up hashes and the resumed full sweep passed.
+Free-tier request/CPU capacity remains a monitoring item. No paid plan purchased.
+
+Only planned website DNS changes were made during the approved migration.
+R2 public access remains disabled. GitHub Pages remains available as rollback.
+Main still uses legacy Pages auto-publication: do not merge the checkpoint into
+main until the retained rollback publishing source has been protected separately.
+The Cloudflare CI example remains inactive. Stable GitHub release is prepared as
+a draft; publishing its final tag/release is separate from the approved RC push.
+No new deployment, DNS change, Calculator change or main merge occurs here.
+
+The stable ZIP is byte-identical to the reviewed candidate ZIP; only its download
+filename changes. SHA-256:
+9e87df9c74f6b27a1440af444130812caa9304a294659f8acd14f8c74963b70b
+
+Future website/PDF upload, verification, approval, deployment and recovery
+procedures: hosting/cloudflare/production/operations.html.
