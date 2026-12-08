@@ -1,6 +1,7 @@
 PY Maths — Cloudflare Production v1.0.0
-Prepared stable tag: pymaths-cloudflare-v1.0.0
-Status: draft release; not published automatically by this finalisation.
+Stable tag: pymaths-cloudflare-v1.0.0
+Status: published stable release, approved 8 December 2026.
+Release: https://github.com/pybacup/pyworksheets/releases/tag/pymaths-cloudflare-v1.0.0
 Application commit: 46300744fd2fda6ff577da9313d46697bc68bc90
 Approved RC: pymaths-cloudflare-v1.0.0-rc.1 (same application commit)
 Production deployment: 4f569ee8-faf1-4e2d-b0e4-0d17b722868f
@@ -43,8 +44,8 @@ Only planned website DNS changes were made during the approved migration.
 R2 public access remains disabled. GitHub Pages remains available as rollback.
 Main still uses legacy Pages auto-publication: do not merge the checkpoint into
 main until the retained rollback publishing source has been protected separately.
-The Cloudflare CI example remains inactive. Stable GitHub release is prepared as
-a draft; publishing its final tag/release is separate from the approved RC push.
+The Cloudflare CI example remains inactive. Stable GitHub release and its final
+tag are published with explicit approval, without merging main.
 No new deployment, DNS change, Calculator change or main merge occurs here.
 
 The stable ZIP is byte-identical to the reviewed candidate ZIP; only its download

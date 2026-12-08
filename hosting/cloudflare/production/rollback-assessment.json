@@ -1,0 +1,428 @@
+{
+  "recordedAt": "2026-12-08T21:34:27.877Z",
+  "release": {
+    "publishedAt": "2026-12-08T21:25:11Z",
+    "url": "https://github.com/pybacup/pyworksheets/releases/tag/pymaths-cloudflare-v1.0.0",
+    "tag": "pymaths-cloudflare-v1.0.0",
+    "target": "46300744fd2fda6ff577da9313d46697bc68bc90",
+    "id": 474348175,
+    "assets": [
+      {
+        "name": "file-manifest.json",
+        "size": 8993,
+        "digest": "sha256:69612cf31b4d74ee5b2cfd5f3e796b9c4a77975916e31f7a2a32910f659508ff"
+      },
+      {
+        "name": "pymaths-cloudflare-v1.0.0.zip",
+        "size": 2533334,
+        "digest": "sha256:9e87df9c74f6b27a1440af444130812caa9304a294659f8acd14f8c74963b70b"
+      },
+      {
+        "name": "release-artifacts.json",
+        "size": 455,
+        "digest": "sha256:b70d05eb48cc6b092a43e15d6054818bce38500832d8cac74fb4b266696e2b3c"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 96,
+        "digest": "sha256:3a6c04015fa30fd08b1ff214871486a2c07454a7560e72e0177b6a0f263b0df3"
+      }
+    ]
+  },
+  "lastSuccessfulGitHubPages": {
+    "id": 47215311715,
+    "url": "https://github.com/pybacup/pyworksheets/actions/runs/47215311715",
+    "commit": "a9bd685afded188a98f8b65830b41af6f6174e72",
+    "completed": "2026-12-03T22:20:26Z"
+  },
+  "githubPagesSettings": {
+    "url": "https://api.github.com/repos/pybacup/pyworksheets/pages",
+    "status": "errored",
+    "cname": "pymaths.co.uk",
+    "custom_404": false,
+    "html_url": "https://pymaths.co.uk/",
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "public": true,
+    "protected_domain_state": null,
+    "pending_domain_unverified_at": null,
+    "https_certificate": {
+      "state": "approved",
+      "description": "The certificate has been approved.",
+      "domains": [
+        "pymaths.co.uk",
+        "www.pymaths.co.uk"
+      ],
+      "expires_at": "2027-02-15"
+    },
+    "https_enforced": true
+  },
+  "snapshot": {
+    "commit": "a9bd685afded188a98f8b65830b41af6f6174e72",
+    "questions": 3116,
+    "files": 10102,
+    "trackedBytes": 3359105560,
+    "pdfFiles": 9780,
+    "pdfBytes": 3339274481,
+    "folders": {
+      ".gitignore": {
+        "files": 1,
+        "bytes": 288
+      },
+      "CNAME": {
+        "files": 1,
+        "bytes": 13
+      },
+      "_config.yml": {
+        "files": 1,
+        "bytes": 88
+      },
+      "assets": {
+        "files": 29,
+        "bytes": 2275491
+      },
+      "exams": {
+        "files": 9833,
+        "bytes": 3295103659
+      },
+      "fell-results": {
+        "files": 11,
+        "bytes": 36998
+      },
+      "fraction-frenzy.html": {
+        "files": 1,
+        "bytes": 5792
+      },
+      "games.html": {
+        "files": 1,
+        "bytes": 7252
+      },
+      "games": {
+        "files": 4,
+        "bytes": 54829
+      },
+      "index.html": {
+        "files": 1,
+        "bytes": 3665
+      },
+      "negative-blaster.html": {
+        "files": 1,
+        "bytes": 5531
+      },
+      "output": {
+        "files": 32,
+        "bytes": 49772179
+      },
+      "previews": {
+        "files": 1,
+        "bytes": 1494633
+      },
+      "pyexams.html": {
+        "files": 1,
+        "bytes": 8118
+      },
+      "race-entry-mockup.html": {
+        "files": 1,
+        "bytes": 23593
+      },
+      "standard-form-match.html": {
+        "files": 1,
+        "bytes": 4177
+      },
+      "tests": {
+        "files": 75,
+        "bytes": 390267
+      },
+      "tools": {
+        "files": 106,
+        "bytes": 9889022
+      },
+      "worksheets.html": {
+        "files": 1,
+        "bytes": 29965
+      }
+    },
+    "allRecordPDFRefs": 9739,
+    "missingRecordPDFRefs": [],
+    "recordReferencedPDFBytes": 3276383738,
+    "currentManifestPathsPresent": 9755,
+    "currentManifestPathsMissing": [],
+    "publicPDFBytes": 3289545141,
+    "pdfFilesBelow1GiB": false
+  },
+  "successfulLogEvidence": [
+    {
+      "run": 47215311715,
+      "job": "build",
+      "status": 200,
+      "lines": [
+        "2026-12-03T22:18:28.2344787Z Artifact github-pages has been successfully uploaded! Final size is 2424677942 bytes. Artifact ID is 15778808086"
+      ]
+    },
+    {
+      "run": 47215311715,
+      "job": "report-build-status",
+      "status": 200,
+      "lines": []
+    },
+    {
+      "run": 47215311715,
+      "job": "deploy",
+      "status": 200,
+      "lines": [
+        "2026-12-03T22:18:45.6901301Z ##[warning]Uploaded artifact size of 2424677942 bytes exceeds the allowed size of 1 GB. Deployment might fail.",
+        "2026-12-03T22:18:47.5732715Z Created deployment for a9bd685afded188a98f8b65830b41af6f6174e72, ID: a9bd685afded188a98f8b65830b41af6f6174e72"
+      ]
+    }
+  ],
+  "successfulArtifactAvailability": {
+    "total_count": 0,
+    "artifacts": []
+  },
+  "retainedOrigin": {
+    "passed": true,
+    "checkedAt": "2026-12-08T21:30:59.458Z",
+    "commit": "a9bd685afded188a98f8b65830b41af6f6174e72",
+    "method": "Real-host TLS, request-only IP override to GitHub origin; no DNS change. Root/Exams body hashes and compact PDF availability from eight banks.",
+    "rows": [
+      {
+        "key": "index.html",
+        "status": 200,
+        "ms": 196.3285,
+        "bytes": 3665,
+        "server": "GitHub.com",
+        "bodyMatchesSnapshot": true
+      },
+      {
+        "key": "pyexams.html",
+        "status": 200,
+        "ms": 211.37809999999996,
+        "bytes": 8118,
+        "server": "GitHub.com",
+        "bodyMatchesSnapshot": true
+      },
+      {
+        "key": "exams/questions/a-level-further-maths/year-1/pure/matrices/ocr-y410-01-2018-q1.pdf",
+        "status": 200,
+        "ms": 179.51330000000007,
+        "bytes": 127779,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2024-june-q1.pdf",
+        "status": 200,
+        "ms": 186.99350000000004,
+        "bytes": 522769,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/gcse/foundation/p1/edexcel-1ma1-1f-2024-june-q1.pdf",
+        "status": 200,
+        "ms": 234.8601,
+        "bytes": 600791,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2025-june-q1.pdf",
+        "status": 200,
+        "ms": 147.1280999999999,
+        "bytes": 222263,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2025-june-q1.pdf",
+        "status": 200,
+        "ms": 265.15449999999987,
+        "bytes": 166609,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q1.pdf",
+        "status": 200,
+        "ms": 162.12670000000003,
+        "bytes": 151317,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/a-level-further-maths/year-1/numerical-methods/errors-and-accuracy/ocr-y414-01-2018-june-q1.pdf",
+        "status": 200,
+        "ms": 775.9135999999999,
+        "bytes": 150321,
+        "server": "GitHub.com"
+      },
+      {
+        "key": "exams/questions/a-level-further-maths/year-2/numerical-methods/use-of-technology/ocr-y434-01-2019-june-q1.pdf",
+        "status": 200,
+        "ms": 248.97260000000006,
+        "bytes": 152340,
+        "server": "GitHub.com"
+      }
+    ]
+  },
+  "localRecovery": {
+    "startedAt": "2026-12-08T21:30:15.042Z",
+    "passed": true,
+    "scope": "Local restore from public GitHub stable release, original PDFs read-only; no Cloudflare/R2 or public DNS used. Not a tested public hosting failover.",
+    "pdfs": 9755,
+    "samples": [
+      "exams/questions/a-level-further-maths/year-1/pure/matrices/ocr-y410-01-2018-q1.pdf",
+      "exams/questions/a-level-further-maths/year-1/pure/matrices/working-space/ocr-y410-01-2018-q1.pdf",
+      "exams/answers/a-level-further-maths/year-1/pure/matrices/ocr-y410-01-2018-q1.pdf",
+      "exams/questions/gcse/higher/p1/edexcel-1ma1-1h-2024-june-q1.pdf",
+      "exams/questions/gcse/higher/working/p1/edexcel-1ma1-1h-2024-june-q1.pdf",
+      "exams/answers/gcse/higher/p1/edexcel-1ma1-1h-2024-june-q1.pdf",
+      "exams/questions/gcse/foundation/p1/edexcel-1ma1-1f-2024-june-q1.pdf",
+      "exams/questions/gcse/foundation/working/p1/edexcel-1ma1-1f-2024-june-q1.pdf",
+      "exams/answers/gcse/foundation/p1/edexcel-1ma1-1f-2024-june-q1.pdf",
+      "exams/questions/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2025-june-q1.pdf",
+      "exams/questions/a-level-maths/year-1/ocr-mei/p1/working-space/ocr-mei-h630-01-2025-june-q1.pdf",
+      "exams/answers/a-level-maths/year-1/ocr-mei/p1/ocr-mei-h630-01-2025-june-q1.pdf",
+      "exams/questions/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2024-june-q18.pdf",
+      "exams/questions/a-level-maths/year-2/ocr-mei/p3/working-space/ocr-mei-h640-03-2024-june-q18.pdf",
+      "exams/answers/a-level-maths/year-2/ocr-mei/p3/ocr-mei-h640-03-2024-june-q18.pdf",
+      "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q1.pdf",
+      "exams/questions/a-level-further-maths/year-2/pure/complex-numbers/working-space/ocr-y420-01-2025-june-q1.pdf",
+      "exams/answers/a-level-further-maths/year-2/pure/complex-numbers/ocr-y420-01-2025-june-q1.pdf",
+      "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+      "exams/questions/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/working-space/ocr-y414-01-2018-june-q3.pdf",
+      "exams/answers/a-level-further-maths/year-1/numerical-methods/numerical-differentiation/ocr-y414-01-2018-june-q3.pdf",
+      "exams/questions/a-level-further-maths/year-2/numerical-methods/use-of-technology/ocr-y434-01-2019-june-q1.pdf",
+      "exams/questions/a-level-further-maths/year-2/numerical-methods/use-of-technology/working-space/ocr-y434-01-2019-june-q1.pdf",
+      "exams/answers/a-level-further-maths/year-2/numerical-methods/use-of-technology/ocr-y434-01-2019-june-q1.pdf"
+    ],
+    "exports": [
+      {
+        "name": "compact",
+        "a4": true,
+        "answers": false,
+        "working": false,
+        "expectedHeadings": [
+          "OCR Â· A-Level Further Maths Â· Y410/01 May 2018 Â· Question 1 Â· 4 marks",
+          "Pearson Edexcel Â· GCSE Maths Higher Â· Paper 1 Â· 1MA1/1H June 2024 Â· Question 1 Â· 2 marks",
+          "Pearson Edexcel Â· GCSE Maths Foundation Â· Paper 1 Â· 1MA1/1F June 2024 Â· Question 1 Â· 1 marks",
+          "OCR MEI Â· A-Level Maths Â· H630/01 June 2025 Â· Question 1 Â· 3 marks",
+          "OCR MEI Â· A-Level Maths Â· H640/03 June 2024 Â· Question 18 Â· 2 marks",
+          "OCR Â· A-Level Further Maths Â· Y420/01 June 2025 Â· Question 1 Â· 4 marks",
+          "OCR Â· A-Level Further Maths Â· Y414/01 June 2018 Â· Question 3 Â· 8 marks",
+          "OCR Â· A-Level Further Maths Â· Y434/01 June 2019 Â· Question 1 Â· 6 marks"
+        ]
+      },
+      {
+        "name": "compact-with-answers",
+        "a4": true,
+        "answers": true,
+        "working": false,
+        "expectedHeadings": [
+          "OCR Â· A-Level Further Maths Â· Y410/01 May 2018 Â· Question 1 Â· 4 marks",
+          "Pearson Edexcel Â· GCSE Maths Higher Â· Paper 1 Â· 1MA1/1H June 2024 Â· Question 1 Â· 2 marks",
+          "Pearson Edexcel Â· GCSE Maths Foundation Â· Paper 1 Â· 1MA1/1F June 2024 Â· Question 1 Â· 1 marks",
+          "OCR MEI Â· A-Level Maths Â· H630/01 June 2025 Â· Question 1 Â· 3 marks",
+          "OCR MEI Â· A-Level Maths Â· H640/03 June 2024 Â· Question 18 Â· 2 marks",
+          "OCR Â· A-Level Further Maths Â· Y420/01 June 2025 Â· Question 1 Â· 4 marks",
+          "OCR Â· A-Level Further Maths Â· Y414/01 June 2018 Â· Question 3 Â· 8 marks",
+          "OCR Â· A-Level Further Maths Â· Y434/01 June 2019 Â· Question 1 Â· 6 marks"
+        ]
+      },
+      {
+        "name": "working",
+        "a4": true,
+        "answers": false,
+        "working": true,
+        "expectedHeadings": [
+          "OCR Â· A-Level Further Maths Â· Y410/01 May 2018 Â· Question 1 Â· 4 marks",
+          "Pearson Edexcel Â· GCSE Maths Higher Â· Paper 1 Â· 1MA1/1H June 2024 Â· Question 1 Â· 2 marks",
+          "Pearson Edexcel Â· GCSE Maths Foundation Â· Paper 1 Â· 1MA1/1F June 2024 Â· Question 1 Â· 1 marks",
+          "OCR MEI Â· A-Level Maths Â· H630/01 June 2025 Â· Question 1 Â· 3 marks",
+          "OCR MEI Â· A-Level Maths Â· H640/03 June 2024 Â· Question 18 Â· 2 marks",
+          "OCR Â· A-Level Further Maths Â· Y420/01 June 2025 Â· Question 1 Â· 4 marks",
+          "OCR Â· A-Level Further Maths Â· Y414/01 June 2018 Â· Question 3 Â· 8 marks",
+          "OCR Â· A-Level Further Maths Â· Y434/01 June 2019 Â· Question 1 Â· 6 marks"
+        ]
+      },
+      {
+        "name": "working-with-answers",
+        "a4": true,
+        "answers": true,
+        "working": true,
+        "expectedHeadings": [
+          "OCR Â· A-Level Further Maths Â· Y410/01 May 2018 Â· Question 1 Â· 4 marks",
+          "Pearson Edexcel Â· GCSE Maths Higher Â· Paper 1 Â· 1MA1/1H June 2024 Â· Question 1 Â· 2 marks",
+          "Pearson Edexcel Â· GCSE Maths Foundation Â· Paper 1 Â· 1MA1/1F June 2024 Â· Question 1 Â· 1 marks",
+          "OCR MEI Â· A-Level Maths Â· H630/01 June 2025 Â· Question 1 Â· 3 marks",
+          "OCR MEI Â· A-Level Maths Â· H640/03 June 2024 Â· Question 18 Â· 2 marks",
+          "OCR Â· A-Level Further Maths Â· Y420/01 June 2025 Â· Question 1 Â· 4 marks",
+          "OCR Â· A-Level Further Maths Â· Y414/01 June 2018 Â· Question 3 Â· 8 marks",
+          "OCR Â· A-Level Further Maths Â· Y434/01 June 2019 Â· Question 1 Â· 6 marks"
+        ]
+      }
+    ],
+    "banks": 8,
+    "questionIDs": [
+      "ocr-y410-01-2018-q1",
+      "edexcel-1ma1-1h-2024-june-q1",
+      "edexcel-1ma1-1f-2024-june-q1",
+      "ocr-mei-h630-01-2025-june-q1",
+      "ocr-mei-h640-03-2024-june-q18",
+      "ocr-y420-01-2025-june-q1",
+      "ocr-y414-01-2018-june-q3",
+      "ocr-y434-01-2019-june-q1"
+    ],
+    "completedAt": "2026-12-08T21:30:18.572Z",
+    "serverStats": {
+      "requests": 105,
+      "pdfRequests": 80,
+      "errors": 0
+    },
+    "pdfTextChecks": [
+      {
+        "file": "compact.pdf",
+        "pages": 5,
+        "orderedSourceHeadings": 8
+      },
+      {
+        "file": "compact-with-answers.pdf",
+        "pages": 5,
+        "orderedSourceHeadings": 8
+      },
+      {
+        "file": "compact-with-answers-answers.pdf",
+        "pages": 3,
+        "orderedSourceHeadings": 8
+      },
+      {
+        "file": "working.pdf",
+        "pages": 12,
+        "orderedSourceHeadings": 8
+      },
+      {
+        "file": "working-with-answers.pdf",
+        "pages": 12,
+        "orderedSourceHeadings": 8
+      },
+      {
+        "file": "working-with-answers-answers.pdf",
+        "pages": 3,
+        "orderedSourceHeadings": 8
+      }
+    ]
+  },
+  "conclusions": {
+    "fullFrozenBranchFitsPages": false,
+    "minimumRequiredPublicPDFBytes": 3289545141,
+    "localRecoveryPassed": true,
+    "independentPublicFailoverTested": false,
+    "pagesSourceChanged": false,
+    "mainChanged": false,
+    "cloudflareProductionChanged": false,
+    "dnsChanged": false,
+    "r2Changed": false,
+    "calculatorChanged": false
+  },
+  "sources": [
+    "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+    "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+  ]
+}
