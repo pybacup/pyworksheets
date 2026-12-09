@@ -95,3 +95,14 @@
 .calc .answer-exact{display:inline-flex;white-space:nowrap;flex:0 0 auto;font-size:.85em;line-height:1.2}
 .calc .answer-exact .math-sequence{min-height:1.2em}
 .calc button[data-action="SHIFT"][aria-pressed="true"]{outline:2px solid #e4b963;outline-offset:2px}
+.calc .input-standard{display:inline-flex;align-items:flex-start;vertical-align:middle}
+.calc .math-coefficient,.calc .standard-times{padding-top:.3em;display:inline-flex;align-items:center}
+.calc .standard-times{white-space:nowrap;margin:0 .05em}
+.calc .math-constant{font-style:italic}
+.calculator-settings{width:min(420px,calc(100vw - 24px));max-height:calc(100svh - 24px);overflow:auto;border:1px solid #bad0c4;border-radius:16px;padding:22px;color:#164d43;background:#fbfdfb;box-shadow:0 20px 60px #0005}
+.calculator-settings::backdrop{background:#102c2980}
+.calculator-settings form{display:grid;gap:10px}.calculator-settings h2{margin:0 0 6px;font:600 22px system-ui}
+.calculator-settings label{font-weight:600}.calculator-settings select{display:block;width:100%;min-height:44px;padding:8px;font:inherit;border:1px solid #9abbb0;border-radius:7px;background:white;color:#164d43}
+.calculator-settings p{font-size:14px;line-height:1.45;margin:6px 0}.settings-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.calculator-settings button{min-height:44px;padding:8px 12px;border:1px solid #9abbb0;border-radius:7px;font:inherit;background:#e8f2ec;color:#164d43;cursor:pointer;touch-action:manipulation}.calculator-settings button[type="submit"]{background:#155e54;color:white}
+.calculator-settings :focus-visible{outline:3px solid #b88023;outline-offset:2px}
