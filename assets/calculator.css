@@ -46,3 +46,36 @@
  .calc .nav button{font-size:13px}
  .calc{--science-diameter:36px;--nav-diameter:22px;--key-gap:4px;--legend-height:8px;--legend-gap:1px;--tap-outset:4px;grid-template-rows:20px minmax(108px,1fr) 12px auto auto auto 22px;gap:4px;padding:10px 10px 16px}.calc header b{font-size:18px}.calc header span{font-size:7px;letter-spacing:.4px}.calc .screen{padding:6px;border-width:4px;grid-template-rows:10px minmax(26px,1fr) 52px}.calc .expr{font-size:21px}.calc .result{font-size:24px}.calc .science button{font-size:14px}.calc .science button.small{font-size:11px}.calc .numbers button.small{font-size:9px}.calc button[data-action="DEL"],.calc button[data-action="AC"]{font-size:11px}.calc .hint,.calc .navlabel,.calc .numbers .hint{font-size:7px}
 }
+/* Natural input is contained entirely inside the approved v0.2 LCD geometry. */
+.calc .expr{cursor:text;scrollbar-width:thin;outline-offset:-2px;padding-top:0}
+.calc .expr>.math-sequence{vertical-align:top}
+.calc .math-sequence{display:inline-flex;align-items:center;vertical-align:middle;white-space:nowrap;min-width:.3em;min-height:1.15em}
+.calc .math-token{display:inline-block;white-space:pre}
+.calc .input-fraction{display:inline-grid;grid-template-rows:auto auto;align-items:center;text-align:center;vertical-align:middle;margin:0 .13em;font-size:max(14px,.9em);line-height:1.15;min-width:1.15em}
+.calc .input-fraction .input-fraction{font-size:max(12px,.65em)}
+.calc .math-numerator,.calc .math-denominator{display:flex;justify-content:center;padding:.07em .18em;min-width:1.1em}
+.calc .math-numerator{border-bottom:1.5px solid currentColor}
+.calc .math-placeholder{color:#566b57;opacity:.8;min-width:.65em;text-align:center}
+.calc .math-caret{display:inline-block;flex:none;width:2px;height:1.05em;margin:0 1px;background:#172e22;animation:math-cursor 1s step-end infinite}
+.calc .math-finished .math-caret{visibility:hidden}
+@keyframes math-cursor{0%,100%{opacity:1}50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.calc .math-caret{animation:none}}
+.calc .fraction-key-icon{display:inline-flex;flex-direction:column;align-items:center;font-size:9px;line-height:1.1}
+.calc .fraction-key-icon span{padding:0 3px}.calc .fraction-key-icon span:first-child{border-bottom:1px solid currentColor}
+.calc .nav button:not(:disabled)::after{content:"";position:absolute;inset:calc((var(--nav-diameter) - 44px)/2);border-radius:50%;transform:translateY(-2px)}
+.calc .math-error{font-size:18px;line-height:1.2}
+
+/* Fixed LCD viewports: input stays top-left, fitted answer bottom-right. */
+.calc .screen{--lcd-x:10px;--lcd-y:8px;--lcd-status:12px;position:relative;display:block}
+.calc .screen .status{position:absolute;left:var(--lcd-x);right:var(--lcd-x);top:var(--lcd-y);height:var(--lcd-status)}
+.calc .screen .expr{position:absolute;left:var(--lcd-x);right:var(--lcd-x);top:calc(var(--lcd-y) + var(--lcd-status) + 2px);bottom:var(--lcd-y);padding:0;overflow:auto;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;white-space:nowrap}
+.calc .screen .result{position:absolute;right:var(--lcd-x);bottom:var(--lcd-y);width:max-content;max-width:calc(100% - 2 * var(--lcd-x));max-height:calc(100% - 2 * var(--lcd-y) - var(--lcd-status) - 2px);height:auto;white-space:nowrap;overflow-wrap:normal;text-align:right;line-height:1.15;overflow:auto;scrollbar-width:none;-ms-overflow-style:none}
+.calc .screen .result:empty{display:none}
+.calc .screen .expr::-webkit-scrollbar,.calc .screen .result::-webkit-scrollbar{display:none;width:0;height:0}
+.calc .answer-value{display:inline-block;white-space:nowrap;vertical-align:bottom}
+.calc .screen .result{display:flex;align-items:flex-end}
+.calc .screen .result>.frac,.calc .screen .result>.answer-value{flex:0 0 auto}
+.calc .screen .result>.frac{line-height:1.2}
+.calc .answer-scientific{line-height:1.35}.calc .answer-scientific sup{font-size:.62em;line-height:0;vertical-align:super;margin-left:.06em}
+@media(max-height:850px){.calc .screen{--lcd-x:8px;--lcd-y:6px;--lcd-status:10px}}
+@media(max-width:360px),(max-width:700px) and (max-height:500px){.calc .screen{--lcd-x:6px;--lcd-y:6px;--lcd-status:10px}}
