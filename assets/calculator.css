@@ -106,3 +106,8 @@
 .calculator-settings p{font-size:14px;line-height:1.45;margin:6px 0}.settings-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
 .calculator-settings button{min-height:44px;padding:8px 12px;border:1px solid #9abbb0;border-radius:7px;font:inherit;background:#e8f2ec;color:#164d43;cursor:pointer;touch-action:manipulation}.calculator-settings button[type="submit"]{background:#155e54;color:white}
 .calculator-settings :focus-visible{outline:3px solid #b88023;outline-offset:2px}
+.calc .input-function{display:inline-flex;align-items:center;vertical-align:middle;margin:0 .04em}
+.calc .function-label{font-style:normal;white-space:nowrap;display:inline-block}
+.calc .function-inverse{font-size:.62em;line-height:0;vertical-align:super;margin-left:.03em}
+.calc .function-bracket{align-self:center}
+.calc .math-argument{display:inline-flex;align-items:center;min-width:.3em}
