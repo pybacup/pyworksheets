@@ -79,3 +79,19 @@
 .calc .answer-scientific{line-height:1.35}.calc .answer-scientific sup{font-size:.62em;line-height:0;vertical-align:super;margin-left:.06em}
 @media(max-height:850px){.calc .screen{--lcd-x:8px;--lcd-y:6px;--lcd-status:10px}}
 @media(max-width:360px),(max-width:700px) and (max-height:500px){.calc .screen{--lcd-x:6px;--lcd-y:6px;--lcd-status:10px}}
+/* Structured powers and radicals stay inside the fixed LCD viewports. */
+.calc .input-power{display:inline-flex;align-items:flex-start;vertical-align:middle;margin:0 .04em}
+.calc .math-base{padding-top:.3em}
+.calc .power-base-group{display:inline-flex;align-items:center}
+.calc .power-base-group::before{content:'(';font-size:1.2em}
+.calc .power-base-group::after{content:')';font-size:1.2em}
+.calc .math-exponent{display:inline-flex;font-size:max(12px,.68em);line-height:1.15;vertical-align:super;margin:0 .06em 0 .02em;min-width:.35em}
+.calc .input-root{display:inline-flex;align-items:stretch;vertical-align:middle;margin:0 .08em;padding-top:.12em}
+.calc .math-index{align-self:flex-start;font-size:max(12px,.55em);margin-top:-.2em;margin-right:-.1em;z-index:1;min-width:.3em}
+.calc .root-index-default{display:none}
+.calc .radical-sign{position:relative;flex:0 0 .65em;min-width:.65em}
+.calc .radical-sign svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.calc .math-radicand{border-top:1.5px solid currentColor;display:inline-flex;align-items:center;padding:.05em .12em .02em .03em}
+.calc .answer-exact{display:inline-flex;white-space:nowrap;flex:0 0 auto;font-size:.85em;line-height:1.2}
+.calc .answer-exact .math-sequence{min-height:1.2em}
+.calc button[data-action="SHIFT"][aria-pressed="true"]{outline:2px solid #e4b963;outline-offset:2px}
