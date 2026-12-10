@@ -86,12 +86,13 @@
 .calc .power-base-group::before{content:'(';font-size:1.2em}
 .calc .power-base-group::after{content:')';font-size:1.2em}
 .calc .math-exponent{display:inline-flex;font-size:max(12px,.68em);line-height:1.15;vertical-align:super;margin:0 .06em 0 .02em;min-width:.35em}
-.calc .input-root{display:inline-flex;align-items:stretch;vertical-align:middle;margin:0 .08em;padding-top:.12em}
-.calc .math-index{align-self:flex-start;font-size:max(12px,.55em);margin-top:-.2em;margin-right:-.1em;z-index:1;min-width:.3em}
+.calc .input-root{display:inline-flex;align-items:center;vertical-align:middle;margin:0 .025em}
+.calc .math-index{align-self:flex-start;font-size:max(12px,.55em);margin-top:.05em;margin-right:-.24em;z-index:1;min-width:.3em}
 .calc .root-index-default{display:none}
-.calc .radical-sign{position:relative;flex:0 0 .65em;min-width:.65em}
-.calc .radical-sign svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.calc .math-radicand{border-top:1.5px solid currentColor;display:inline-flex;align-items:center;padding:.05em .12em .02em .03em}
+.calc .radical-body{position:relative;display:inline-flex;align-items:center;padding:.16em .09em .04em .66em}
+.calc .radical-assembly{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.calc .radical-assembly path{fill:none;stroke:currentColor;stroke-linejoin:miter;stroke-linecap:butt}
+.calc .math-radicand{display:inline-flex;align-items:center;padding:0}
 .calc .answer-exact{display:inline-flex;white-space:nowrap;flex:0 0 auto;font-size:.85em;line-height:1.2}
 .calc .answer-exact .math-sequence{min-height:1.2em}
 .calc button[data-action="SHIFT"][aria-pressed="true"]{outline:2px solid #e4b963;outline-offset:2px}
@@ -111,3 +112,8 @@
 .calc .function-inverse{font-size:.62em;line-height:0;vertical-align:super;margin-left:.03em}
 .calc .function-bracket{align-self:center}
 .calc .math-argument{display:inline-flex;align-items:center;min-width:.3em}
+
+/* Editable log bases share the mathematical baseline without moving any key. */
+.calc .input-log{display:inline-flex;align-items:baseline;vertical-align:middle;margin:0 .035em}
+.calc .input-log>.math-base{display:inline-flex;font-size:max(12px,.62em);line-height:1.15;padding:0;position:relative;top:.25em;margin:0 .045em 0 .015em;min-width:.35em}
+.calc .input-log>.math-argument{align-self:center}
