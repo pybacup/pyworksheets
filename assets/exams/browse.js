@@ -1,12 +1,13 @@
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id),C=ExamCore,U=ExamUI,P=ExamPractice,S=ExamSelection,basket=new P.Basket();
+let directTopics=false;
 let entries=[],visible=[],busy=false,downloadURL=null,answersURL=null,pendingClosest=null,lastGenerated=[],lastTarget=null;
 const ids=['examBoard','examYear','paper','series','minMarks','maxMarks'];
-const topicPicker=new ExamMultiSelect($('topic'),'Topics',()=>{refreshSubtopics();filtersChanged();});
+const topicPicker=new ExamMultiSelect($('topic'),'Topics',()=>{if($('topicControl').hidden)topicPicker.clear();refreshSubtopics();filtersChanged();});
 const subtopicPicker=new ExamMultiSelect($('subtopic'),'Subtopics',filtersChanged);
-function filters(){return {...U.values(),...Object.fromEntries(ids.map(k=>[k,$(k).value])),topic:topicPicker.values().map(c=>c.value),routes:subtopicPicker.values().map(c=>({topic:c.group,subtopic:c.value}))};}
-function refreshSubtopics(){const scope=C.filter(entries,U.values()),selected=topicPicker.values().map(c=>c.value),topics=selected.length?selected:C.unique(scope.flatMap(C.topics));subtopicPicker.setChoices(topics.flatMap(topic=>C.unique(C.filter(scope,{topic}).flatMap(e=>e.subtopics)).map(subtopic=>({key:JSON.stringify([topic,subtopic]),value:subtopic,label:subtopic,group:topic}))));}
+function filters(){return {...U.values(),...Object.fromEntries(ids.map(k=>[k,k==='examBoard'&&$('examBoardLabel').hidden?'':$(k).value])),topic:(directTopics?[]:topicPicker.values()).map(c=>c.value),routes:subtopicPicker.values().map(c=>({topic:c.group,subtopic:c.value}))};}
+function refreshSubtopics(){const scope=C.filter(entries,U.values()),selected=directTopics?[]:topicPicker.values().map(c=>c.value),topics=selected.length?selected:C.unique(scope.flatMap(C.topics));subtopicPicker.setChoices(topics.flatMap(topic=>C.unique(C.filter(scope,{topic}).flatMap(e=>e.subtopics)).map(subtopic=>({key:JSON.stringify([topic,subtopic]),value:subtopic,label:subtopic,group:topic}))));}
 function filtersChanged(){pendingClosest=null;lastGenerated=[];lastTarget=null;$('useClosest').hidden=true;$('selectionStatus').textContent='';render();}
 function node(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
 function selectionMode(mode,{focus=false}={}){for(const key of ['manual','random','target']){const active=key===mode;$(key+'Mode').hidden=!active;$(key+'Tab').setAttribute('aria-selected',String(active));$(key+'Tab').tabIndex=active?0:-1;if(active&&focus)$(key+'Tab').focus();}pendingClosest=null;$('useClosest').hidden=true;$('selectionStatus').textContent='';}
@@ -46,9 +47,11 @@ function renderBasket(focus){
  $('quickExport').disabled=busy||!basket.items.length;modeNotices();
  if(focus){const candidates=[...$('selectedList').querySelectorAll('button')];const target=candidates.find(b=>b.dataset.id===focus.id&&b.dataset.action===focus.action&&!b.disabled)||candidates.find(b=>b.dataset.id===focus.id&&!b.disabled)||$('basketHeading');target.focus();}
 }
-function course(){const gcse=U.values().qualification==='GCSE Maths';for(const key of ['paper','series']){$(key+'Label').hidden=!gcse;if(!gcse)$(key).value='';}const scoped=C.filter(entries,U.values());topicPicker.setChoices(C.unique(scoped.flatMap(C.topics)).map(topic=>({key:topic,value:topic,label:topic})),{keep:false});subtopicPicker.clear();refreshSubtopics();U.options('examBoard',C.unique(scoped.map(e=>e.examBoard)));U.options('examYear',C.unique(scoped.map(e=>e.examYear)).reverse());$('minMarks').value=$('maxMarks').value='';filtersChanged();}
-U.courses(course);for(const id of ids)$(id).addEventListener('input',filtersChanged);
-$('reset').addEventListener('click',()=>{for(const id of ids)$(id).value='';subtopicPicker.clear();filtersChanged();});
+function course(){const values=U.values(),gcse=values.qualification==='GCSE Maths',ready=U.ready(values);for(const key of ['paper','series']){$(key+'Label').hidden=!gcse;if(!gcse)$(key).value='';}const scoped=C.filter(entries,values),topics=C.unique(scoped.flatMap(C.topics));directTopics=topics.length===1;topicPicker.setChoices(topics.map(topic=>({key:topic,value:topic,label:topic})),{keep:false});$('topicControl').hidden=!ready||directTopics;if($('topicControl').hidden)topicPicker.clear();$('subtopicControl').hidden=!ready;subtopicPicker.clear();subtopicPicker.setLabel(directTopics?'Topics':'Subtopics',{showGroups:!directTopics});refreshSubtopics();const boards=C.unique(scoped.map(e=>e.examBoard));U.options('examBoard',boards);$('examBoardLabel').hidden=boards.length<=1;if($('examBoardLabel').hidden)$('examBoard').value='';U.options('examYear',C.unique(scoped.map(e=>e.examYear)).reverse());$('minMarks').value=$('maxMarks').value='';advancedSummary();filtersChanged();}
+function advancedSummary(){const min=$('minMarks').value,max=$('maxMarks').value;$('advancedSummary').textContent='Advanced filters'+(min||max?' · Marks: '+(min||'any')+'–'+(max||'any'):'');}
+
+U.courses(course);for(const id of ids)$(id).addEventListener('input',()=>{if(id==='minMarks'||id==='maxMarks')advancedSummary();filtersChanged();});
+$('reset').addEventListener('click',()=>{for(const id of ids)$(id).value='';topicPicker.clear();subtopicPicker.clear();refreshSubtopics();advancedSummary();filtersChanged();});
 function applyGenerated(result){basket.clear();for(const q of S.order(result.items,$('generatedOrder').value))basket.add(q);lastGenerated=result.items.slice();lastTarget=result.target;pendingClosest=null;$('useClosest').hidden=true;renderBasket();render();}
 $('randomSelect').addEventListener('click',()=>{if(busy)return;pendingClosest=null;$('useClosest').hidden=true;try{const add=$('randomAction').value==='add',items=S.randomQuestions(visible,+$('randomCount').value,{existing:basket.items,add});if(!add)basket.clear();for(const q of items)basket.add(q);renderBasket();render();$('selectionStatus').textContent=(add?'Added ':'Selected ')+items.length+' random questions. Basket: '+basket.items.length+' questions · '+basket.marks+' marks.';}catch(error){$('selectionStatus').textContent=error.message+' Your selection has not changed.';}});
 for(const b of document.querySelectorAll('[data-marks]'))b.addEventListener('click',()=>{$('targetMarks').value=b.dataset.marks;pendingClosest=null;$('useClosest').hidden=true;});

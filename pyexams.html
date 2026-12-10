@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PY Exams | PY Maths</title><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/landing.css"><link rel="stylesheet" href="assets/exams/exams.css"><script src="assets/exams/core.js" defer></script><script src="assets/exams/shared.js" defer></script><script src="assets/vendor/pdf-lib/pdf-lib.min.js" defer></script><script src="assets/exams/practice.js" defer></script><script src="assets/exams/selection.js" defer></script><script src="assets/exams/multiselect.js" defer></script><script src="assets/exams/browse.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html">PY <span>Maths</span></a><nav class="site-nav" aria-label="Main navigation"><a class="header-link" href="worksheets.html">Worksheets</a><a class="header-link" href="games.html">Games</a><a class="header-link" href="pyexams.html">PY Exams</a><a class="header-link" href="calculator.html">Calculator</a></nav><span class="version">v1.24</span></header><main id="main" class="exam-shell">
 <section class="exam-intro" aria-labelledby="pageHeading">
   <img class="exam-logo" src="assets/py-maths-logo-teal-amber.png" alt="PY Maths">
-  <div><p class="eyebrow">PY EXAMS <span class="feature-version">v1.1</span></p><h1 id="pageHeading">Build your own practice paper.</h1><p>Filter the bank, choose your questions and create an A4 paper with official answers.</p></div>
+  <div><p class="eyebrow">PY EXAMS <span class="feature-version">v1.2</span></p><h1 id="pageHeading">Build your own practice paper.</h1><p>Filter the bank, choose your questions and create an A4 paper with official answers.</p></div>
 </section>
 <section class="panel exam-filters" aria-label="Examination filters">
   <div class="course-grid">
@@ -9,14 +9,14 @@
     <label id="tierLabel">Tier<select id="tier"></select></label>
     <label id="yearGroupLabel">Year<select id="yearGroup"></select></label>
     <label id="componentLabel">Component<select id="component"></select></label>
-    <label class="board-field">Exam board<select id="examBoard"></select></label>
+    <label id="examBoardLabel" class="board-field">Exam board<select id="examBoard"></select></label>
     <label>Exam year<select id="examYear"></select></label>
     <label id="paperLabel" hidden>Paper<select id="paper"><option value="">All</option><option value="P1">P1</option><option value="P2">P2</option><option value="P3">P3</option></select></label>
     <label id="seriesLabel" hidden>Series<select id="series"><option value="">All</option><option value="June">June</option><option value="November">November</option></select></label>
-    <label>Minimum marks<input id="minMarks" type="number" min="1" placeholder="Any"></label>
-    <label>Maximum marks<input id="maxMarks" type="number" min="1" placeholder="Any"></label>
     <button id="reset" type="button">Reset filters</button>
   </div>
+  <details id="advancedFilters" class="advanced-filters"><summary id="advancedSummary">Advanced filters</summary><div class="marks-range"><label>Minimum marks<input id="minMarks" type="number" min="1" placeholder="Any"></label>
+    <label>Maximum marks<input id="maxMarks" type="number" min="1" placeholder="Any"></label></div></details>
   <div class="filter-pickers"><label>Topics<select id="topic"><option value="">All topics</option></select></label><label>Subtopics<select id="subtopic"></select></label></div>
 </section>
 <section class="panel generator-panel" aria-labelledby="generatorHeading">
