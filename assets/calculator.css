@@ -168,3 +168,40 @@
  .calc .stats-input{height:24px;padding:2px 4px;font-size:14px;box-sizing:border-box}
  .calc .stats-tools{top:24px}
 }
+
+/* Function tables use only LCD space; all physical controls retain their geometry. */
+.calc .mode-launcher{grid-template-columns:repeat(3,minmax(0,1fr))}.calc .mode-launcher button{font-size:12px;padding:4px 2px;gap:4px}
+.calc .table-definition{display:flex;gap:4px;align-items:center;flex:1;min-height:0;min-width:0}.calc .table-function-label{flex:none;font:16px Cambria,serif}
+.calc .table-expression{align-self:stretch;min-height:0;min-width:0;flex:1;overflow:auto;scrollbar-width:none;font:24px/1.15 Cambria,serif;white-space:nowrap;padding:2px;touch-action:manipulation}
+.calc .table-expression::-webkit-scrollbar,.calc .table-cell::-webkit-scrollbar{display:none}.calc .table-expression .math-caret{visibility:visible}
+.calc .table-editor-line{display:inline-flex;align-items:center;gap:4px;min-height:1.15em;vertical-align:top}
+.calc .table-range-row{display:flex;gap:6px;align-items:center;justify-content:space-between;font:13px system-ui;margin:3px 1px}.calc .table-range-input,.calc .table-x-input{flex:1;max-width:72%;border:1px solid #819277;background:#e4ecd9}
+.calc .table-two-label{display:flex;align-items:center;gap:6px;font:12px system-ui;min-height:28px}.calc .table-two-label input{width:18px;height:18px;accent-color:#285a4a}
+.calc .function-table th:first-child{width:auto;font:italic 14px Cambria,serif}.calc .function-table td{vertical-align:middle;padding:1px}
+.calc .table-mode .table-cell{display:block;width:100%;min-height:30px;max-width:100%;padding:2px;border:0;border-radius:2px;background:transparent;font:17px Cambria,serif;text-align:right;overflow:auto;scrollbar-width:none;white-space:nowrap}
+.calc .table-mode .table-selected{background:#b6cba7;outline:1px solid #285a4a;outline-offset:-1px}.calc .table-mode .table-cell-error{font:11px/1.2 system-ui;color:#72372d;white-space:normal}
+.calc .table-variables{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:3px 0}.calc .table-variables button{min-height:28px}
+.calc .table-detail{font:25px Cambria,serif;white-space:nowrap;overflow:auto}.calc .table-detail .answer-value{font-size:24px}
+@media(max-width:360px){.calc .table-expression{font-size:20px}.calc .table-function-label{font-size:13px}.calc .table-mode .table-cell{min-height:22px;font-size:14px;padding:1px}.calc .function-table thead th:first-child{font-size:11px;line-height:12px}.calc .table-variables button{min-height:24px}.calc .mode-launcher button{font-size:10px;min-height:48px}}
+
+/* Table input keeps the shared renderer, with native inline mathematical baselines.
+   Script boxes reserve ascent without lowering their base; fraction bars use the
+   text's mathematical axis even when numerator/denominator heights differ. */
+.calc .table-expression .table-editor-line{display:inline-block;vertical-align:top;white-space:nowrap}
+.calc .table-expression .table-function-label{display:inline-block;vertical-align:baseline;font:inherit;margin-right:.15em}
+.calc .table-expression .math-sequence{display:inline-block;vertical-align:baseline;line-height:1.15}
+.calc .table-expression .math-token,.calc .table-expression .math-placeholder{vertical-align:baseline}
+.calc .table-expression .input-power,.calc .table-expression .input-standard{display:inline-block;vertical-align:baseline;padding-top:.5em}
+.calc .table-expression .math-base,.calc .table-expression .math-coefficient,.calc .table-expression .standard-times{display:inline-block;vertical-align:baseline;padding-top:0}
+.calc .table-expression .power-base-group{display:inline-block}
+.calc .table-expression .math-exponent{display:inline-block;vertical-align:baseline;position:relative;top:-.65em;line-height:1.15}
+.calc .table-expression .input-fraction{display:inline-block;overflow:hidden;vertical-align:middle}
+.calc .table-expression .math-numerator,.calc .table-expression .math-denominator{display:block}
+.calc .table-expression .input-root{display:inline-block;position:relative;vertical-align:baseline}
+.calc .table-expression .radical-body,.calc .table-expression .math-radicand{display:inline-block;vertical-align:baseline}
+.calc .table-expression .math-index{position:absolute;left:0;top:0;margin:0;font-size:max(12px,.55em)}
+.calc .table-expression .input-function,.calc .table-expression .input-log,.calc .table-expression .math-argument{display:inline-block;vertical-align:baseline}
+.calc .table-expression .input-log>.math-base{display:inline-block;vertical-align:baseline}
+.calc .table-expression .function-label,.calc .table-expression .function-bracket{vertical-align:baseline}
+.calc .table-expression .math-caret{height:1em;vertical-align:-.18em}
+.calc .table-expression .math-baseline{display:inline-block;vertical-align:baseline;width:0;height:0;padding:0;margin:0;border:0;line-height:0;pointer-events:none}
