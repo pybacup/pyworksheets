@@ -1,0 +1,39 @@
+{
+  "id": "/calculator.html",
+  "name": "PY Calculator",
+  "short_name": "PY Calculator",
+  "description": "Scientific calculator, statistics and function tables from PY Maths.",
+  "start_url": "/calculator.html?app=1",
+  "scope": "/calculator",
+  "display": "standalone",
+  "background_color": "#edf3ed",
+  "theme_color": "#292c30",
+  "lang": "en-GB",
+  "icons": [
+    {
+      "src": "/assets/calculator-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/calculator-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/calculator-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/calculator-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "version": "1.1.0"
+}

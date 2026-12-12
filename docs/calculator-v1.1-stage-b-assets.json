@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "version": "f8c344991556e164f744838b9cf1071521fcbe6ac2544d89fed955a0ddeb4998",
+  "assets": [
+    {
+      "path": "/assets/calculator-app.css",
+      "bytes": 2245,
+      "sha256": "f4c4864b1004b0b237e1bb2be9537866a50c068000930b4462c79a18d9c06775"
+    },
+    {
+      "path": "/assets/calculator-app.js",
+      "bytes": 5673,
+      "sha256": "93d3dd300b10d2c84a1824d955f8f37c7890b8d3c8594aaa1138b94b83b04ca6"
+    },
+    {
+      "path": "/assets/calculator-apple-152.png",
+      "bytes": 26474,
+      "sha256": "de43016a46999ba7c9fa4fd79e35544fc1df5b6f09c03f62589013a4193a3a46"
+    },
+    {
+      "path": "/assets/calculator-apple-167.png",
+      "bytes": 31697,
+      "sha256": "e195af38c4f80cdbbd48bff3a980fc091d2b3d57292506bab5e2e8f26000aa77"
+    },
+    {
+      "path": "/assets/calculator-apple-180.png",
+      "bytes": 35882,
+      "sha256": "e5115d54f445b0f2f48a90538c6cf08d5176dea88cf3330f8746fe9597efb9c9"
+    },
+    {
+      "path": "/assets/calculator-constants.js",
+      "bytes": 6161,
+      "sha256": "928640314d9a829d0634942ec5618569786d18136736be7859bad75bede1a946"
+    },
+    {
+      "path": "/assets/calculator-display.js",
+      "bytes": 3291,
+      "sha256": "7693ee9c4c7992ba8cdf51ff8a7b08efa10af7c687f148989eaa53d69e992764"
+    },
+    {
+      "path": "/assets/calculator-formats.js",
+      "bytes": 2389,
+      "sha256": "7aef7c137235d6982eb48c161d51d72502af1052c554612fcd0e6ad0bed38902"
+    },
+    {
+      "path": "/assets/calculator-functions-ui.js",
+      "bytes": 8101,
+      "sha256": "2215d811d8909b539744a3e63a96445781710addf8e7f917ddc1c4a217643b24"
+    },
+    {
+      "path": "/assets/calculator-icon-192.png",
+      "bytes": 39929,
+      "sha256": "b9a5e3c7aea62e463ca45d53929ad6b099300be28dcd81919bdd62de8c068ba5"
+    },
+    {
+      "path": "/assets/calculator-icon-512.png",
+      "bytes": 213545,
+      "sha256": "53e68b8b91d0aa3e390faa30c03f4787f3f613949d4edafd6589a4b34e4c6755"
+    },
+    {
+      "path": "/assets/calculator-logs.js",
+      "bytes": 7845,
+      "sha256": "205b6fd0ec9039d9f351441f5d60e5f92b07e564b4c466e3e812e211717bb4d2"
+    },
+    {
+      "path": "/assets/calculator-maskable-192.png",
+      "bytes": 29822,
+      "sha256": "eed2912053c4e73fcd318fb6c9dee9a61bdcb3e4c72293c95d1547ed77888213"
+    },
+    {
+      "path": "/assets/calculator-maskable-512.png",
+      "bytes": 158371,
+      "sha256": "5657ec417aa272423f6f7faf27efbe9d29e00ad9844c27e1093f6a4f8c886878"
+    },
+    {
+      "path": "/assets/calculator-math.js",
+      "bytes": 20422,
+      "sha256": "33f635a76a952c36567efa7bd3ed0193ecd49bd2be83e32b968b26adbcbc9118"
+    },
+    {
+      "path": "/assets/calculator-memory-ui.js",
+      "bytes": 5378,
+      "sha256": "721d643feaed3a13424d03dd29b1ad4f2fcc82ceb4aef4410940ac2414f92433"
+    },
+    {
+      "path": "/assets/calculator-modes.js",
+      "bytes": 15036,
+      "sha256": "497278288f138314c965d61cab551805534d2620aaa33b3526b9a8800796c073"
+    },
+    {
+      "path": "/assets/calculator-presentation.js",
+      "bytes": 7631,
+      "sha256": "8b5dfa34622ea7af7cd467c1208337d39442f9723ab0d06ce46479e171a948ad"
+    },
+    {
+      "path": "/assets/calculator-pwa.js",
+      "bytes": 3029,
+      "sha256": "28cf10b6aa5f6ea704db8db0aa347e5b80aebe0928dede0f7914921a668bab8e"
+    },
+    {
+      "path": "/assets/calculator-regression-ui.js",
+      "bytes": 7762,
+      "sha256": "c696428e42a6a27a4c05351e4b7ab49e1597c79bdc16745698d62fcfc5969b60"
+    },
+    {
+      "path": "/assets/calculator-regression.js",
+      "bytes": 4749,
+      "sha256": "ed913fe015a6c0b0207f4deebb43edaab0b08d80e91174f5c29b7bad8c3b2574"
+    },
+    {
+      "path": "/assets/calculator-scientific.js",
+      "bytes": 7909,
+      "sha256": "f308b4ebaf2540568435b2c37da624cf149e9d62c44a7239a72aec5a91f7014a"
+    },
+    {
+      "path": "/assets/calculator-state.js",
+      "bytes": 4919,
+      "sha256": "08c16a696b622026c2e216b244b68047341058ccc1664da2b342aefe13c584ea"
+    },
+    {
+      "path": "/assets/calculator-statistics.js",
+      "bytes": 4776,
+      "sha256": "c9875620909361df704431079df0c39557d29a2114e79e9f0f2a6376f5eda2ad"
+    },
+    {
+      "path": "/assets/calculator-table-ui.js",
+      "bytes": 18325,
+      "sha256": "8bdb7ffaec5c36d4ff65b3a9edb1e093625ec529d3b2292961b4439878569f9c"
+    },
+    {
+      "path": "/assets/calculator-table.js",
+      "bytes": 3765,
+      "sha256": "83b27a0932620d4a211f019f45d1dc4f0cbea8ae2a02aa8937f6f8264e7e02a0"
+    },
+    {
+      "path": "/assets/calculator-trig.js",
+      "bytes": 7146,
+      "sha256": "bc3236c534ed98ba6628184341271664d48bc379dba9f025d12dbf7e27368650"
+    },
+    {
+      "path": "/assets/calculator-values.js",
+      "bytes": 7893,
+      "sha256": "2e63042302ba691d46d1f0cc8c6eca474f724d708f335d3f53d92def6eb32ff6"
+    },
+    {
+      "path": "/assets/calculator.css",
+      "bytes": 36387,
+      "sha256": "04cfcc299dfd6246a9c40d563a1572f91d5681941bb9466912efef718f3a6248"
+    },
+    {
+      "path": "/assets/calculator.js",
+      "bytes": 40455,
+      "sha256": "d084d18f74b307655fea8dffcea3e22cb659fd9b4b01f1e2391954eb069566df"
+    },
+    {
+      "path": "/assets/favicon.svg",
+      "bytes": 347,
+      "sha256": "b89564b3342508035d11e709f60bbdf92fabfa9f466e06ea9ed17b8bcd7345a6"
+    },
+    {
+      "path": "/assets/landing.css",
+      "bytes": 7495,
+      "sha256": "efe2d24e0ac32df9f5722a5580b942b2d73dfc82426b28b1a87740b11e5fe6d4"
+    },
+    {
+      "path": "/calculator.html",
+      "bytes": 5886,
+      "sha256": "f9f7164b50bf20734658d444dbe5aa6acef8be6c824836bfbd563373e49cc649"
+    },
+    {
+      "path": "/calculator.webmanifest",
+      "bytes": 937,
+      "sha256": "c0ae96171a88eedf1772f525acdbbdc6ed909f198a19bab182876f48b3037841"
+    }
+  ],
+  "bytes": 781672
+}

@@ -8,4 +8,7 @@ if(kind==='prime'){const f=M.factorInteger(a),items=[];if(f.negative)items.push(
 if(kind==='recurring'){const r=M.recurringParts(a);if(!r.repeat)throw Error('This fraction has a terminating decimal');return M.sequence([...(r.negative?[M.token('−')]:[]),M.recurringNode(M.fromText(r.whole),M.fromText(r.prefix),M.fromText(r.repeat))]);}throw Error('Unsupported answer format');}
 function available(a){if(!a)return [];const kinds=[];if(!M.isApprox(a))kinds.push('exact');kinds.push('decimal');if(rational(a)&&a.d!==1n){if((a.n<0n?-a.n:a.n)>a.d)kinds.push('mixed','improper');try{document(a,'recurring');kinds.push('recurring');}catch{}}
 for(const kind of ['scientific','engineering','prime'])try{if(kind==='scientific')M.formatDisplay(a,M.DEFAULT_DISPLAY,true);else if(kind==='engineering')M.engineering(a);else{if(!rational(a)||a.d!==1n||(a.n<0n?-a.n:a.n)<2n)continue;document(a,'prime');}kinds.push(kind);}catch{}return kinds.map(id=>({id,label:LABELS[id]}));}
-return {LABELS,rational,document,available};});
+// A caller supplies the rendered signature so visually identical views can be
+// omitted without guessing from rounded numerical values or changing the value.
+function cycleOptions(a,original,describe){const seen=new Set([original]),order=['exact','decimal','mixed','improper','recurring','scientific','engineering','prime'],allowed=new Set(available(a).map(f=>f.id)),out=[{id:null,signature:original}];for(const id of order){if(!allowed.has(id))continue;const signature=describe(id);if(!seen.has(signature)){seen.add(signature);out.push({id,signature});}}return out;}
+return {LABELS,rational,document,available,cycleOptions};});
