@@ -1,0 +1,1052 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PY Calculator v1.0 audit — review</title><style>:root{color-scheme:light;--teal:#134e4a;--gold:#c49a48}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f3f6f2;color:#243e37;font:16px/1.65 system-ui}header{background:var(--teal);color:white;padding:24px 32px}header a{color:#ffdc93}header p{margin:4px 0}.shell{max-width:1600px;margin:auto;display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding:28px}nav{position:sticky;top:20px;align-self:start;max-height:95vh;overflow:auto;font-size:14px}nav a{display:block;padding:6px 10px;color:var(--teal);text-decoration:none;border-left:3px solid #c8d9ce}nav a:hover{background:#e0eadd;border-color:var(--gold)}main{padding:26px 34px;background:white;border:1px solid #d7e2d7;border-radius:14px;min-width:0}h1{font-size:30px;line-height:1.3}h2{color:var(--teal);border-bottom:2px solid #e6bd70;padding-bottom:8px;margin-top:48px}h3{color:#175b50;margin-top:28px}a{color:#096a5c;text-underline-offset:3px}code{background:#eff3ed;border-radius:4px;padding:2px 4px;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5}th,td{padding:10px 12px;border:1px solid #d2ded4;text-align:left;vertical-align:top;min-width:115px}th{background:#e4eee5;color:#134e4a}tbody tr:nth-child(even){background:#f8faf6}.table-scroll{overflow-x:auto;margin:20px 0}img{max-width:100%;max-height:500px;object-fit:contain;display:block;border-radius:6px;margin:16px 0}.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.chips span{padding:7px 12px;background:#fff0d7;color:#633c09;border-radius:8px;font-weight:600}.chips .critical{background:#ffe0dc;color:#8e241b}li{margin:7px 0}p{overflow-wrap:anywhere}@media(max-width:1000px){.shell{display:block;padding:12px}nav{position:static;max-height:220px;margin-bottom:20px}main{padding:16px}h1{font-size:25px}}@media print{header,nav{display:none}.shell{display:block;padding:0}main{border:0;padding:0}.table-scroll{overflow:visible}body{font-size:10pt}h2{break-after:avoid}tr,img{break-inside:avoid}a{color:inherit}table{font-size:8pt}}</style></head><body><header><p><strong>PY Maths · Calculator v1.0 audit</strong></p><p>Read-only investigation · Baseline a96cc9f · 11 December 2026 · No implementation or deployment</p><div class="chips"><span class="critical">2 Critical</span><span>4 High</span><span>8 Medium</span><span>3 Low</span><span>4 Future</span></div><p><a href="calculator-v1.0-audit.md">Markdown report</a> · <a href="../tmp/py-calculator/v1.0-audit/browser.json">Browser measurements</a> · <a href="../tmp/py-calculator/v1.0-audit/independent-results.json">Independent mathematical results</a></p></header><div class="shell"><nav aria-label="Audit sections"><a href="#executive-assessment">Executive assessment</a><a href="#scope-preservation-and-evidence">Scope, preservation and evidence</a><a href="#reference-scope-and-official-sources">Reference scope and official sources</a><a href="#complete-feature-comparison">Complete feature comparison</a><a href="#audit-of-all-44-physical-positions">Audit of all 44 physical positions</a><a href="#mathematical-accuracy-results">Mathematical accuracy results</a><a href="#high-priority-findings">High-priority findings</a><a href="#medium-findings">Medium findings</a><a href="#low-findings">Low findings</a><a href="#future-development-findings-outside-the-recommended-core-v1-0-scope">Future-development findings outside the recommended core v1.0 scope</a><a href="#statistics-and-table-review-in-detail">Statistics and Table review in detail</a><a href="#rendering-responsive-and-reliability-findings">Rendering, responsive and reliability findings</a><a href="#recommended-v1-0-implementation-plan-for-approval">Recommended v1.0 implementation plan — for approval</a></nav><main><h1>PY Calculator v1.0 comprehensive audit</h1>
+<p>Investigation date: <strong>11 December 2026</strong>. Baseline: <strong><code>a96cc9f0aafebb63008c3e3e7fc9c7568581614f</code></strong>, Calculator v0.9.3, Cloudflare production checkpoint. This is an audit of the existing implementation, not a v1.0 implementation or release.</p>
+<h2 id="executive-assessment">Executive assessment</h2>
+<p>The structured editor, exact rational/surd/π engine, memory, both statistics modes and function tables form a substantial working foundation. <strong>Do not describe the current version as fully equivalent to an fx-83GT CW/fx-85GT CW, or release v1.0 before addressing the two confirmed mathematical defects below.</strong></p>
+<ul>
+<li><strong>C01:</strong> inverse cosine can turn a small, nonzero answer into zero when its rational argument is close to 1.</li>
+<li><strong>C02:</strong> tangent can return a large finite answer at a mathematically undefined angle if an approximate intermediate takes it through the numerical path.</li>
+<li><strong>H01:</strong> the classroom function catalogue is missing; this includes the specifically requested audit targets, all of which are genuinely supported by the reference models.</li>
+<li><strong>H02:</strong> unsupported mathematical keyboard characters can disappear silently and change the calculation.</li>
+<li><strong>H03:</strong> Calculate and other shared-renderer views have not received the Table-only baseline correction.</li>
+<li><strong>H04:</strong> viewport fitting achieves visibility by making some controls and LCD text small, particularly on short laptops and iPad landscape.</li>
+</ul>
+<p>There are <strong>2 Critical, 4 High, 8 Medium, 3 Low and 4 Future-development findings</strong>. Feature-table omissions are grouped into findings rather than counted as separate defects. No defects were found in the independent weighted statistics comparisons. This is sampled evidence and source inspection, not a proof over every possible expression or device.</p>
+<h2 id="scope-preservation-and-evidence">Scope, preservation and evidence</h2>
+<p>The initial tree was clean and HEAD matched the requested checkpoint. All calculator HTML, CSS and JavaScript modules were inspected, including values/constants/logarithms/trigonometry/display, the structured evaluator/editor, state codecs, memory UI, mode registry, statistics/regression and Table UI/model. No calculator source, existing tests, question-bank files or deployment configuration was edited. No commit, push, tag, deployment, DNS, GitHub Pages or R2 operation was performed.</p>
+<p>Only this report, its HTML review and ignored local audit evidence were created. PY Exams, Worksheets and Games remain untouched. The production version remains v0.9.3.</p>
+<p>Evidence is under <a href="../tmp/py-calculator/v1.0-audit/"><code>tmp/py-calculator/v1.0-audit/</code></a>:</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>What it establishes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>references.py</code>, <code>references.json</code>, <code>independent-results.json</code></td>
+<td>204 new independent numerical references; 202 comparisons pass and two fail, both C01. Python standard-library Decimal at 85 digits, Fraction, independently written sine/near-one inverse-cosine series and hand-derived algebra; no calculator evaluator used to construct expectations. Relative tolerance 5×10⁻¹², absolute floor 10⁻⁷⁵.</td>
+</tr>
+<tr>
+<td><code>stat-references.py</code>, <code>stat-results.json</code></td>
+<td>45 independently expanded weighted paired datasets; <strong>1,305 exact rational comparisons, zero mismatches</strong>. Independent Fraction sums, centred moments, marginal order statistics, coefficients and R². Additional singleton/constant/billion-frequency/10³⁰-offset cases.</td>
+</tr>
+<tr>
+<td><code>probes.json</code>, <code>extras.json</code></td>
+<td>Domain/range probes, actual UI confirmation of C01/C02, rounding carries, memory-codec preservation, table workload timing and effective hit-target measurements.</td>
+</tr>
+<tr>
+<td><code>browser.json</code>, PNGs</td>
+<td>Local isolated touch-enabled Chrome; seven settled layouts; all 44 positions; Calculate notation measurements; unsupported <code>%</code> behaviour; reset scope and keyboard focus observations. No browser console exceptions.</td>
+</tr>
+</tbody></table></div>
+<p>Existing <strong>181 passing mathematical/state tests</strong>, six local browser suites, the final v0.9.3 live Table suite at seven layouts and <strong>56 live f/g alignment cases</strong> were reviewed and reused. They were not expensively rerun. New audit probes are separate from that regression suite and deliberately record defects; the two failing reference cases are not a claim that the pre-existing suite failed.</p>
+<p>No physical Casio, physical iPad, Safari/Firefox, assistive-technology session or formal WCAG certification was available in this audit. Touch emulation and DOM measurements do not establish those results. Existing v0.9.3 live hash verification records 66 matching public files and unchanged Exams/Worksheets/Games; this audit did not repeat a website-wide live or PDF audit.</p>
+<h2 id="reference-scope-and-official-sources">Reference scope and official sources</h2>
+<p>The comparison uses Casio&#39;s <strong>joint original fx-83GT CW / fx-85GT CW English manual</strong>, indexed as SA2212-A. It does <strong>not</strong> assume the feature set of an fx-991CW, the older GT X, or newer CW+ / second-edition calculators. Both named reference models share the mathematical features discussed here; power-source differences are outside a browser calculator&#39;s scope. “Supported by Casio” below means documented in this manual, not inferred from another model.</p>
+<ul>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/">Manual contents and model identity</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/technical_information/calculation_priority_sequence.html">Priority rules</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/inputting_expressions_and_values/basic_input_rules.html">implicit multiplication/input rules</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/basic_calculations/powers_power_roots_and_reciprocals.html">Powers, roots and exact radical limits</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/function_analysis.html">logarithms</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/probability.html">Probability commands</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/numeric_calculations.html">numeric commands</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/changing_calculation_result_format/using_the_format_menu.html">FORMAT options</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/changing_calculation_result_format/recurring_decimal_conversion.html">recurring decimals</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/changing_calculation_result_format/prime_factorization.html">prime factorisation</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/changing_calculation_result_format/engineering_notation.html">engineering notation</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/changing_calculation_result_format/sexagesimal_conversion.html">DMS</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/angle_unit.html">Angle/coordinate commands</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/advanced_calculations/hyperbolic_trigonometric.html">trigonometry and hyperbolic functions</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/using_calculator_apps/statistical_calculations.html">Statistics</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/using_calculator_apps/creating_a_number_table.html">Tables</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/registering_and_using_defining_equations/registering_and_using_defining_equations.html">shared function definitions</a>.</li>
+<li><a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/calculator_apps_and_menus/using_the_settings_menu.html">Settings</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/basic_calculations/using_memory_functions.html">memory</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/basic_calculations/calculation_history.html">history</a>, <a href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/technical_information/calculation_ranges.html">numeric limits</a>.</li>
+</ul>
+<h2 id="complete-feature-comparison">Complete feature comparison</h2>
+<p><strong>Full</strong> means the stated PY feature is implemented and has source/test evidence within its documented bounds; it does not assert bit-for-bit Casio compatibility. <strong>Partial</strong> means a subset, a material behavioural difference or a confirmed defect. <strong>Missing</strong> means no supported user route/AST operation, even if a private arithmetic helper exists. <strong>Extra</strong> denotes a PY extension. Routes refer to PY, except where labelled Casio.</p>
+<h3 id="calculate-and-number-formats">Calculate and number formats</h3>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Both reference models</th>
+<th>PY status</th>
+<th>Current access and difference</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Four arithmetic operations, brackets, unary minus</td>
+<td>Yes</td>
+<td>Full</td>
+<td>Keypad/keyboard; exact rational arithmetic.</td>
+</tr>
+<tr>
+<td>Priority and implicit multiplication</td>
+<td>Yes</td>
+<td>Full for audited cases</td>
+<td>Juxtaposition has higher priority than explicit ×/÷; <code>6÷2(1+2)=1</code>, as the manual specifies. PY does not insert Casio&#39;s clarifying parentheses.</td>
+</tr>
+<tr>
+<td>Editable stacked fractions, nested expressions</td>
+<td>Yes</td>
+<td>Full with limits</td>
+<td>Fraction key/F; structured cursor navigation. 512 nodes/12 levels.</td>
+</tr>
+<tr>
+<td>Fraction simplification and improper fractional results</td>
+<td>Yes</td>
+<td>Full</td>
+<td>Automatic reduced rational result; FORMAT gives decimal.</td>
+</tr>
+<tr>
+<td>Mixed fraction entry/result conversion</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>No mixed-number node, entry command, setting or FORMAT choice.</td>
+</tr>
+<tr>
+<td>Squares, general powers, reciprocal</td>
+<td>Yes</td>
+<td>Full with limits</td>
+<td>x², xʸ, SHIFT fraction for reciprocal; location differs from Casio.</td>
+</tr>
+<tr>
+<td>Cubes/cube roots</td>
+<td>Via general operations</td>
+<td>Full</td>
+<td>PY adds dedicated SHIFT shortcuts. Do not assume the same physical SHIFT legend on Casio.</td>
+</tr>
+<tr>
+<td>Square and nth roots</td>
+<td>Yes</td>
+<td>Full with limits</td>
+<td>√ and SHIFT power for editable index; exact square surds/perfect rational roots supported.</td>
+</tr>
+<tr>
+<td>Negative and fractional exponents</td>
+<td>Yes</td>
+<td>Full within supported representation</td>
+<td>Negative bases with even-denominator exponents rejected in real mode.</td>
+</tr>
+<tr>
+<td>Exact radical arithmetic/rationalisation</td>
+<td>Limited √ output on Casio</td>
+<td>Partial/expanded</td>
+<td>PY handles many multiquadratic combinations beyond Casio&#39;s small display envelope; not a general algebra system.</td>
+</tr>
+<tr>
+<td>π, e</td>
+<td>Yes</td>
+<td>Full with qualifications</td>
+<td>π, SHIFT π; e also keyboard E. π Laurent combinations exact within bounds; e carries numerical value plus bounded identity provenance.</td>
+</tr>
+<tr>
+<td>×10 to an integer power</td>
+<td>Yes</td>
+<td>Full</td>
+<td>×10ˣ or keyboard X in Calculate; structured coefficient/exponent.</td>
+</tr>
+<tr>
+<td>General logarithms, log base 10, ln</td>
+<td>Yes</td>
+<td>Full with limits</td>
+<td>LOG has editable base initially 10; LN direct. Rational-log proofs and selected exp/log identities; not arbitrary symbolic simplification.</td>
+</tr>
+<tr>
+<td>Powers of 10 and e</td>
+<td>Yes through available power/exp operations</td>
+<td>Full</td>
+<td>SHIFT LOG / SHIFT LN in PY.</td>
+</tr>
+<tr>
+<td>sin/cos/tan and inverses</td>
+<td>Yes</td>
+<td><strong>Partial: C01/C02</strong></td>
+<td>Direct and SHIFT; exact 15° grid where representable, otherwise marked approximate.</td>
+</tr>
+<tr>
+<td>DEG/RAD/GRA global modes</td>
+<td>Yes</td>
+<td>Full</td>
+<td>TOOLS; indicator; exact special angles in all modes.</td>
+</tr>
+<tr>
+<td>Per-value angle-unit suffixes/conversion</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>No °/r/g suffix commands; changing mode is not conversion of an existing stored value.</td>
+</tr>
+<tr>
+<td>Hyperbolic/inverse hyperbolic functions</td>
+<td>Yes, catalogue</td>
+<td>Missing</td>
+<td>Future scope recommendation, not falsely attributed only to higher Casio models.</td>
+</tr>
+<tr>
+<td>Absolute value</td>
+<td>Yes, numeric catalogue</td>
+<td>Missing</td>
+<td>No Abs node or command; <code>sqrt(x²)</code> is not an implemented Abs function.</td>
+</tr>
+<tr>
+<td>Percentage postfix</td>
+<td>Yes, probability catalogue</td>
+<td>Missing</td>
+<td>Manual arithmetic <code>/100</code> works; <code>%</code> keyboard currently ignored (H02).</td>
+</tr>
+<tr>
+<td>Factorial</td>
+<td>Yes, probability catalogue</td>
+<td>Missing</td>
+<td>No user factorial operation. Casio documents integer input 0–69; a PY limit should be chosen and documented.</td>
+</tr>
+<tr>
+<td>Permutations/combinations</td>
+<td>Yes, probability catalogue</td>
+<td>Missing</td>
+<td>No nPr/nCr operator or menu.</td>
+</tr>
+<tr>
+<td>Random decimal/random integer</td>
+<td>Yes, probability catalogue</td>
+<td>Missing</td>
+<td>No calculator random-number command; randomness in unrelated games is irrelevant.</td>
+</tr>
+<tr>
+<td>GCD/LCM</td>
+<td>Yes, numeric catalogue</td>
+<td>Missing</td>
+<td>Internal gcd only simplifies rationals; it is not a calculator feature.</td>
+</tr>
+<tr>
+<td>Round-off function changing the value</td>
+<td>Yes, Rnd</td>
+<td>Missing</td>
+<td>FIX/SCI only change display; there is no explicit Rnd operation.</td>
+</tr>
+<tr>
+<td>Recurring decimal input/output</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Rational <code>1/3</code> is exact, but no repetend input or recurring-dot display/conversion.</td>
+</tr>
+<tr>
+<td>Prime factorisation of results</td>
+<td>Yes, bounded FORMAT option</td>
+<td>Missing</td>
+<td>Internal primality/square-part helpers do not provide result factorisation. Casio also has factoring limits; it is not unrestricted.</td>
+</tr>
+<tr>
+<td>Engineering exponent/mantissa shifting</td>
+<td>Yes, FORMAT</td>
+<td>Missing</td>
+<td>SCI normalises by powers of 10, not exponents divisible by three.</td>
+</tr>
+<tr>
+<td>DMS input, arithmetic and output</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>No sexagesimal data type or FORMAT conversion.</td>
+</tr>
+<tr>
+<td>Rectangular ↔ polar</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>No Pol/Rec command or corresponding x/y side effects.</td>
+</tr>
+<tr>
+<td>NORM 1/NORM 2</td>
+<td>Yes</td>
+<td>Full</td>
+<td>TOOLS; default NORM 2; checked threshold/carry implementation.</td>
+</tr>
+<tr>
+<td>FIX 0–9 / SCI 1–10</td>
+<td>Yes</td>
+<td>Full</td>
+<td>TOOLS; rounding does not change stored values.</td>
+</tr>
+<tr>
+<td>Natural vs linear input/output settings</td>
+<td>Yes</td>
+<td>Partial</td>
+<td>PY always natural input; FORMAT toggles exact/decimal and FIX/SCI prefer decimal. No LineI modes.</td>
+</tr>
+<tr>
+<td>FORMAT menu</td>
+<td>Yes, context-dependent choices</td>
+<td>Partial</td>
+<td>PY is an exact/decimal toggle, not the reference menu.</td>
+</tr>
+<tr>
+<td>Decimal comma/digit grouping options</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>PY uses a decimal point and no selectable digit separators.</td>
+</tr>
+<tr>
+<td>Function catalogue</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Physical CATALOG is disabled.</td>
+</tr>
+</tbody></table></div>
+<h3 id="memory-modes-and-applications">Memory, modes and applications</h3>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Both reference models</th>
+<th>PY status</th>
+<th>Current access and difference</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ans and chained operations</td>
+<td>Yes</td>
+<td>Full with bounded precision</td>
+<td>Ans key; post-result operators insert Ans. Exact values persist.</td>
+</tr>
+<tr>
+<td>Nine variables A–F, x, y, z</td>
+<td>Yes</td>
+<td>Full store/recall/clear</td>
+<td>VARIABLE or SHIFT shortcuts; selected answer can be stored.</td>
+</tr>
+<tr>
+<td>Edit a variable&#39;s value directly inside its menu</td>
+<td>Yes</td>
+<td>Partial</td>
+<td>PY must Calculate then Store Ans; menu has insert/store/clear, not a value editor.</td>
+</tr>
+<tr>
+<td>Up/Down history and editing</td>
+<td>Yes</td>
+<td>Full, differing retention</td>
+<td>PY keeps up to 30 structured calculations locally, including across reloads. History/cursor interaction is contextual.</td>
+</tr>
+<tr>
+<td>Undo, overwrite mode, expression start/end jumps</td>
+<td>Documented editor facilities</td>
+<td>Partial</td>
+<td>DEL/backspace only; no undo/overwrite command, no Calculate Home/End mapping.</td>
+</tr>
+<tr>
+<td>Calculate/Statistics/Table HOME modes</td>
+<td>Yes</td>
+<td>Full for implemented subsets</td>
+<td>Mode registry has three entries and can be extended.</td>
+</tr>
+<tr>
+<td>Ratio app</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Ratio arithmetic possible manually; no dedicated ratio screen.</td>
+</tr>
+<tr>
+<td>Math Box probability/number-line/circle activities</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Separate educational scope.</td>
+</tr>
+<tr>
+<td>Single-variable data, frequency, 13 summaries</td>
+<td>Yes for core summaries</td>
+<td>Full PY feature</td>
+<td>Edit/results in Statistics; exact weighted moments and rank quartiles; no frequency expansion.</td>
+</tr>
+<tr>
+<td>Paired data and marginal summaries</td>
+<td>Yes</td>
+<td>Full PY feature</td>
+<td>Separate dataset; PY also gives paired marginal quartiles.</td>
+</tr>
+<tr>
+<td>Linear y-on-x fit, r, predictions</td>
+<td>Yes</td>
+<td>Full</td>
+<td>Regression/estimate screens; inverse prediction inverts that fit, not a separate x-on-y regression.</td>
+</tr>
+<tr>
+<td>R² and Sxx/Syy/Sxy displayed</td>
+<td>Computable from statistics</td>
+<td>Full PY extension</td>
+<td>Explicit results, without requiring a claim of identical Casio menu presentation.</td>
+</tr>
+<tr>
+<td>Other six Casio regression types</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Quadratic, logarithmic, two exponential forms, power and inverse regression not implemented.</td>
+</tr>
+<tr>
+<td>Statistical value insertion into general calculations</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Results are displayed but are not engine variable tokens or menu-to-expression insertions.</td>
+</tr>
+<tr>
+<td>Sorting datasets</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>Statistics Edit lacks sort commands; quantile computation sorts an internal copy only.</td>
+</tr>
+<tr>
+<td>Store a statistics/table cell to a variable</td>
+<td>Yes</td>
+<td>Missing</td>
+<td>PY VARIABLE is read-only insertion in Table; statistics input/result screens do not store their cell values.</td>
+</tr>
+<tr>
+<td>Statistics row capacity</td>
+<td>160/80/53 according to columns</td>
+<td>Different/expanded</td>
+<td>PY allows 160 rows for every column configuration; integer weights 0–10⁹ each.</td>
+</tr>
+<tr>
+<td>Data retention on switching type/frequency</td>
+<td>Casio clears specified data</td>
+<td>Different, deliberately safer</td>
+<td>PY preserves separate datasets and hidden frequencies.</td>
+</tr>
+<tr>
+<td>f(x)/g(x) shared definitions and composition</td>
+<td>Yes</td>
+<td>Partial</td>
+<td>Definitions live in Table only; FUNCTION key disabled, no f(3) or g(f(x)) calls in Calculate.</td>
+</tr>
+<tr>
+<td>One/two-function table and individual x editing</td>
+<td>Yes</td>
+<td>Full PY subset</td>
+<td>HOME→Table, select f/g/range/results, Run; rows independently handle errors.</td>
+</tr>
+<tr>
+<td>Table capacity and independent variable</td>
+<td>45 single/30 dual; x memory changes</td>
+<td>Different, deliberate</td>
+<td>PY 100 rows in either mode; global x, Ans, variables and history remain unchanged.</td>
+</tr>
+<tr>
+<td>g-only table; insert/delete/append rows</td>
+<td>Yes</td>
+<td>Partial</td>
+<td>PY requires f; optional g; individual x edit but no row insertion/deletion/step append.</td>
+</tr>
+<tr>
+<td>Table range expression entry</td>
+<td>Calculator value entry</td>
+<td>Partial</td>
+<td>PY accepts signed numeric/simple fractional literals, not expressions or π in range fields. Definitions support π.</td>
+</tr>
+<tr>
+<td>Reset and local persistence</td>
+<td>Reference reset categories</td>
+<td>Partial/different</td>
+<td>PY&#39;s confirmed reset is variables/history/Ans/settings; independent statistics/Table data remain. Browser-origin storage, not device flash.</td>
+</tr>
+<tr>
+<td>QR/Get Started/contrast/auto-power/battery</td>
+<td>Hardware/manual features</td>
+<td>Not an equivalence target</td>
+<td>No QR service, power-off or contrast menu; ON key inactive; browser handles page lifecycle.</td>
+</tr>
+<tr>
+<td>Numerical integration/differentiation, general equation solving, matrices, distributions, complex arithmetic</td>
+<td><strong>Not documented as apps/functions in these reference manuals</strong></td>
+<td>Outside comparison scope</td>
+<td>Do not add these to a supposed missing-CW checklist. Future PY extensions would need separate approval.</td>
+</tr>
+</tbody></table></div>
+<h3 id="menu-only-py-functions">Menu-only PY functions</h3>
+<p>Angle unit and NORM/FIX/SCI configuration, per-variable clear, all-variable clear, history clear and reset are available through menus rather than dedicated mathematical keys. Statistical summaries, regression, predictions, frequency controls, row insertion/removal and dataset clear require Statistics screens. Table g/range/results/x-edit are LCD controls. None of the missing catalogue functions is secretly available through a PY menu. Conversely, the displayed FUNCTION and CATALOG keycaps do not imply their associated reference features work.</p>
+<h2 id="audit-of-all-44-physical-positions">Audit of all 44 physical positions</h2>
+<p>Positions below follow DOM/physical group order: six navigation, eighteen scientific, then twenty numerical keys. This is PY&#39;s approved custom layout, <strong>not</strong> an assertion that all legends occupy the same positions on the Casio. All 44 are rendered circular; <strong>41 enabled, 3 disabled</strong>.</p>
+<p>“Normal” under SHIFT means no separate secondary function: for mathematical keys the one-shot SHIFT falls back to normal. HOME/TOOLS are intercepted earlier; navigation remains navigation. A modifier or menu key is not itself a mathematical operation.</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Key</th>
+<th>Normal behaviour</th>
+<th>SHIFT behaviour / audit note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>ON</td>
+<td>Disabled placeholder</td>
+<td>No power/off function.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>HOME</td>
+<td>Three-mode menu</td>
+<td>Same HOME, clears pending SHIFT.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>◀</td>
+<td>Cursor/menu left</td>
+<td>Normal navigation.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>▲</td>
+<td>Field up/history/menu</td>
+<td>Normal navigation; context-sensitive.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>▼</td>
+<td>Field down/history/menu</td>
+<td>Normal navigation; context-sensitive.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>▶</td>
+<td>Cursor/menu right</td>
+<td>Normal navigation.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>SHIFT</td>
+<td>Toggle one-shot modifier</td>
+<td>Press again cancels.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>VARIABLE</td>
+<td>Variable menu</td>
+<td>Store-answer menu; Table inserts constants only.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>f(x) FUNCTION</td>
+<td>Disabled placeholder</td>
+<td>No shared function menu.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>CATALOG</td>
+<td>Disabled placeholder</td>
+<td>No catalogue.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>TOOLS</td>
+<td>Display/settings dialog</td>
+<td>Same settings; clears modifier.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Fraction</td>
+<td>Structured fraction</td>
+<td>Reciprocal; different shortcut location from reference.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>√</td>
+<td>Square root</td>
+<td>Cube root.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>xʸ</td>
+<td>General power</td>
+<td>General nth root.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>x²</td>
+<td>Square</td>
+<td>Cube.</td>
+</tr>
+<tr>
+<td>16</td>
+<td>log</td>
+<td>Editable-base logarithm</td>
+<td>10 to a power.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>ln</td>
+<td>Natural logarithm</td>
+<td>e to a power.</td>
+</tr>
+<tr>
+<td>18</td>
+<td>π</td>
+<td>π constant</td>
+<td>e constant.</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Ans</td>
+<td>Current/contextual Ans</td>
+<td>Normal.</td>
+</tr>
+<tr>
+<td>20</td>
+<td>sin</td>
+<td>Sine</td>
+<td>Inverse sine.</td>
+</tr>
+<tr>
+<td>21</td>
+<td>cos</td>
+<td>Cosine</td>
+<td>Inverse cosine; C01.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>tan</td>
+<td>Tangent</td>
+<td>Inverse tangent; C02 concerns normal tan.</td>
+</tr>
+<tr>
+<td>23</td>
+<td>(</td>
+<td>Open bracket</td>
+<td>Normal; no additional command.</td>
+</tr>
+<tr>
+<td>24</td>
+<td>)</td>
+<td>Close bracket/structured field</td>
+<td>Normal; no comma command.</td>
+</tr>
+<tr>
+<td>25</td>
+<td>7</td>
+<td>Digit</td>
+<td>π.</td>
+</tr>
+<tr>
+<td>26</td>
+<td>8</td>
+<td>Digit</td>
+<td>e.</td>
+</tr>
+<tr>
+<td>27</td>
+<td>9</td>
+<td>Digit</td>
+<td>Normal; no random function.</td>
+</tr>
+<tr>
+<td>28</td>
+<td>DEL</td>
+<td>Backspace at cursor</td>
+<td>Normal; no undo or insert/overwrite setting.</td>
+</tr>
+<tr>
+<td>29</td>
+<td>AC</td>
+<td>Clear current Calculate input/output</td>
+<td>Normal; keeps Ans/variables. In data modes scope differs; M03.</td>
+</tr>
+<tr>
+<td>30</td>
+<td>4</td>
+<td>Digit</td>
+<td>Variable A.</td>
+</tr>
+<tr>
+<td>31</td>
+<td>5</td>
+<td>Digit</td>
+<td>Variable B.</td>
+</tr>
+<tr>
+<td>32</td>
+<td>6</td>
+<td>Digit</td>
+<td>Variable C.</td>
+</tr>
+<tr>
+<td>33</td>
+<td>×</td>
+<td>Multiply</td>
+<td>Normal.</td>
+</tr>
+<tr>
+<td>34</td>
+<td>÷</td>
+<td>Divide</td>
+<td>Normal.</td>
+</tr>
+<tr>
+<td>35</td>
+<td>1</td>
+<td>Digit</td>
+<td>Variable D.</td>
+</tr>
+<tr>
+<td>36</td>
+<td>2</td>
+<td>Digit</td>
+<td>Variable E.</td>
+</tr>
+<tr>
+<td>37</td>
+<td>3</td>
+<td>Digit</td>
+<td>Variable F.</td>
+</tr>
+<tr>
+<td>38</td>
+<td>+</td>
+<td>Add</td>
+<td>Normal.</td>
+</tr>
+<tr>
+<td>39</td>
+<td>−</td>
+<td>Subtract or prefix minus</td>
+<td>Same minus token; no separate unary-minus command despite legend.</td>
+</tr>
+<tr>
+<td>40</td>
+<td>0</td>
+<td>Digit</td>
+<td>Variable x.</td>
+</tr>
+<tr>
+<td>41</td>
+<td>.</td>
+<td>Decimal point</td>
+<td>Variable y; no recurring-decimal entry.</td>
+</tr>
+<tr>
+<td>42</td>
+<td>×10ˣ</td>
+<td>Standard form</td>
+<td>Variable z.</td>
+</tr>
+<tr>
+<td>43</td>
+<td>FORMAT</td>
+<td>Exact/decimal toggle when a result exists</td>
+<td>Normal; no full FORMAT menu.</td>
+</tr>
+<tr>
+<td>44</td>
+<td>EXE</td>
+<td>Evaluate/confirm/context action</td>
+<td>Normal; no alternative approximate-evaluation command.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Keyboard audit:</strong> digits, decimal, arithmetic, brackets, Enter/=, Backspace/Delete, Escape and arrows are mapped. F=fraction, X=standard form in Calculate, R=root, ^=power, S=SHIFT, P=π, E=e, I=sine, C=cosine, T=tangent, L=log, N=ln, V=variables. Table deliberately changes X to independent x; use its physical ×10ˣ key for standard form. Variables can be selected by name inside VARIABLE, but typing arbitrary A–F into Calculate is not general variable input (C is cosine and F is fraction). These are shortcuts, not a typed function-language parser: typing the word <code>sin</code> is not supported. Table results use F for FORMAT, another context difference. Native input boxes in statistics/ranges accept literal number/fraction text. Escape backs out of mode screens; in Calculate it clears. Physical arrow keys preserve structured-field navigation; top-level up/down may enter history. Browser Ctrl/Cmd shortcuts are not captured.</p>
+<h2 id="mathematical-accuracy-results">Mathematical accuracy results</h2>
+<h3 id="confirmed-critical-findings">Confirmed Critical findings</h3>
+<h4>C01 — loss of inverse-trig input information near endpoints</h4>
+<p><strong>Evidence:</strong> <code>calculator-values.js:number()</code> takes leading decimal chunks and combines them using binary floating point. <code>calculator-trig.js:inverse()</code> then passes that rounded number to native Math functions. A valid exact rational close to 1 becomes 1 before inverse cosine is evaluated. This is not just final ten-digit display rounding.</p>
+<p><strong>Reproduce:</strong> Calculate, DEG, SHIFT COS; enter <code>0.9999999999999999</code>, exit the argument and EXE. Actual <strong><code>≈ 0</code></strong>. Independent 85-digit reference: <strong><code>8.1028468454139546935… × 10⁻⁷</code> degrees</strong>; ten-significant-digit output should be approximately <strong><code>8.102846845 × 10⁻⁷</code></strong>. With <code>0.99999999999999999999</code>, expected <strong><code>8.102846845 × 10⁻⁹</code></strong> degrees, also reported as zero. The RAD case fails too. <code>acos(-0.9999999999999999)</code> becomes 180; <code>cos(asin(0.9999999999999999))</code> gives about 6.12×10⁻¹⁷ instead of approximately 1.414213562×10⁻⁸.</p>
+<p><strong>Expected:</strong> preserve the small rational distance from ±1 during computation and return an appropriately marked nonzero approximation; never promote a nearby input to an endpoint.</p>
+<p><strong>Recommendation:</strong> repair rational-to-numerical conversion and use stable endpoint-aware inverse-trig evaluation (for example half-angle formulations using the exact rational complement), with sufficient working precision. Apply to both signs, all angle modes and composed functions. Add independent endpoint/cancellation references, not epsilon-based snapping.</p>
+<p><img src="../tmp/py-calculator/v1.0-audit/acos-zero.png" alt="Actual inverse-cosine result"></p>
+<h4>C02 — undefined tangent bypass through approximate intermediates</h4>
+<p><strong>Reproduce:</strong> DEG, enter <strong><code>tan(90 + 0e)</code></strong> (0 multiplied implicitly by Euler&#39;s e). Actual <strong><code>≈ 1.633123935 × 10¹⁶</code></strong>. <code>tan(270+0e)</code> similarly returns a finite number; RAD <code>tan(π/2+0e)</code> does too. Exact <code>tan(90)</code> correctly produces Math ERROR.</p>
+<p><strong>Evidence/cause:</strong> approximate-zero multiplication is not canonical exact zero; the sum becomes an approximate 90. The exact-angle recogniser is bypassed and the fallback calls native <code>Math.tan</code>. The finite residual cosine from binary π yields a huge answer, not a domain error. Confirmed through the local UI and evaluator.</p>
+<p><strong>Expected:</strong> these expressions have the same undefined mathematical value as tan(90). Keep valid values extremely near a pole distinct from the pole.</p>
+<p><strong>Recommendation:</strong> preserve provable zero/angle information where safe and apply explicit domain checks to the approximate path under a documented numeric-angle policy. Do not use a broad tolerance that labels legitimate near-pole values undefined. Include DEG/GRA/RAD and stored-Ans/variable routes.</p>
+<p><img src="../tmp/py-calculator/v1.0-audit/undefined-tangent.png" alt="Actual undefined tangent result"></p>
+<h3 id="what-the-independent-checks-support">What the independent checks support</h3>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Representative results/evidence</th>
+<th>Assessment</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Precedence</td>
+<td><code>-3²=-9</code>, <code>(-3)²=9</code>, <code>2^-3=1/8</code>, <code>2^3^2=512</code> for the text evaluator; juxtaposition before explicit division</td>
+<td>Correct audited values. Flat-parser chained power is right-associative; structured exponent placement determines actual keypad grouping.</td>
+</tr>
+<tr>
+<td>Implicit multiplication</td>
+<td><code>(2+3)(4+5)=45</code>, <code>(2+3)4=20</code>, <code>2(3²)=18</code>, <code>(√2+6)(3−√8)=14−9√2</code>, conjugate product 1</td>
+<td>Correct, including preserved exact surds.</td>
+</tr>
+<tr>
+<td>Rational arithmetic</td>
+<td>120 newly generated fractional arithmetic references; decimal cancellation <code>0.1+0.2−0.3=0</code></td>
+<td>Exact reduced values, no mismatches.</td>
+</tr>
+<tr>
+<td>Roots/powers</td>
+<td>√(25/36)=5/6; √50+√18=8√2; √6√10=2√15; reciprocal radical rationalisation; 27^(2/3)=9; odd roots of negative bases</td>
+<td>Correct sampled results. Unsupported exact forms remain approximations rather than a full symbolic CAS.</td>
+</tr>
+<tr>
+<td>π</td>
+<td>π/π=1, √(π²)=π, polynomial combinations</td>
+<td>Supported exact forms retained; finite Laurent/surd representation only.</td>
+</tr>
+<tr>
+<td>Trig</td>
+<td>Independently evaluated negative/multiple-turn/quadrant angles, 15°/75°, identities, exact RAD π/3 and inverse -1/2</td>
+<td>Ordinary cases pass. C01/C02 block an unrestricted accuracy claim.</td>
+</tr>
+<tr>
+<td>Logs/exponentials</td>
+<td>log₄8=3/2, log₉27=3/2, log₀.₅8=-3, ln(e²)=2, e^ln7=7, ordinary logs and near-one ln</td>
+<td>Correct sampled values; identity proofs bounded and not inferred merely from proximity to integers.</td>
+</tr>
+<tr>
+<td>Domain errors</td>
+<td>0^0, 0^-1, 1/0, √(-1), invalid log base/argument, inverse input &gt;1</td>
+<td>Proper errors in exact paths. C02 is a domain-check hole.</td>
+</tr>
+<tr>
+<td>Rounding</td>
+<td>9999999999.6→1×10¹⁰; SCI4 999.95→1.000×10³; FIX2 -1.005→-1.01</td>
+<td>Carries/sign/ties verified; formatting does not mutate values.</td>
+</tr>
+<tr>
+<td>Extreme values</td>
+<td>Exact 10^±1000 represented; ln(10^±1000) evaluated; e^±1000 Range ERROR</td>
+<td>Deliberate mixed exact/numeric limits, not Casio&#39;s uniform range. Some tiny trig inputs reject rather than silently become zero.</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>1/3, √2, π/3 preserve identical encoded exact values through store/serialise/restore</td>
+<td>No loss due to display format. Ans/history codecs preserve supported values and bounded exp/log provenance.</td>
+</tr>
+</tbody></table></div>
+<p>Casio documents 23 internal digits and an approximately 10⁻⁹⁹…10¹⁰⁰ numerical envelope. PY uses reduced BigInts up to 4096 bits, at most 16 surd terms, at most 16 π terms and π powers bounded by ±16, with native double approximations for unsupported exact/transcendental cases. Those are materially different guarantees. Displaying ten digits does not make the numerical engine a 23-digit implementation. Some operations reject at explicit limits, so the exact engine does not promise arbitrary precision or unlimited algebra.</p>
+<h2 id="high-priority-findings">High-priority findings</h2>
+<h3 id="h01-missing-catalogue-and-classroom-operations">H01 — missing catalogue and classroom operations</h3>
+<p><strong>Reproduce/evidence:</strong> CATALOG and FUNCTION are disabled; the accepted AST/function names have no factorial, combinatoric, percentage, Abs, random, GCD/LCM or recurring-number operation. FORMAT has only a toggle. See the feature and 44-position tables.</p>
+<p><strong>Expected:</strong> for a classroom v1.0, provide a coherent searchable/touch catalogue rather than changing the established key grid. Casio&#39;s official probability, numeric and result-format sections confirm these are reference-model functions.</p>
+<p><strong>Recommendation:</strong> first add exact integer factorial/nPr/nCr/GCD/LCM, real Abs and a defined postfix percent operation; then mixed numbers, recurring decimals, prime-factor format, engineering and DMS. Add bounded random commands with clearly specified endpoints/distribution. These are proposed priorities, not approved implementation. Give each command real AST semantics, domain/size checks, navigation, help and independent reference tests; do not implement via string substitution. Separate advanced future scope below.</p>
+<h3 id="h02-unsupported-mathematical-keyboard-input-silently-changes-the-question">H02 — unsupported mathematical keyboard input silently changes the question</h3>
+<p><strong>Reproduce:</strong> AC, physically type <code>150*20%</code>, then Enter. Expression is <strong><code>150×20</code></strong>, answer <strong>3000</strong>; <code>%</code> disappears. A user expecting percent intended 30. Other unmapped mathematical characters such as <code>!</code> have no command/error path. The engine parser rejects unsupported syntax, but the keyboard handler prevents the parser ever seeing those characters.</p>
+<p><strong>Expected:</strong> supported commands work; unsupported mathematical input produces an explicit notice rather than silently deleting the meaning.</p>
+<p><strong>Recommendation:</strong> add a discoverable keyboard help map and an accessible unsupported-input indication for mathematical characters. Preserve standard browser shortcuts and avoid interpreting arbitrary prose as function input. Once percentages/factorials exist, give them explicit keyboard mappings. Consider a documented paste/import path separately; none currently exists.</p>
+<h3 id="h03-baseline-consistency-remains-incomplete-outside-table">H03 — baseline consistency remains incomplete outside Table</h3>
+<p><strong>Reproduce:</strong> in Calculate use VARIABLE x, square, +, x. The base x in x² is approximately <strong>5.16 unscaled CSS px lower</strong> than the adjacent + and x. √2+x² also has disparate baselines. Screenshots and <code>browser.json</code> record this. The Table f/g correction remains correct according to the approved 56-case suite.</p>
+<p><strong>Cause:</strong> global <code>.math-sequence</code> uses centre-aligned inline flex, <code>.math-base</code> adds top padding. The v0.9.3 native-baseline/fraction-axis correction is scoped to <code>.table-expression</code>. Calculate input, exact-result rendering, memory and Table result cells continue using the shared global styles; not every one of those views was independently measured here.</p>
+<p><strong>Expected/recommendation:</strong> promote a tested common mathematical-layout primitive, preserving the approved Table result and fixed LCD. Check powers, subscript logs, roots with fractions/indices, cursor in every field and exact results across all hosts. Do not blindly apply the Table selector override globally without regression checks.</p>
+<p><img src="../tmp/py-calculator/v1.0-audit/calculate-power.png" alt="Calculate baseline mismatch">
+<img src="../tmp/py-calculator/v1.0-audit/calculate-root-power.png" alt="Root and power alignment"></p>
+<h3 id="h04-small-effective-controls-after-viewport-scaling">H04 — small effective controls after viewport scaling</h3>
+<p><strong>Evidence:</strong> settled measurements include pseudo-element hit-area expansion. Minimum effective keypad width is about <strong>27.0 px</strong> at 1366×624, <strong>24.5 px</strong> at 1280×576, <strong>35.6 px</strong> at iPad landscape 1180×820; it is <strong>44 px</strong> at iPad portrait and tested mobile widths. Scientific/navigation visible circles are smaller still. These are not blanket WCAG-failure claims; target spacing and alternatives matter. The previous layout tests scale their 44px expectation by the device scale, so they do not enforce an absolute 44 CSS-pixel minimum.</p>
+<p><strong>Expected:</strong> retain the approved physical appearance while providing comfortable touch and readable interactive LCD controls. Automatic fitting must not hide the usability trade-off.</p>
+<p><strong>Recommendation:</strong> offer an accessible larger/scrolling mode or minimum usable scale preference, particularly for touch landscape and short screens. Test absolute post-transform hit regions and LCD control text, not just circular geometry. Preserve compact fitted mode for mouse/keyboard use. Do not redesign the approved casing without separate approval.</p>
+<h2 id="medium-findings">Medium findings</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Evidence / reproduction</th>
+<th>Expected behaviour</th>
+<th>Recommended solution</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>M01 — discoverability of shortcuts and state</td>
+<td>X is standard form in Calculate but independent x in Table; F is fraction in an editor and FORMAT in Table results; variable letters overlap function shortcuts. Existing footer is brief and hidden on mobile.</td>
+<td>Context-appropriate help and clear modifier/mode feedback.</td>
+<td>Small help panel listing actual bindings; preserve useful existing mappings, explain exceptions and shortcuts for e/π/variables.</td>
+</tr>
+<tr>
+<td>M02 — incomplete FUNCTION workflow</td>
+<td>FUNCTION key is disabled although Table f/g editors work; f(3), g(f(x)) cannot be evaluated in Calculate.</td>
+<td>Either a working shared function menu or clearly explained limited scope.</td>
+<td>Reuse structured definitions in a bounded function-call architecture with circular-definition detection. Decide whether this is v1.0 scope.</td>
+</tr>
+<tr>
+<td>M03 — AC/DEL/back differ by mode without sufficient explanation</td>
+<td>Calculate AC clears expression; statistics AC clears active cell, DEL backspaces; Table result AC and DEL do nothing. Escape returns/back, whereas there is no dedicated physical back key. Table rows cannot be deleted.</td>
+<td>Consistent documented context actions, with confirmation for destructive dataset clears.</td>
+<td>Add contextual hints, explicit back/action affordances and table row operations if approved. Avoid making AC erase entire persisted datasets unexpectedly.</td>
+</tr>
+<tr>
+<td>M04 — reset scope is narrower than a full reset</td>
+<td>Two-confirmation reset clears variables/history/Ans/settings but local <code>statistics</code>, paired-statistics and Table keys remain. Confirmed for populated single statistics and Table. Its existing label names the narrower scope, so this is not data-loss misconduct.</td>
+<td>Users can distinguish memory reset, current dataset clear and complete calculator-data reset.</td>
+<td>Separate clearly named reset categories and confirm each; provide a genuine all-data reset if approved. Preserve safe defaults and no server storage.</td>
+</tr>
+<tr>
+<td>M05 — keyboard/assistive-technology review incomplete</td>
+<td>Tab is cycled inside mode-panel controls even though HOME/TOOLS are outside; Escape is an exit. Exact fractions/radicals are spans/SVG with group labels, not semantic MathML; actual screen-reader reading order was not tested.</td>
+<td>Reachable mode/physical controls and unambiguous accessible maths.</td>
+<td>Test NVDA/VoiceOver and native keyboard navigation; expose a reliable spoken expression/result label or MathML alternative; review focus loops. Not claimed to be an inescapable trap.</td>
+</tr>
+<tr>
+<td>M06 — Table/Statistics numeric fields accept a narrower language</td>
+<td>Table Start/End/Step, prediction inputs and data cells accept signed numbers/simple fractions only. π/6, expressions or scientific <code>1e3</code> text are rejected there although definitions/Calculate support broader maths.</td>
+<td>Clear input rules and, if useful, an evaluated-value entry route.</td>
+<td>Label literal-only inputs now; consider shared structured value entry later. Preserve validation and the independent-x/memory isolation design.</td>
+</tr>
+<tr>
+<td>M07 — exact/numerical limits and implied grouping need help</td>
+<td>Casio clarifies <code>6÷2(1+2)</code> with added grouping; PY evaluates correctly but leaves ambiguous-looking text. Exact/numeric range boundaries differ by operation; “exact mathematics” footer can imply more than is supported.</td>
+<td>No surprise about precedence, approximations or engine limits.</td>
+<td>Explain juxtaposition priority and exact/approx status; add input-size/range help and error context without claiming Casio-identical internal precision.</td>
+</tr>
+<tr>
+<td>M08 — result reuse and statistics tools gaps</td>
+<td>Statistical values cannot be inserted/stored directly; sort absent; Table stores no result to a variable. PY variable menu cannot directly edit a value.</td>
+<td>Routine follow-on calculations should need fewer manual copies.</td>
+<td>Add selected-value insert/store actions and optional sorting using existing value codecs; distinguish raw data, summaries and fitted predictions. Never overwrite memory merely by opening a mode.</td>
+</tr>
+</tbody></table></div>
+<h2 id="low-findings">Low findings</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Evidence / expected behaviour</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>L01 — disabled-key explanation</td>
+<td>ON/FUNCTION/CATALOG have a hover title, but disabled controls offer little touch explanation.</td>
+<td>Add nonintrusive accessible “not available” help; do not make fake functioning buttons.</td>
+</tr>
+<tr>
+<td>L02 — long output discoverability</td>
+<td>Hidden scrollbars and internal scrolling preserve fixed LCD. Long exact results can extend beyond it; Table has a full-value view. Calculate has no reference-style overflow arrows or explicit result-scroll keyboard mode.</td>
+<td>Add subtle overflow indicators and documented navigation, retain hidden scrollbars and one-line numerical results.</td>
+</tr>
+<tr>
+<td>L03 — small secondary labels / typesetting consistency</td>
+<td>Laptop scaling makes SHIFT legends very small; Statistics symbols use system fonts while exact values use the mathematical renderer. Input root SVG strokes join in inspected examples; fonts/axes are not uniform across all modes.</td>
+<td>Check system-font fallback, mathematical symbol appearance and hint readability together with H03/H04. Prefer shared typography tokens and screenshot comparisons.</td>
+</tr>
+</tbody></table></div>
+<h2 id="future-development-findings-outside-the-recommended-core-v1-0-scope">Future-development findings outside the recommended core v1.0 scope</h2>
+<ul>
+<li><strong>F01:</strong> additional documented Casio regression families and hyperbolic/coordinate commands. They are real reference features, but substantial additions compared with reliability work; implement only if explicitly included in the agreed v1.0 scope.</li>
+<li><strong>F02:</strong> Ratio and Math Box activities. They are reference apps; duplicating dice/coin/number-line/circle teaching tools is a product decision, not a prerequisite to make existing calculations reliable.</li>
+<li><strong>F03:</strong> graph plotting, general equation solving, distributions, matrices, calculus and complex numbers. These are possible PY extensions, not claimed omissions from these specific CW manuals.</li>
+<li><strong>F04:</strong> a general arbitrary-precision/symbolic algebra engine or complete hardware emulation, plus optional data import/export. Keep bounded offline data and performance guarantees; do not promise a full CAS as part of ordinary v1.0 polish.</li>
+</ul>
+<h2 id="statistics-and-table-review-in-detail">Statistics and Table review in detail</h2>
+<p><strong>Statistics:</strong> both models use exact rational centred moments rather than subtracting large rounded sums. Frequencies are cumulative ranks/weights, never expanded by the production code. The audit&#39;s independent expansion was deliberately small and external to the implementation. 45 paired datasets produced 1,305 matching summaries/coefficient values. This includes negative numbers, fractional values and repeated weights. Explicit edge probes correctly handle n=1, constant x, constant y and a 2-billion-observation frequency table around x=10³⁰ with variance 1. The latter completed in approximately 1–2 ms on this host; this is not an iPad benchmark.</p>
+<p>Population variance divides by n, sample by n−1; sample quantities are undefined at n&lt;2. Pearson r uses the sign of Sxy and √R²; constant marginals have undefined r/R². For constant y and nonconstant x, y-on-x has zero gradient and a valid intercept but inverse prediction is undefined. Prediction x is obtained by inverting y=a+bx, correctly distinguished from fitting x on y. Existing regression references include perfect/nonperfect/zero correlations and independent weighted samples; no reason was found to alter the approved conventions.</p>
+<p><strong>Quartiles:</strong> retain the documented PY median-of-halves rule: exclude the middle observation for odd n; average middle pairs in each half; use the only value for Q1/median/Q3 at n=1. Weighted data use observation ranks. This is a convention, not a universal percentile definition. The earlier PY documentation&#39;s explicit quartile reference is to a Casio CG50 manual, not this CW manual. The inspected CW web guide identifies Q1/Q3 but does not textually establish every small-n rule. Therefore <strong>exact CW matching for all small sample sizes remains unverified</strong>, not a demonstrated mismatch; verify on the target hardware or a CW-specific worked example before advertising identical quartiles. No classification/convention change is proposed without approval.</p>
+<p><strong>Validation/persistence:</strong> missing paired coordinates and invalid frequencies are rejected; fully empty placeholders are ignored; weights zero are ignored after valid cell parsing. All-zero effective weights produce an error. Frequency-off treats populated rows once but retains hidden stored frequencies. Each dataset is bounded to 160 rows with up to 10⁹ observations per row; n remains safely within JS integer count range. Inputs are decimal/simple-fraction literals, not arbitrary expressions. Separate storage and mode isolation are intentionally retained.</p>
+<p><strong>Tables:</strong> the existing structured engine handles f/g, exact fractions/surds/constants/trig/logs. Range x values are computed exactly as start+i×step; end appears only when reached. Zero/wrong-direction steps and &gt;100 rows are rejected. Negative and fractional ranges work. Per-row x changes recalculate that row; one invalid function value does not invalidate the rest. Definitions/ranges persist, individual x overrides do not. Context is cloned; Table x shadows stored x without mutation. Values refresh under the existing angle/settings/context rules. A fresh 100-row/200-cell algebra/trig/reciprocal workload took about <strong>18 ms</strong> for model generation on this host, with its one expected domain-error cell. DOM rendering, low-end devices and pathological maximum-size expressions are not covered by that timing. No expensive performance sweep was repeated.</p>
+<h2 id="rendering-responsive-and-reliability-findings">Rendering, responsive and reliability findings</h2>
+<h3 id="measured-layout">Measured layout</h3>
+<p>Sizes are <strong>CSS browser viewport sizes</strong>, not total monitor resolution. Desktop/laptop heights reserve typical toolbar/taskbar space; individual browser chrome varies.</p>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Layout</th>
+<th>Viewport</th>
+<th>Scale</th>
+<th>Casing bottom / viewport height</th>
+<th>Minimum effective keypad target</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Desktop</td>
+<td>1920×936</td>
+<td>0.986</td>
+<td>890 / 936</td>
+<td>Approximately 43 px</td>
+<td>Fits; no horizontal overflow.</td>
+</tr>
+<tr>
+<td>Laptop</td>
+<td>1366×624</td>
+<td>0.614</td>
+<td>578 / 624</td>
+<td>27.0 px</td>
+<td>Fits, controls/text small.</td>
+</tr>
+<tr>
+<td>Short laptop</td>
+<td>1280×576</td>
+<td>0.557</td>
+<td>530 / 576</td>
+<td>24.5 px</td>
+<td>Fits, greater usability trade-off.</td>
+</tr>
+<tr>
+<td>iPad portrait</td>
+<td>820×1180</td>
+<td>1</td>
+<td>1038 / 1180</td>
+<td>44 px</td>
+<td>Fits.</td>
+</tr>
+<tr>
+<td>iPad landscape</td>
+<td>1180×820</td>
+<td>0.809</td>
+<td>774 / 820</td>
+<td>35.6 px</td>
+<td>Fits, touch targets reduced.</td>
+</tr>
+<tr>
+<td>Mobile</td>
+<td>390×664</td>
+<td>1</td>
+<td>808 / 664</td>
+<td>44 px</td>
+<td>Deliberate vertical page scrolling; no horizontal overflow.</td>
+</tr>
+<tr>
+<td>Small mobile</td>
+<td>320×568</td>
+<td>1</td>
+<td>680 / 568</td>
+<td>44 px</td>
+<td>Same scrolling policy; no horizontal overflow.</td>
+</tr>
+</tbody></table></div>
+<p>All inspected layouts retain 44 circular key positions, the portrait proportions and fixed LCD; none has horizontal page overflow. A resize-only probe initially measured before layout settled; it was discarded and repeated after animation frames plus a 500ms settling interval. The corrected results show scaling <strong>does respond to resizing</strong>. No persistent resize failure is reported.</p>
+<h3 id="mathematical-display">Mathematical display</h3>
+<ul>
+<li><strong>Table input:</strong> reuse the approved 56-case two-editor evidence for labels, ordinary terms, superscripts, active-field cursor, fraction axes and nested/indexed roots; no new Table baseline defect found.</li>
+<li><strong>Calculate:</strong> screenshots and measurements confirm H03. Native mathematical fonts are present, but centre-aligned components do not have a common baseline. The radical stroke assembly itself joins in the inspected examples; the surrounding root/power alignment needs improvement.</li>
+<li><strong>Statistics:</strong> results use a scrollable fixed panel; variance/SD, sum and quartile labels are readable at normal scale. At laptop scale only a small portion is visible; scroll functionality works, but small text and tiny note lines are a usability issue rather than missing results. No scientific result was observed to overwrite the casing dimensions.</li>
+<li><strong>Exact results/memory/Table cells:</strong> share the non-Table-input renderer. Fraction/root notation exists, but a full baseline/cursor audit for every host is still required under H03. Do not infer correctness merely because f/g input was fixed.</li>
+<li><strong>Long expressions/results:</strong> existing cursor-follow/hidden-scrollbar and numerical-fit suites passed. Fixed LCD and answer bottom/right positioning were preserved. FORMAT does not change internal values. Large exact expressions still require internal scrolling; overflow indicators would improve discoverability.</li>
+</ul>
+<h3 id="reliability-and-accessibility">Reliability and accessibility</h3>
+<p>Source validation bounds documents, nested structures, history, stored data and numeric text. JSON restoration does not execute code; unsupported saved structures are discarded/recovered. Rational, surd and π storage roundtrips were independently rechecked and preserve exact encodings. Storage failures fall back to session-only data with status feedback; the unchanged approved browser suites cover blocked/corrupt storage. Nothing sends variables, calculation history or data tables to a server. This is not an independent penetration test.</p>
+<p>Native buttons, labels, visible focus styles and reduced-motion cursor handling exist. Mode panels and memory menus implement keyboard focus loops; Escape offers exits. Settings are a modal dialog. Numerical/fraction/standard-form semantics for screen readers and touch target comfort need the focused accessibility work described above. Physical iPad Safari, software-keyboard viewport changes, browser zoom/text enlargement and VoiceOver/NVDA remain specific validation gaps. No claim of complete accessibility compliance is made.</p>
+<h2 id="recommended-v1-0-implementation-plan-for-approval">Recommended v1.0 implementation plan — for approval</h2>
+<div class="table-scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Priority / phase</th>
+<th>Proposed work</th>
+<th>Acceptance evidence before proceeding</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1 — correctness blockers</td>
+<td>C01 stable inverse-trig conversion/endpoint algorithms; C02 tangent poles/zero provenance; protect supported near-boundary values.</td>
+<td>Independent high-precision references across DEG/RAD/GRA, signs, Ans, variables, Table and composed functions; exact status remains honest.</td>
+</tr>
+<tr>
+<td>2 — shared rendering and usability</td>
+<td>H03 shared baseline architecture; H04 accessible scale option/minimum targets; H02 explicit unsupported keyboard handling.</td>
+<td>All existing 44 positions/design preserved, cross-host maths screenshots, responsive resize/zoom/touch checks, keyboard paths.</td>
+</tr>
+<tr>
+<td>3 — core catalogue</td>
+<td>Touch/keyboard-accessible CATALOG with factorial, nPr/nCr, Abs, %, GCD/LCM; bounded random integer/decimal if approved.</td>
+<td>Structured AST and precise priority/domain rules, independent integer/rational references, no silent rounding/overflow, menu search/navigation tests.</td>
+</tr>
+<tr>
+<td>4 — number presentation</td>
+<td>Mixed fractions, recurring decimals, prime factorisation, engineering and DMS; optional explicit Rnd.</td>
+<td>Reversible exact-value conversion where meaningful, correct carry/signs/domain limits; display-only changes never alter Ans except explicit Rnd.</td>
+</tr>
+<tr>
+<td>5 — workflow completion</td>
+<td>Decide shared FUNCTION menu, value reuse, dataset sort/table row edits, reset categories and clearer help/overflow cues.</td>
+<td>No dataset/memory loss, no circular function recursion, persistence migration and mode-isolation tests.</td>
+</tr>
+<tr>
+<td>6 — release assurance</td>
+<td>Verify target CW quartiles; physical iPad Safari and assistive-technology review; bounded worst-case responsiveness; document deliberate differences.</td>
+<td>Focused regression plus representative full release suite, stable rollback, staging screenshots and user approval before production.</td>
+</tr>
+</tbody></table></div>
+<p>Do not combine a new mathematical engine, every missing Casio app and a visual redesign into a single v1.0 change. Preserve the current exact-value codecs and structured document model, extend them with explicitly supported nodes, and agree the catalogue/format scope before implementation. Address the two incorrect-result cases first. No fixes or new features have been implemented by this audit.</p>
+</main></div></body></html>

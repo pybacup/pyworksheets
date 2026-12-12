@@ -1,0 +1,471 @@
+[
+  {
+    "n": "1",
+    "factors": []
+  },
+  {
+    "n": "2",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "49",
+    "factors": [
+      {
+        "prime": "7",
+        "power": 2
+      }
+    ]
+  },
+  {
+    "n": "360",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 3
+      },
+      {
+        "prime": "3",
+        "power": 2
+      },
+      {
+        "prime": "5",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "9999999967",
+    "factors": [
+      {
+        "prime": "9999999967",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "841079",
+    "factors": [
+      {
+        "prime": "841079",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "424996",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 2
+      },
+      {
+        "prime": "11",
+        "power": 1
+      },
+      {
+        "prime": "13",
+        "power": 1
+      },
+      {
+        "prime": "743",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "790078",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "395039",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "383751",
+    "factors": [
+      {
+        "prime": "3",
+        "power": 3
+      },
+      {
+        "prime": "61",
+        "power": 1
+      },
+      {
+        "prime": "233",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "697585",
+    "factors": [
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "7",
+        "power": 1
+      },
+      {
+        "prime": "19",
+        "power": 1
+      },
+      {
+        "prime": "1049",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "954530",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "53",
+        "power": 1
+      },
+      {
+        "prime": "1801",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "450585",
+    "factors": [
+      {
+        "prime": "3",
+        "power": 2
+      },
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "17",
+        "power": 1
+      },
+      {
+        "prime": "19",
+        "power": 1
+      },
+      {
+        "prime": "31",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "730469",
+    "factors": [
+      {
+        "prime": "730469",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "71278",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "157",
+        "power": 1
+      },
+      {
+        "prime": "227",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "804984",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 3
+      },
+      {
+        "prime": "3",
+        "power": 1
+      },
+      {
+        "prime": "17",
+        "power": 1
+      },
+      {
+        "prime": "1973",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "504892",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 2
+      },
+      {
+        "prime": "126223",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "197017",
+    "factors": [
+      {
+        "prime": "271",
+        "power": 1
+      },
+      {
+        "prime": "727",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "761224",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 3
+      },
+      {
+        "prime": "95153",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "32418",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "3",
+        "power": 2
+      },
+      {
+        "prime": "1801",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "860980",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 2
+      },
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "43049",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "253751",
+    "factors": [
+      {
+        "prime": "253751",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "591534",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "3",
+        "power": 2
+      },
+      {
+        "prime": "59",
+        "power": 1
+      },
+      {
+        "prime": "557",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "560806",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "43",
+        "power": 1
+      },
+      {
+        "prime": "6521",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "694602",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "3",
+        "power": 3
+      },
+      {
+        "prime": "19",
+        "power": 1
+      },
+      {
+        "prime": "677",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "503445",
+    "factors": [
+      {
+        "prime": "3",
+        "power": 1
+      },
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "33563",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "920650",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 1
+      },
+      {
+        "prime": "5",
+        "power": 2
+      },
+      {
+        "prime": "18413",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "933688",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 3
+      },
+      {
+        "prime": "7",
+        "power": 1
+      },
+      {
+        "prime": "16673",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "397509",
+    "factors": [
+      {
+        "prime": "3",
+        "power": 1
+      },
+      {
+        "prime": "7",
+        "power": 1
+      },
+      {
+        "prime": "23",
+        "power": 1
+      },
+      {
+        "prime": "823",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "368132",
+    "factors": [
+      {
+        "prime": "2",
+        "power": 2
+      },
+      {
+        "prime": "92033",
+        "power": 1
+      }
+    ]
+  },
+  {
+    "n": "541835",
+    "factors": [
+      {
+        "prime": "5",
+        "power": 1
+      },
+      {
+        "prime": "7",
+        "power": 1
+      },
+      {
+        "prime": "113",
+        "power": 1
+      },
+      {
+        "prime": "137",
+        "power": 1
+      }
+    ]
+  }
+]

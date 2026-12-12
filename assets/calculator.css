@@ -184,24 +184,89 @@
 .calc .table-detail{font:25px Cambria,serif;white-space:nowrap;overflow:auto}.calc .table-detail .answer-value{font-size:24px}
 @media(max-width:360px){.calc .table-expression{font-size:20px}.calc .table-function-label{font-size:13px}.calc .table-mode .table-cell{min-height:22px;font-size:14px;padding:1px}.calc .function-table thead th:first-child{font-size:11px;line-height:12px}.calc .table-variables button{min-height:24px}.calc .mode-launcher button{font-size:10px;min-height:48px}}
 
-/* Table input keeps the shared renderer, with native inline mathematical baselines.
+/* Shared input and answer rendering keeps with native inline mathematical baselines.
    Script boxes reserve ascent without lowering their base; fraction bars use the
    text's mathematical axis even when numerator/denominator heights differ. */
-.calc .table-expression .table-editor-line{display:inline-block;vertical-align:top;white-space:nowrap}
-.calc .table-expression .table-function-label{display:inline-block;vertical-align:baseline;font:inherit;margin-right:.15em}
-.calc .table-expression .math-sequence{display:inline-block;vertical-align:baseline;line-height:1.15}
-.calc .table-expression .math-token,.calc .table-expression .math-placeholder{vertical-align:baseline}
-.calc .table-expression .input-power,.calc .table-expression .input-standard{display:inline-block;vertical-align:baseline;padding-top:.5em}
-.calc .table-expression .math-base,.calc .table-expression .math-coefficient,.calc .table-expression .standard-times{display:inline-block;vertical-align:baseline;padding-top:0}
-.calc .table-expression .power-base-group{display:inline-block}
-.calc .table-expression .math-exponent{display:inline-block;vertical-align:baseline;position:relative;top:-.65em;line-height:1.15}
-.calc .table-expression .input-fraction{display:inline-block;overflow:hidden;vertical-align:middle}
-.calc .table-expression .math-numerator,.calc .table-expression .math-denominator{display:block}
-.calc .table-expression .input-root{display:inline-block;position:relative;vertical-align:baseline}
-.calc .table-expression .radical-body,.calc .table-expression .math-radicand{display:inline-block;vertical-align:baseline}
-.calc .table-expression .math-index{position:absolute;left:0;top:0;margin:0;font-size:max(12px,.55em)}
-.calc .table-expression .input-function,.calc .table-expression .input-log,.calc .table-expression .math-argument{display:inline-block;vertical-align:baseline}
-.calc .table-expression .input-log>.math-base{display:inline-block;vertical-align:baseline}
-.calc .table-expression .function-label,.calc .table-expression .function-bracket{vertical-align:baseline}
-.calc .table-expression .math-caret{height:1em;vertical-align:-.18em}
-.calc .table-expression .math-baseline{display:inline-block;vertical-align:baseline;width:0;height:0;padding:0;margin:0;border:0;line-height:0;pointer-events:none}
+.calc .table-editor-line{display:inline-block;vertical-align:top;white-space:nowrap}
+.calc .table-function-label{display:inline-block;vertical-align:baseline;font:inherit;margin-right:.15em}
+.calc .math-sequence{display:inline-block;vertical-align:baseline;line-height:1.15}
+.calc .math-token,.calc .math-placeholder{vertical-align:baseline}
+.calc .input-power,.calc .input-standard{display:inline-block;vertical-align:baseline;padding-top:.5em}
+.calc .math-base,.calc .math-coefficient,.calc .standard-times{display:inline-block;vertical-align:baseline;padding-top:0}
+.calc .power-base-group{display:inline-block}
+.calc .math-exponent{display:inline-block;vertical-align:baseline;position:relative;top:-.65em;line-height:1.15}
+.calc .input-fraction{display:inline-block;overflow:hidden;vertical-align:middle}
+.calc .math-numerator,.calc .math-denominator{display:block}
+.calc .input-root{display:inline-block;position:relative;vertical-align:baseline}
+.calc .radical-body,.calc .math-radicand{display:inline-block;vertical-align:baseline}
+.calc .math-index{position:absolute;left:0;top:0;margin:0;font-size:max(12px,.55em)}
+.calc .input-function,.calc .input-log,.calc .math-argument{display:inline-block;vertical-align:baseline}
+.calc .input-log>.math-base{display:inline-block;vertical-align:baseline}
+.calc .function-label,.calc .function-bracket{vertical-align:baseline}
+.calc .math-caret{height:1em;vertical-align:-.18em}
+.calc .math-baseline{display:inline-block;vertical-align:baseline;width:0;height:0;padding:0;margin:0;border:0;line-height:0;pointer-events:none}
+
+/* Shared mathematical typography, including exact answers and menu previews. */
+.calc .math-sequence,.calc .stats-symbol{font-family:Cambria,Georgia,serif}
+.calc .input-log>.math-base{font-size:max(12px,.62em);top:.25em}
+.calc .function-inverse{display:inline-block;position:relative;top:-.65em;vertical-align:baseline;line-height:1.15}
+.calc .math-argument{align-self:auto}
+.calc .math-numerator,.calc .math-denominator{text-align:center}
+.calc .answer-exact{display:inline-block;vertical-align:baseline}
+.calc .math-operator{margin:0 .11em}.calc .math-operator.math-unary{margin:0 .03em 0 0}
+.calc .math-bracket-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.calc .math-bracket-svg path{fill:none;stroke:currentColor;stroke-linecap:butt}
+
+/* Utilities remain outside the physical calculator. Auto fit stays the default. */
+.calculator-page-footer{min-height:48px;padding:4px 16px;flex-wrap:wrap}
+.calculator-utilities{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end;font-size:12px}
+.calculator-utilities label{display:flex;gap:6px;align-items:center}
+.calculator-utilities button,.calculator-utilities select{min-height:36px;border:1px solid #9abbb0;border-radius:7px;background:#f8fcf8;color:#164d43;padding:5px 9px;font:inherit;touch-action:manipulation;cursor:pointer}
+.calculator-utilities :focus-visible{outline:3px solid #b88023;outline-offset:2px}
+.calculator-classroom{padding-top:var(--presentation-toolbar-height,50px)}
+.calculator-classroom>.site-header{display:none}
+.calculator-classroom>.calculator-page-footer{position:fixed;top:0;left:0;right:0;z-index:20;background:#f3f8f3;border-bottom:1px solid #bad0c4;border-top:0}
+.calculator-classroom .calculator-stage{min-height:calc(100dvh - var(--presentation-toolbar-height,50px))}
+.calculator-keyboard-help{width:min(560px,calc(100vw - 24px))}
+.calculator-keyboard-help dl{font-size:14px;line-height:1.4}.calculator-keyboard-help dt{font-weight:700;margin-top:12px}.calculator-keyboard-help dd{margin:3px 0 0}
+.calculator-keyboard-notice{position:fixed;z-index:40;bottom:76px;left:50%;transform:translateX(-50%);width:min(560px,calc(100vw - 24px));max-height:45vh;overflow:auto;background:#fff5df;color:#533909;border:2px solid #b88023;border-radius:12px;padding:12px 16px;box-shadow:0 5px 24px #0003;font:14px/1.4 system-ui}
+.calculator-keyboard-notice[hidden]{display:none}.calculator-keyboard-notice p{margin:0 0 8px}.calculator-keyboard-notice button{min-height:40px;border:1px solid #b88023;border-radius:6px;background:#fffdf4;color:#533909;font:inherit;padding:6px 10px;cursor:pointer}.calculator-keyboard-notice button:focus-visible{outline:3px solid #164d43}
+.calculator-keyboard-notice .keyboard-recovery{margin:6px 6px 0 0}
+@media(min-width:1000px){.calculator-keyboard-notice{top:76px;bottom:auto;left:auto;right:12px;transform:none;width:min(360px,calc((100vw - 440px)/2 - 24px));max-height:calc(100vh - 150px)}}
+@media(max-width:700px){.calculator-page-footer{justify-content:center;gap:3px;padding:4px 8px}.calculator-utilities{justify-content:center;gap:5px;font-size:11px}.calculator-utilities button,.calculator-utilities select{min-height:36px;padding:4px 6px}}
+
+/* Stage C structured functions keep the common mathematical baseline. */
+.calc .input-call,.calc .input-recurring,.calc .math-left,.calc .math-right,.calc .math-whole,.calc .math-prefix,.calc .math-repeat{display:inline-block;vertical-align:baseline}
+.calc .math-call-operator,.calc .function-comma{display:inline-block;vertical-align:baseline;margin:0 .16em;font-style:normal}
+.calc .math-postfix{display:inline-block;vertical-align:baseline;margin-left:.035em}
+.calc .input-recurring{padding-top:.14em}.calc .math-repeat .math-token{position:relative}
+.calc .recurring-endpoint::before{content:'';position:absolute;top:-.025em;left:50%;transform:translateX(-50%);width:.085em;height:.085em;border-radius:50%;background:currentColor}
+.calc .recurring-empty{display:none}.calc .recurring-point{display:inline-block;margin-right:.015em}
+.calculator-functions-menu{width:min(480px,calc(100vw - 24px))}.scientific-menu-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.scientific-menu-buttons button{min-height:44px;text-align:left}.scientific-menu-buttons button:disabled{opacity:.5;cursor:default}.calculator-functions-menu>[role=alert]{color:#80521a}
+
+/* Stage D: LCD-local menus share the device palette and preserve fixed geometry. */
+.calc .lcd-menu,.calc .lcd-settings{position:absolute;inset:calc(var(--lcd-status) + var(--lcd-y) + 2px) var(--lcd-x) var(--lcd-y);z-index:8;color:#17372e;background:#d7e2ca;font:13px/1.2 system-ui;overflow:hidden;border:0;border-radius:0;box-shadow:none;margin:0;padding:0;width:auto;max-width:none;max-height:none;min-width:0}
+.calc .lcd-menu{display:grid;grid-template-rows:28px minmax(0,1fr) 16px;gap:2px}
+.calc .lcd-menu[hidden]{display:none}
+.calc .lcd-menu-heading{display:flex;align-items:center;justify-content:space-between;gap:4px;border-bottom:1px solid #819277;font-size:13px;min-width:0}
+.calc .lcd-menu-heading>b{font-size:inherit;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.calc .lcd-menu button,.calc .lcd-settings button{aspect-ratio:auto;width:auto;max-width:none;min-height:28px;height:auto;border-radius:3px;border:1px solid #819277;background:#e4ecd9;color:#18392f;box-shadow:none;transform:none;padding:4px 6px;font:13px/1.2 system-ui;touch-action:manipulation;flex-shrink:0}
+.calc .lcd-menu button:active,.calc .lcd-settings button:active{transform:none;box-shadow:none;background:#bacdae}
+.calc .lcd-menu :focus-visible,.calc .lcd-settings :focus-visible{outline:2px solid #285a4a;outline-offset:-2px;background:#c3d3b7}
+.calc .lcd-menu-list{overflow:auto;min-height:0;overscroll-behavior:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:2px}
+.calc .lcd-menu-list::-webkit-scrollbar{display:none}
+.calc .lcd-menu-list button{display:flex;align-items:center;gap:8px;text-align:left;width:100%;min-height:30px;white-space:normal}
+.calc .lcd-menu-number{font-size:11px;min-width:17px;opacity:.75;font-variant-numeric:tabular-nums}
+.calc .lcd-menu-status{font-size:10px;line-height:14px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.calc .lcd-settings[open]{display:block;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+.calc .lcd-settings form{display:grid;gap:4px;font:12px/1.2 system-ui}
+.calc .lcd-settings h2{font:650 13px/1.2 system-ui;margin:0;padding:4px 0;border-bottom:1px solid #819277}
+.calc .lcd-settings label{font-size:12px}.calc .lcd-settings p{font:11px/1.3 system-ui;margin:3px 0}
+.calc .lcd-settings select{min-height:28px;padding:3px;font:12px system-ui;background:#e4ecd9;color:#17372e;border-color:#819277}
+.calc .lcd-settings .settings-actions{position:sticky;bottom:0;background:#d7e2ca;padding:3px 0;gap:3px}
+.calc .lcd-settings button{font-size:11px}.calc .lcd-settings button[type=submit]{background:#285a4a;color:#fff}
+.calc .answer-exact:has(> .math-sequence > .input-fraction):not(:has(.math-recurring)){word-spacing:.08em}
+@media(max-width:700px){.calc .lcd-menu{grid-template-rows:24px minmax(0,1fr) 14px}.calc .lcd-menu-heading,.calc .lcd-menu button{font-size:12px}.calc .lcd-menu button{min-height:28px}.calc .lcd-menu-status{font-size:9px}}
+.calc .answer-exact[data-format=mixed]>.math-sequence>.input-fraction{margin-left:.16em}
+.calc .stats-result-row:focus-visible{outline:2px solid #285a4a;outline-offset:-2px;background:#c3d3b7}
+.calc .stats-result-row[data-format-selected=true]{background:#cad8bf}
+.calc .lcd-settings{height:calc(100% - var(--lcd-status) - 2 * var(--lcd-y) - 2px);box-sizing:border-box}
